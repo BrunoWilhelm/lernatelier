@@ -1,5 +1,0 @@
-1. Zuerst Backup aus der alten App exportieren.
-2. Dateien im Projektordner ersetzen.
-3. app.js nach function renderTodos() durchsuchen.
-4. Live Server neu laden (ggf. Strg+Umschalt+R).
-5. Git commit und push.

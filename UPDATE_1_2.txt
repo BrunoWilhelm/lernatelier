@@ -1,0 +1,1 @@
+Lernatelier 1.2: Backup exportieren, ZIP-Dateien im Projekt ersetzen, Live Server neu laden, danach commit und push. Bestehende Daten werden automatisch migriert. 1/2 teilt einen Block, + Lernblock und + Pause ergaenzen den Tag. Kursreihenfolge: courseId und order.
