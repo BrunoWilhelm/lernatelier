@@ -1,0 +1,1 @@
+{"name": "Lernatelier – Meine Schule", "short_name": "Lernatelier", "start_url": "./index.html", "display": "standalone", "background_color": "#101521", "theme_color": "#101521", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
