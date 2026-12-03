@@ -1,0 +1,32 @@
+LERNATELIER 1.1 - UPDATE
+======================
+1. In der ALTEN App zuerst "Backup herunterladen" ausfuehren.
+2. Diese ZIP entpacken und die Dateien in deinem bestehenden Git-Projekt
+   ersetzen (nicht die alte App-Datenbank loeschen).
+3. Lokal ueber Live Server testen oder via git add . / git commit / git push
+   auf GitHub Pages veroeffentlichen.
+4. PWA neu laden. Bei sichtbarer alter Version einmal hart neu laden
+   (Strg+Umschalt+R) und ggf. die App schliessen und erneut oeffnen.
+5. Wenn du auf eine neue Domain/Adresse umgezogen bist, das Backup
+   dort ueber "Backup wiederherstellen" importieren.
+
+NEU
+- Blockzeiten anklicken: individuelle Startzeit und Dauer (15-240 Min.)
+- Folgende Bloecke schliessen automatisch an, sofern nicht manuell fixiert.
+- Mittagspause wird bei Kollision mit einem Unterrichtsblock beruecksichtigt.
+- Unterrichtsvorbereitung: Materiallink, eigener Prompt, Bereit-Status.
+- Tages-To-dos rechts neben dem Stundenplan, abhakbar und loeschbar.
+- Service Worker: neuer Cache-Name, alte Caches werden geloescht,
+  Netzwerk zuerst und Offline-Fallback.
+
+DATEN
+- Backup enthaelt Faecher, Lernpool, Tagesplaene, Erledigt-Markierungen,
+  individuelle Zeiten, Material-Prompts, Materialstatus und To-dos.
+- Externe Dateien, Videos und Buecher werden NICHT eingebettet.
+- Daten liegen im localStorage des Browsers; sichere regelmaessig Backups.
+
+HINWEIS
+- Alte Backups bleiben importierbar. Neue Felder erhalten Standardwerte.
+- Diese Version nutzt weiterhin vier Lernbloecke pro Tag und eine
+  automatisch beruecksichtigte Mittagspause.
+- Frei positionierbare beliebig viele Pausen sind noch nicht enthalten.
