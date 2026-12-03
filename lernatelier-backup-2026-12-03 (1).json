@@ -515,7 +515,9 @@
       "output": "Übersicht und verständnis",
       "minimum": "KI Übersicht",
       "duration": 90,
-      "status": "offen"
+      "status": "offen",
+      "materialPrompt": "",
+      "materialReady": false
     },
     {
       "id": "u1796329465407",
@@ -529,6 +531,23 @@
       "minimum": "",
       "duration": 90,
       "status": "offen",
+      "materialPrompt": "",
+      "materialReady": false
+    },
+    {
+      "id": "u1796331562356",
+      "subjectId": "math",
+      "title": "Austauschverfahren üben",
+      "module": "",
+      "task": "1. Rechne eine neue Aufgabe durch und achte darauf, die Kellerzeile richtig zu verwenden. \n2. Rechne anschließend eine etwas schwierigere Aufgabe durch",
+      "material": "",
+      "goal": "",
+      "output": "",
+      "minimum": "",
+      "duration": 90,
+      "courseId": "",
+      "order": null,
+      "status": "erledigt",
       "materialPrompt": "",
       "materialReady": false
     }
@@ -563,10 +582,59 @@
         90,
         90
       ],
-      "todos": []
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-03_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-03_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-03_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-03_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-03_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-03_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-03_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
     },
     "2026-12-04": {
-      "start": "08:30",
+      "start": "08:00",
       "lunchStart": "12:00",
       "lunchEnd": "13:30",
       "slots": [
@@ -601,6 +669,55 @@
         },
         {
           "text": "Handtücher aus trockner holen",
+          "done": false
+        }
+      ],
+      "entries": [
+        {
+          "id": "e2026-12-04_0",
+          "kind": "lesson",
+          "unitId": "u1796324251867",
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-04_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-04_1",
+          "kind": "lesson",
+          "unitId": "u1796329465407",
+          "duration": 45,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-04_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-04_2",
+          "kind": "lesson",
+          "unitId": "u1796331562356",
+          "duration": 45,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-04_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-04_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
           "done": false
         }
       ]
