@@ -1,0 +1,1784 @@
+{
+  "subjects": [
+    {
+      "id": "cin",
+      "name": "Cinematographie",
+      "color": "#b58cff",
+      "description": "Eigene visuelle Geschichten mit bewusst geplanter Bildsprache drehen, statt nur dokumentarisch zu filmen.",
+      "goal": "Eigene visuelle Geschichten mit bewusst geplanter Bildsprache drehen, statt nur dokumentarisch zu filmen.",
+      "resources": "DJI Osmo Action 4, gelegentlich Fisheye, Natur- und Stadtmotive, eigener Copilot-Cinematographie-Kurs.",
+      "focus": "Kurslektionen in ihrer echten Reihenfolge; Framing, Perspektive, Licht, Kamerabewegung, Shotlists, Szenen mit Aussage; immer filmen, sichten, reflektieren.",
+      "guidelines": "Verweise nur auf nachweislich vorhandene Kursmodule; keine erfundenen Modulnummern. Jede Einheit hat einen konkreten Shot-Auftrag, Ort/Setup, erwartete Clips und Analysefragen."
+    },
+    {
+      "id": "edit",
+      "name": "Video Editing",
+      "color": "#6cb9ff",
+      "description": "Schnitt, Rhythmus, Sounddesign und Color Grading beherrschen und eigene filmische YouTube-Projekte fertigstellen.",
+      "goal": "Schnitt, Rhythmus, Sounddesign und Color Grading beherrschen und eigene filmische YouTube-Projekte fertigstellen.",
+      "resources": "DaVinci Resolve Studio; eigene Action-4-Aufnahmen und ein laufendes größeres Videoprojekt.",
+      "focus": "Technik lernen und in einer Mini-Sequenz nachbauen ODER einen messbaren Schritt am Großprojekt erledigen; J-/L-Cuts, Pacing, Ton, Grading, Workflow.",
+      "guidelines": "Jede Einheit benennt Werkzeug, Übungsdateien/Alternativen, konkrete Timeline-Aufgabe und Export/Ergebnis. Keine erfundenen Projekte oder Videoquellen."
+    },
+    {
+      "id": "psy",
+      "name": "Psychologie",
+      "color": "#ff9ab3",
+      "description": "Menschliches Verhalten fundiert verstehen und für Kommunikation, Präsentationen, Beziehungen, Storytelling und Marketing anwenden.",
+      "goal": "Menschliches Verhalten fundiert verstehen und für Kommunikation, Präsentationen, Beziehungen, Storytelling und Marketing anwenden.",
+      "resources": "Interessen: Gesellschaft, Aufmerksamkeitspsychologie und Viewer-Retention, Beziehungskommunikation, Intimität, soziale Dynamiken. Gelesen: How to Win Friends and Influence People; aktuell The Way of the Superior Man; geplant: The Laws of Human Nature.",
+      "focus": "Sehr spezifische Unterthemen mit aufbauenden Lernpfaden, z.B. Neugierlücke vs. Erwartungsbruch in YouTube-Hooks, aktives Zuhören, Bindung, Motivation, kognitive Verzerrungen, soziale Normen.",
+      "guidelines": "Wissenschaftliche Evidenz von populären Behauptungen unterscheiden; Beziehungsfragen respektvoll, wechselseitig und ohne stereotype Versprechen behandeln. Konkrete Analyse oder Gesprächsreflexion als Ergebnis."
+    },
+    {
+      "id": "wi",
+      "name": "Wirtschaftsinformatik",
+      "color": "#65d4b2",
+      "description": "Wirtschaftsinformatik verstehen, Begriffe verbinden und im dualen Studium sicher anwenden.",
+      "goal": "Wirtschaftsinformatik verstehen, Begriffe verbinden und im dualen Studium sicher anwenden.",
+      "resources": "Buch Grundlagen der Wirtschaftsinformatik; DHSN-Skripte Methoden der Wirtschaftsinformatik (MDWI), eigene Vorlesungsfolien.",
+      "focus": "Kapitel und Skripte nach tatsächlichem Inhaltsverzeichnis abarbeiten; Modelle, Prozesse, Informationssysteme, Daten, ERP; Verständnis durch eigene Skizzen und Übungsaufgaben.",
+      "guidelines": "Keine Kapitelnummern erfinden. Wenn keine konkrete Gliederung vorliegt, nur flexible Platzhalter mit klarem Auftrag und Fragen für das jeweilige Kapitel."
+    },
+    {
+      "id": "script",
+      "name": "Skripting",
+      "color": "#ffc078",
+      "description": "Bessere YouTube-Skripte mit klarer Aussage, Subtext und Spannungsbogen schreiben.",
+      "goal": "Bessere YouTube-Skripte mit klarer Aussage, Subtext und Spannungsbogen schreiben.",
+      "resources": "Eigene Videoideen und Projekte; Schnitt- und Psychologiekenntnisse als Querverbindungen.",
+      "focus": "Hooks, Open Loops, Szenenstruktur, Beat Sheets, Voice-over, Story-Blueprints, Wendepunkte, Rewrites und laut vorgelesene Tests.",
+      "guidelines": "Weniger passive Theorie, mehr konkrete Textproduktion; jede Stunde liefert Text, Analyse oder eine überarbeitete Szene."
+    },
+    {
+      "id": "reflect",
+      "name": "Reflexion",
+      "color": "#a7b7ff",
+      "description": "Präsenter im Alltag werden und Reflexionsroutinen praktisch erproben.",
+      "goal": "Präsenter im Alltag werden und Reflexionsroutinen praktisch erproben.",
+      "resources": "Journaling, Meditation, Atemtechniken einschließlich Interesse an Wim-Hof-Atmung.",
+      "focus": "Kurze Praxis plus Reflexion; Journaling-Methoden, Body Scan, Aufmerksamkeit, Gewohnheiten und persönliche Auswertung.",
+      "guidelines": "Atemübungen sicher durchführen: keine Hyperventilation oder Atemanhalteübungen im Wasser, beim Fahren oder in riskanten Situationen. Keine medizinischen Heilversprechen."
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "color": "#ffb36b",
+      "description": "Regelmäßige Bewegung durch ein alltagstaugliches Push-Pull-Legs-Training.",
+      "goal": "Regelmäßige Bewegung durch ein alltagstaugliches Push-Pull-Legs-Training.",
+      "resources": "Eigener Trainingsplan und praktisches Workout.",
+      "focus": "Push, Pull, Legs; Aufwärmen, Training, Fortschrittsnotizen, Regeneration.",
+      "guidelines": "Nicht unnötig viele theoretische Lektionen erzeugen; wiederverwendbare Einheiten, Belastung an eigene Fitness anpassen."
+    },
+    {
+      "id": "math",
+      "name": "Mathematik",
+      "color": "#b0c6d6",
+      "description": "Aktuellen DHSN-Mathematikstoff selbstständig lösen und Fehler nachvollziehen.",
+      "goal": "Aktuellen DHSN-Mathematikstoff selbstständig lösen und Fehler nachvollziehen.",
+      "resources": "DHSN-Skripte, Mitschriften und konkrete Aufgaben; zuletzt Austauschverfahren/Kellerzeile.",
+      "focus": "Themen sind meist vorgegeben; Aufgaben, Fehleranalyse, Wiederholung, Prüfungsvorbereitung.",
+      "guidelines": "Keine künstlichen umfassenden Kurse erstellen, wenn der aktuelle Stoff nicht vorliegt. 3–5 konkret überprüfbare Aufgaben und eine Fehlerliste."
+    },
+    {
+      "id": "s1796323860063",
+      "name": "Sonstiges",
+      "description": "Konkrete einmalige Aufgaben und neue Projektideen ohne festen Fachlehrplan organisieren.",
+      "color": "#02f72b",
+      "goal": "Konkrete einmalige Aufgaben und neue Projektideen ohne festen Fachlehrplan organisieren.",
+      "resources": "Individuelle Aufgaben und spontane Ideen.",
+      "focus": "Kurze, realistische Arbeitsaufträge mit Ergebnis und Priorität.",
+      "guidelines": "Nur auf ausdrückliche Bitte neue Pool-Blöcke erstellen; keine generischen Füllaufgaben."
+    },
+    {
+      "id": "s1796329357327",
+      "name": "Planung",
+      "description": "Lernatelier pflegen, Fächer und KI-Lernpläne vorbereiten, nächsten Lerntag planen.",
+      "color": "#ff0000",
+      "goal": "Lernatelier pflegen, Fächer und KI-Lernpläne vorbereiten, nächsten Lerntag planen.",
+      "resources": "Eigene Lernatelier-PWA, KI-Import als JSON, Lernpool und Stundenplan.",
+      "focus": "Gezielte Planung, Datenpflege, Verbesserungsvorschläge, KI-Prompt-Entwicklung.",
+      "guidelines": "Planung nicht zum Selbstzweck machen; kleine klar abgegrenzte Aufgaben und fertig nutzbare Ergebnisse."
+    }
+  ],
+  "units": [
+    {
+      "id": "u1796324251867",
+      "subjectId": "wi",
+      "title": "Letzte Stunde wiederholen",
+      "module": "",
+      "task": "1. Erstelle eine Übersicht zu der Präsentation \"MDWI Einführung\"\n2. Finde wege wie du am besten für MDWI lernst und lerne die Begriffe",
+      "material": "Präsentation \"MDWI Einführung\" und Mitschriften",
+      "goal": "Letzte Stunde komplett verstehen",
+      "output": "Übersicht und verständnis",
+      "minimum": "KI Übersicht",
+      "duration": 90,
+      "status": "erledigt",
+      "materialPrompt": "",
+      "materialReady": false
+    },
+    {
+      "id": "u1796329465407",
+      "subjectId": "s1796329357327",
+      "title": "Erste Lernplanerstellung",
+      "module": "",
+      "task": "1. Erstelle mithilfe der KI einen umfangreichen Plan zum Fach Psychologie\n2. Plane die beiden Blöcke des Nachmittags mit Fächern deiner Wahl",
+      "material": "",
+      "goal": "",
+      "output": "",
+      "minimum": "",
+      "duration": 90,
+      "status": "erledigt",
+      "materialPrompt": "",
+      "materialReady": true
+    },
+    {
+      "id": "u1796331562356",
+      "subjectId": "math",
+      "title": "Austauschverfahren üben",
+      "module": "",
+      "task": "1. Rechne eine neue Aufgabe durch und achte darauf, die Kellerzeile richtig zu verwenden. \n2. Rechne anschließend eine etwas schwierigere Aufgabe durch",
+      "material": "",
+      "goal": "",
+      "output": "",
+      "minimum": "",
+      "duration": 90,
+      "courseId": "",
+      "order": null,
+      "status": "erledigt",
+      "materialPrompt": "",
+      "materialReady": false
+    },
+    {
+      "id": "u1796376600683",
+      "subjectId": "s1796323860063",
+      "title": "Agentic Thinking 101",
+      "module": "",
+      "task": "1. Schaue dir den Course an und mache dir Notizen",
+      "material": "",
+      "goal": "",
+      "output": "",
+      "minimum": "",
+      "duration": 90,
+      "courseId": "",
+      "order": null,
+      "status": "erledigt",
+      "materialPrompt": "",
+      "materialReady": false
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum wir uns selbst oft falsch verstehen",
+      "task": "1. Untersuche anhand von drei Alltagssituationen, wie sich beobachtbares Verhalten, Gedanken, Gefühle und Motive unterscheiden. 2. Analysiere eine Situation, in der du das Verhalten eines anderen Menschen falsch eingeschätzt hast. Formuliere mindestens drei alternative Erklärungen. 3. Unterscheide bei deinen Erklärungen zwischen Beobachtung, Interpretation und überprüfbarer Hypothese. 4. Entwickle drei Fragen, mit denen du deine Vermutungen überprüfen könntest.",
+      "module": "01 | Psychologisches Denken",
+      "material": "Grundlage: OpenStax Psychology 2e, https://openstax.org/details/books/psychology-2e. Ergänzend: APA Dictionary of Psychology, https://dictionary.apa.org/. KI-PROMPT: Erstelle eine fundierte, verständliche 90-Minuten-Lektion für einen interessierten Psychologieanfänger zum Thema 'Warum wir uns selbst und andere oft falsch verstehen'. Erkläre die Unterschiede zwischen Verhalten, Kognition, Emotion und Motivation sowie zwischen Beobachtung, Interpretation und Hypothese. Nutze realistische Beispiele aus Freundschaften, Beziehungen, Präsentationen und beruflicher Kommunikation. Führe in wissenschaftliches psychologisches Denken ein und zeige, warum intuitive Erklärungen häufig unzuverlässig sind. Baue zwei ausführliche Fallanalysen, Verständnisfragen und eine praktische Übung ein. Unterscheide wissenschaftlich gesicherte Erkenntnisse von plausiblen Annahmen. Schreibe einen zusammenhängenden, didaktisch aufgebauten Lehrtext, keine bloße Stichpunktsammlung.",
+      "goal": "Ich kann menschliches Verhalten differenziert betrachten und zwischen dem, was ich tatsächlich beobachte, und meinen psychologischen Interpretationen unterscheiden.",
+      "output": "Eine Fallanalyse mit vier Ebenen menschlichen Erlebens, drei alternativen Verhaltenserklärungen und drei überprüfbaren Fragen.",
+      "minimum": "Eine Alltagssituation beschreiben und zwei mögliche Erklärungen für das beobachtete Verhalten formulieren.",
+      "order": 1,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_0",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Psychologische Behauptungen auf ihren Wahrheitsgehalt prüfen",
+      "task": "1. Wähle drei verbreitete psychologische Behauptungen, beispielsweise über Körpersprache, Persönlichkeit oder Lernstile. 2. Recherchiere zu jeder Behauptung mindestens eine wissenschaftlich geeignete Quelle. 3. Prüfe, ob die Behauptungen auf Experimenten, Korrelationen, Einzelfällen oder bloßen Meinungen beruhen. 4. Erstelle ein begründetes Urteil mit den Kategorien gut belegt, eingeschränkt belegt oder nicht ausreichend belegt.",
+      "module": "01 | Psychologisches Denken",
+      "material": "Quellen: OpenStax Psychology 2e, https://openstax.org/details/books/psychology-2e; Google Scholar, https://scholar.google.com/; PubMed, https://pubmed.ncbi.nlm.nih.gov/. KI-PROMPT: Entwickle einen ausführlichen Einführungskurs zur wissenschaftlichen Bewertung psychologischer Behauptungen. Erkläre Hypothesen, Operationalisierung, Stichproben, Kontrollgruppen, Korrelation, Kausalität, Replikation, Effektgrößen und typische Forschungsfehler anhand verständlicher Beispiele. Verwende drei reale psychologische Mythen und recherchiere den wissenschaftlichen Forschungsstand. Erkläre, wie man Studien kritisch liest, ohne Statistikkenntnisse vorauszusetzen. Erstelle eine praktische Checkliste zur Quellenbewertung und drei Übungen mit Lösungen. Nenne überprüfbare Quellen und erfinde keine Studienergebnisse.",
+      "goal": "Ich kann psychologische Aussagen kritisch bewerten und erkenne den Unterschied zwischen überzeugend klingenden Erklärungen und wissenschaftlicher Evidenz.",
+      "output": "Ein Faktencheck mit drei Behauptungen, Quellen, Begründungen und Evidenzurteilen.",
+      "minimum": "Eine psychologische Behauptung anhand einer geeigneten Quelle kritisch überprüfen.",
+      "order": 2,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_1",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Wie Wahrnehmung unsere Wirklichkeit konstruiert",
+      "task": "1. Untersuche anhand von zwei Wahrnehmungsexperimenten, wie Erwartungen und Aufmerksamkeit beeinflussen, was Menschen bemerken. 2. Analysiere eine konkrete Situation, in der zwei Personen dasselbe Ereignis unterschiedlich wahrgenommen haben. 3. Erkläre die Unterschiede mithilfe von Top-down-Verarbeitung, selektiver Aufmerksamkeit und Wahrnehmungsinterpretation. 4. Entwickle zwei Strategien, um Wahrnehmungsfehler in Gesprächen zu reduzieren.",
+      "module": "02 | Wahrnehmung und Aufmerksamkeit",
+      "material": "Grundlage: OpenStax Psychology 2e. Recherche: Simons und Chabris, Forschung zu inattentional blindness, über https://scholar.google.com/. KI-PROMPT: Erstelle eine wissenschaftlich fundierte 90-Minuten-Lektion zur konstruktiven Natur menschlicher Wahrnehmung. Erkläre Bottom-up- und Top-down-Verarbeitung, selektive Aufmerksamkeit, Unaufmerksamkeitsblindheit und Erwartungseffekte. Beschreibe reale klassische Experimente mit korrekter Einordnung ihrer Aussagekraft. Zeige anhand konkreter Konflikt- und Präsentationssituationen, weshalb Menschen unterschiedliche Versionen desselben Ereignisses erleben. Integriere zwei selbst durchführbare Experimente, Reflexionsfragen und eine Transferübung. Vermeide die vereinfachende Behauptung, Wahrnehmung sei grundsätzlich beliebig.",
+      "goal": "Ich kann erklären, warum Menschen dieselbe Situation unterschiedlich wahrnehmen, und daraus bessere Kommunikationsstrategien ableiten.",
+      "output": "Eine Analyse zweier Wahrnehmungsphänomene und ein kurzer Leitfaden zur Vermeidung von Missverständnissen.",
+      "minimum": "Ein Wahrnehmungsphänomen nachvollziehen und auf eine Alltagssituation übertragen.",
+      "order": 3,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_2",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Aufmerksamkeit gezielt gewinnen und halten",
+      "task": "1. Untersuche, wie begrenzte Aufmerksamkeit, Aufgabenwechsel und Reizkonkurrenz die Informationsverarbeitung beeinflussen. 2. Analysiere die ersten 60 Sekunden von zwei Präsentationen oder Videos hinsichtlich Aufmerksamkeitsführung. 3. Entwickle zwei alternative Einstiege für dasselbe Präsentationsthema. 4. Teste die Einstiege an mindestens einer Person oder bewerte sie anhand vorher festgelegter Kriterien.",
+      "module": "02 | Wahrnehmung und Aufmerksamkeit",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zu Aufmerksamkeit und Cognitive Load über https://scholar.google.com/. KI-PROMPT: Erstelle eine vertiefende Lektion über Aufmerksamkeitssteuerung in Kommunikation, Präsentationen und digitalen Medien. Erkläre selektive und geteilte Aufmerksamkeit, Orientierungsreaktionen, Aufgabenwechsel, Habituation und die Grenzen menschlicher Informationsverarbeitung. Verbinde diese Konzepte mit konkreten Entscheidungen bei Präsentationseinstiegen, visuellen Reizen und Informationsdichte. Unterscheide experimentell belegte Befunde von populären Marketingregeln. Liefere mehrere ausführliche Beispiele, eine Analysevorlage und eine praktische Gestaltungsaufgabe.",
+      "goal": "Ich kann Aufmerksamkeit psychologisch begründet lenken, ohne mich ausschließlich auf auffällige Effekte zu verlassen.",
+      "output": "Zwei ausgearbeitete Präsentationseinstiege mit psychologischer Begründung und Vergleich.",
+      "minimum": "Einen Präsentationseinstieg entwickeln und zwei aufmerksamkeitspsychologische Entscheidungen begründen.",
+      "order": 4,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_3",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum manche Informationen im Gedächtnis bleiben",
+      "task": "1. Erarbeite die Unterschiede zwischen Arbeitsgedächtnis, Langzeitgedächtnis, Enkodierung und Abruf. 2. Führe einen kleinen Selbstversuch durch, bei dem du Informationen einmal passiv liest und einmal aktiv abrufst. 3. Überarbeite eine informationsreiche Präsentationsfolie nach Prinzipien der kognitiven Entlastung und sinnvollen Strukturierung. 4. Erkläre schriftlich, weshalb deine Änderungen das Verstehen und Erinnern unterstützen könnten.",
+      "module": "02 | Wahrnehmung und Aufmerksamkeit",
+      "material": "Quellen: OpenStax Psychology 2e; The Learning Scientists, https://www.learningscientists.org/; Forschung zu Cognitive Load und Multimedia Learning über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über Arbeitsgedächtnis, Langzeitgedächtnis, Enkodierung, Abruf, Chunking, Abrufübungen und kognitive Belastung. Erkläre anhand konkreter Beispiele, weshalb eine verständliche Präsentation nicht automatisch langfristig erinnert wird. Integriere einen kleinen Selbstversuch mit kontrollierbaren Bedingungen. Zeige, wie Informationen sinnvoll strukturiert werden, und bespreche die Grenzen vereinfachter Gedächtnismodelle. Erstelle eine praktische Folienanalyse und Aufgaben mit Musterlösungen.",
+      "goal": "Ich kann Informationen so aufbereiten, dass sie leichter verarbeitet, verstanden und später erinnert werden können.",
+      "output": "Ein dokumentierter Gedächtnis-Selbstversuch und eine überarbeitete Präsentationsfolie mit Begründung.",
+      "minimum": "Eine überladene Folie in drei verständliche Informationseinheiten umstrukturieren.",
+      "order": 5,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_4",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Wie Erinnerungen verändert und verfälscht werden",
+      "task": "1. Untersuche rekonstruktives Erinnern, Suggestibilität und den Einfluss nachträglicher Informationen. 2. Analysiere eine wissenschaftliche Untersuchung zu irreführenden Fragen und Erinnerung. 3. Formuliere fünf neutrale und fünf suggestive Fragen zu einer erfundenen Beobachtungssituation. 4. Entwickle Regeln für Gespräche, in denen möglichst unverfälschte Erinnerungen erhoben werden sollen.",
+      "module": "02 | Wahrnehmung und Aufmerksamkeit",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung von Elizabeth Loftus zu misinformation effects über https://scholar.google.com/. KI-PROMPT: Erstelle eine vertiefende Lektion über rekonstruktives Gedächtnis, Quellenverwechslung, Suggestibilität und den Misinformation Effect. Erkläre klassische Experimente anhand ihrer tatsächlichen Forschungsdesigns und Grenzen. Zeige Anwendungen in Beziehungen, Konflikten, Interviews und Zeugenaussagen. Entwickle eine praktische Übung zur Formulierung neutraler und suggestiver Fragen. Erkläre ausdrücklich, warum falsche Erinnerungen möglich sind, daraus aber nicht folgt, dass jede Erinnerung unzuverlässig ist.",
+      "goal": "Ich kann nachvollziehen, wie Erinnerungen beeinflusst werden, und Gespräche so führen, dass ich unbeabsichtigte Suggestion reduziere.",
+      "output": "Ein Vergleich von zehn Frageformulierungen und ein Leitfaden für möglichst neutrale Erinnerungsfragen.",
+      "minimum": "Drei suggestive Fragen erkennen und neutral umformulieren.",
+      "order": 6,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_5",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Denkfehler erkennen: Warum unser Gehirn vorschnell urteilt",
+      "task": "1. Erarbeite die Funktionsweise von Heuristiken und unterscheide sie von systematischen Denkfehlern. 2. Analysiere vier konkrete Fälle zu Verfügbarkeitsheuristik, Ankereffekt, Bestätigungsfehler und Repräsentativitätsheuristik. 3. Dokumentiere zwei eigene Entscheidungen, bei denen ein solcher Mechanismus eine Rolle gespielt haben könnte. 4. Entwickle für jede Entscheidung eine konkrete Gegenmaßnahme.",
+      "module": "03 | Denken und Entscheiden",
+      "material": "Quellen: Daniel Kahneman, Schnelles Denken, langsames Denken; OpenStax Psychology 2e; Forschung von Kahneman und Tversky über https://scholar.google.com/. KI-PROMPT: Erstelle eine anspruchsvolle, aber anfängerfreundliche Lektion über Heuristiken und kognitive Verzerrungen. Erkläre Verfügbarkeitsheuristik, Ankereffekt, Repräsentativität und Confirmation Bias anhand realitätsnaher Entscheidungsprobleme. Zeige die zugrunde liegenden Mechanismen, typische experimentelle Untersuchungen und wichtige Einschränkungen. Vermeide die Darstellung, Heuristiken seien grundsätzlich irrational. Entwickle vier Fallstudien aus Alltag, Marketing, Beziehungen und Beruf sowie Übungen mit Lösungen.",
+      "goal": "Ich kann häufige Denkfehler in eigenen und fremden Entscheidungen erkennen und bewusst gegensteuern.",
+      "output": "Vier analysierte Denkfehler und zwei persönliche Entscheidungsanalysen mit Gegenstrategien.",
+      "minimum": "Einen eigenen Denkfehler anhand eines konkreten Beispiels erklären.",
+      "order": 7,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_6",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Framing: Wie Formulierungen Entscheidungen verändern",
+      "task": "1. Untersuche, wie identische Informationen durch unterschiedliche Formulierungen verschieden wirken können. 2. Analysiere drei Beispiele aus Werbung, Nachrichten oder Produktkommunikation. 3. Formuliere dieselbe Entscheidungssituation einmal gewinnorientiert, einmal verlustorientiert und einmal möglichst neutral. 4. Vergleiche die möglichen Wirkungen und prüfe, ob die Formulierungen sachlich gleichwertig sind.",
+      "module": "03 | Denken und Entscheiden",
+      "material": "Quellen: Kahneman, Schnelles Denken, langsames Denken; Originalforschung zu Framing und Prospect Theory über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über Framing-Effekte und ihre Verbindung zur Prospect Theory. Erkläre Referenzpunkte, Verlustaversion, Risikowahrnehmung und die Bedeutung sprachlicher Rahmung. Nutze konkrete Beispiele aus Preisgestaltung, Gesundheitskommunikation, gesellschaftlichen Debatten und Präsentationen. Unterscheide Framing von Täuschung und überprüfe die empirischen Grenzen einzelner Effekte. Führe durch eine Analyse von Werbeaussagen und eine Übung zum ethisch verantwortlichen Umformulieren.",
+      "goal": "Ich kann erkennen, wie sprachliche Rahmung Entscheidungen beeinflusst, und Informationen bewusst sowie fair formulieren.",
+      "output": "Eine Framing-Analyse mit drei Beispielen und drei Versionen einer eigenen Botschaft.",
+      "minimum": "Eine Aussage in zwei unterschiedliche Frames übertragen und die mögliche Wirkung erklären.",
+      "order": 8,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_7",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum Menschen schlechte Entscheidungen rechtfertigen",
+      "task": "1. Erarbeite kognitive Dissonanz, Selbstrechtfertigung und Eskalation von Commitment. 2. Analysiere zwei Situationen, in denen Menschen trotz negativer Hinweise an einer Entscheidung festhalten. 3. Unterscheide emotionale Rechtfertigung von sachlichen Gründen. 4. Entwickle eine persönliche Entscheidungsregel für Situationen, in denen bereits Zeit, Geld oder Ansehen investiert wurde.",
+      "module": "03 | Denken und Entscheiden",
+      "material": "Quellen: Forschung zu Cognitive Dissonance von Leon Festinger und zu Sunk Costs über https://scholar.google.com/; OpenStax Psychology 2e. KI-PROMPT: Erstelle einen tiefgehenden Kursblock zu kognitiver Dissonanz, Selbstrechtfertigung, Sunk-Cost-Effekt und Commitment-Eskalation. Erkläre, warum Menschen widersprüchliche Informationen abwehren können, ohne dies bewusst zu beabsichtigen. Nutze Beispiele aus Beziehungen, Konsum, Projekten und persönlichen Überzeugungen. Differenziere die Konzepte sorgfältig und erläutere experimentelle Evidenz. Entwickle zwei ausführliche Fallanalysen und eine praktisch einsetzbare Entscheidungscheckliste.",
+      "goal": "Ich kann erkennen, wann ich Entscheidungen aus Selbstrechtfertigung verteidige, und Alternativen sachlicher bewerten.",
+      "output": "Zwei Fallanalysen und eine Checkliste zum Umgang mit bereits getätigten Investitionen.",
+      "minimum": "Ein Beispiel für Selbstrechtfertigung analysieren und eine bessere Entscheidungsfrage formulieren.",
+      "order": 9,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_8",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Motivation verstehen: Warum wir anfangen und wieder aufhören",
+      "task": "1. Vergleiche intrinsische und extrinsische Motivation sowie die psychologischen Grundbedürfnisse der Selbstbestimmungstheorie. 2. Analysiere drei persönliche Tätigkeiten, die du unterschiedlich motiviert ausführst. 3. Untersuche, welche Rolle Autonomie, Kompetenzerleben und soziale Eingebundenheit spielen. 4. Entwickle eine konkrete Veränderung für eine Tätigkeit, bei der deine Motivation regelmäßig nachlässt.",
+      "module": "04 | Motivation und Verhalten",
+      "material": "Quellen: Self-Determination Theory, https://selfdeterminationtheory.org/; Forschung von Edward Deci und Richard Ryan über https://scholar.google.com/. KI-PROMPT: Entwickle eine fundierte Lektion zur Selbstbestimmungstheorie der Motivation. Erkläre intrinsische Motivation, verschiedene Formen extrinsischer Regulation, Autonomie, Kompetenz und soziale Eingebundenheit. Zeige, warum die einfache Gegenüberstellung von innerer und äußerer Motivation nicht ausreicht. Nutze Beispiele aus selbstorganisiertem Lernen, kreativen Projekten, Beruf und Beziehungen. Integriere eine persönliche Motivationsanalyse und eine evidenzorientierte Verbesserungsübung.",
+      "goal": "Ich kann meine Motivation differenziert analysieren und Lern- oder Arbeitsbedingungen gezielt verbessern.",
+      "output": "Eine Motivationsanalyse von drei Tätigkeiten und ein konkreter Verbesserungsplan.",
+      "minimum": "Eine Tätigkeit analysieren und einen motivationsfördernden Faktor verändern.",
+      "order": 10,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_9",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Gewohnheiten aufbauen statt auf Motivation warten",
+      "task": "1. Erarbeite die Unterschiede zwischen bewusster Zielverfolgung, automatisierten Gewohnheiten und situationsabhängigen Verhaltensauslösern. 2. Analysiere eine bestehende Gewohnheit hinsichtlich Auslöser, Handlung und Konsequenz. 3. Entwickle für eine gewünschte Lern- oder Alltagsgewohnheit einen konkreten Wenn-dann-Plan. 4. Lege eine einfache Methode fest, mit der du die tatsächliche Umsetzung über mehrere Tage überprüfen kannst.",
+      "module": "04 | Motivation und Verhalten",
+      "material": "Quellen: Forschung von Peter Gollwitzer zu Implementation Intentions und Wendy Wood zu Gewohnheiten über https://scholar.google.com/. KI-PROMPT: Erstelle eine wissenschaftlich differenzierte Lektion über Gewohnheitsbildung, Kontextreize, automatische Verhaltenssteuerung und Implementierungsintentionen. Erkläre, weshalb Motivation allein häufig nicht ausreicht und warum Gewohnheiten nicht nach einer universellen Anzahl von Tagen entstehen. Verbinde die Forschung mit einem persönlichen Lernsystem. Entwickle eine Schritt-für-Schritt-Übung zur Verhaltensanalyse, konkrete Wenn-dann-Pläne und ein kleines Beobachtungsprotokoll. Unterscheide gut belegte Interventionen von populären Selbstoptimierungsmythen.",
+      "goal": "Ich kann gewünschtes Verhalten durch geeignete Auslöser, klare Handlungspläne und Rückmeldung wahrscheinlicher machen.",
+      "output": "Ein ausgearbeiteter Gewohnheitsplan mit Auslöser, Handlung, Hindernisstrategie und Erfolgskriterium.",
+      "minimum": "Einen konkreten Wenn-dann-Plan für eine kleine Lerngewohnheit formulieren.",
+      "order": 11,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_10",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Prokrastination: Warum wir wichtige Aufgaben vermeiden",
+      "task": "1. Untersuche Prokrastination als Problem der Selbstregulation und kurzfristigen Emotionsregulation. 2. Analysiere eine konkrete Aufgabe, die du regelmäßig aufschiebst. 3. Identifiziere unangenehme Gefühle, unklare Anforderungen und unmittelbare Ablenkungsangebote. 4. Entwickle einen verhaltensnahen Startplan und teste ihn unmittelbar für mindestens zehn Minuten.",
+      "module": "04 | Motivation und Verhalten",
+      "material": "Quellen: Forschung von Tim Pychyl und Fuschia Sirois zu Prokrastination über https://scholar.google.com/; APA, https://www.apa.org/. KI-PROMPT: Erstelle eine vertiefende 90-Minuten-Lektion über Prokrastination und Selbstregulation. Erkläre die Rolle kurzfristiger Emotionsregulation, Aufgabenaversion, zeitlicher Diskontierung und Selbstwirksamkeit. Unterscheide Prokrastination von bewusster Priorisierung, Erschöpfung und möglichen gesundheitlichen Ursachen. Nutze ein realistisches Beispiel aus einem selbstorganisierten Lernalltag. Entwickle eine funktionale Verhaltensanalyse, mehrere evidenzorientierte Interventionen und eine sofort durchführbare Übung mit Erfolgskontrolle.",
+      "goal": "Ich kann die Ursachen meines Aufschiebeverhaltens analysieren und eine passende Strategie praktisch anwenden.",
+      "output": "Eine persönliche Prokrastinationsanalyse und ein getesteter Startplan.",
+      "minimum": "Eine aufgeschobene Aufgabe in einen konkreten ersten Handlungsschritt zerlegen und diesen ausführen.",
+      "order": 12,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_11",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Emotionen verstehen, bevor sie unser Verhalten bestimmen",
+      "task": "1. Untersuche das Zusammenspiel von Situation, Bewertung, körperlicher Reaktion, Gefühl und Verhalten. 2. Analysiere zwei eigene emotionale Situationen anhand dieses Ablaufs. 3. Vergleiche unterschiedliche Bewertungen derselben Situation und ihre möglichen emotionalen Folgen. 4. Entwickle eine Strategie, um zwischen emotionaler Reaktion und bewusster Handlung eine Pause einzubauen.",
+      "module": "05 | Emotionen und Selbstregulation",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zu Appraisal-Theorien und Emotionsregulation über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über die Entstehung und Funktion menschlicher Emotionen. Erkläre Bewertungsprozesse, körperliche Aktivierung, subjektives Erleben und Handlungsimpulse. Stelle zentrale wissenschaftliche Emotionstheorien vergleichend dar, ohne ein einzelnes Modell als endgültige Erklärung auszugeben. Nutze Beispiele aus Kritikgesprächen, Präsentationsangst und Beziehungskonflikten. Integriere eine differenzierte Selbstbeobachtungsübung und konkrete Transferfragen.",
+      "goal": "Ich kann emotionale Reaktionen in ihre Bestandteile zerlegen und bewusster mit ihnen umgehen.",
+      "output": "Zwei ausgefüllte Emotionsanalysen und eine persönliche Unterbrechungsstrategie.",
+      "minimum": "Eine emotionale Situation anhand von Auslöser, Bewertung, Gefühl und Reaktion analysieren.",
+      "order": 13,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_12",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Stress und Nervosität vor Präsentationen regulieren",
+      "task": "1. Untersuche die körperlichen und kognitiven Prozesse bei akutem Stress. 2. Analysiere eine konkrete Situation, in der du vor anderen Menschen nervös wirst. 3. Vergleiche Neubewertung, Atemregulation und schrittweise Übung als mögliche Strategien. 4. Halte einen kurzen Probevortrag und dokumentiere Anspannung, Gedanken und beobachtbares Verhalten vor und nach der Übung.",
+      "module": "05 | Emotionen und Selbstregulation",
+      "material": "Quellen: Forschung von James Gross zur Emotionsregulation über https://scholar.google.com/; APA, https://www.apa.org/. KI-PROMPT: Erstelle einen wissenschaftlich fundierten Kursblock über akuten Stress, Bewertungsprozesse, Leistungsangst und Emotionsregulation bei Präsentationen. Erkläre die Stressreaktion und die Unterschiede zwischen physiologischer Aktivierung, subjektiver Angst und tatsächlicher Leistung. Stelle Neubewertung, Vorbereitung, Atemtechniken und graduelle Exposition mit angemessener Evidenzeinordnung vor. Entwickle einen sicheren praktischen Übungsablauf für einen kurzen Vortrag und eine Reflexionsvorlage. Vermeide unrealistische Versprechen vollständiger Angstfreiheit.",
+      "goal": "Ich kann meine Nervosität vor Präsentationen besser verstehen und geeignete Regulationsstrategien ausprobieren.",
+      "output": "Ein dokumentierter Probevortrag mit Stressanalyse und persönlicher Vorbereitungsroutine.",
+      "minimum": "Eine zweiminütige Präsentation halten und eine bewusste Regulationsstrategie testen.",
+      "order": 14,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_13",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Empathie: Andere verstehen, ohne ihre Gedanken zu erraten",
+      "task": "1. Unterscheide emotionale Empathie, kognitive Perspektivübernahme und Mitgefühl. 2. Analysiere einen Konflikt aus mindestens zwei Perspektiven. 3. Formuliere für beide Personen mögliche Bedürfnisse, Befürchtungen und Interpretationen, ohne sie als Tatsachen darzustellen. 4. Entwickle fünf offene Fragen, mit denen du deine Annahmen im Gespräch überprüfen könntest.",
+      "module": "05 | Emotionen und Selbstregulation",
+      "material": "Quellen: Forschung zu Empathie und Perspective Taking über https://scholar.google.com/; APA Dictionary, https://dictionary.apa.org/. KI-PROMPT: Erstelle eine tiefgehende Lektion über Empathie, Perspektivübernahme, Mitgefühl und ihre Grenzen. Erkläre die Unterschiede zwischen dem emotionalen Miterleben anderer und dem gedanklichen Nachvollziehen ihrer Perspektive. Untersuche typische Fehler beim Zuschreiben fremder Gefühle und Motive. Nutze einen ausführlichen Beziehungskonflikt als Fallstudie. Entwickle praktische Übungen zu Perspektivwechsel, offenen Fragen und empathischer Kommunikation. Betone, dass Empathie keine zuverlässige Fähigkeit zum Gedankenlesen ist.",
+      "goal": "Ich kann fremde Perspektiven differenziert berücksichtigen und meine Annahmen durch gute Fragen überprüfen.",
+      "output": "Eine zweiseitige Konfliktanalyse mit Perspektivwechsel und fünf Gesprächsfragen.",
+      "minimum": "Eine Konfliktsituation aus der Perspektive einer anderen Person beschreiben und zwei offene Fragen formulieren.",
+      "order": 15,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_14",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Wie der erste Eindruck unser Urteil verzerrt",
+      "task": "1. Erarbeite den Halo-Effekt, implizite Persönlichkeitstheorien und den fundamentalen Attributionsfehler. 2. Analysiere drei Personenbeschreibungen, bei denen wenige Eigenschaften zu weitreichenden Urteilen führen. 3. Untersuche einen eigenen ersten Eindruck und trenne tatsächliche Beobachtungen von zugeschriebenen Eigenschaften. 4. Entwickle einen Leitfaden für fairere Personenbeurteilungen.",
+      "module": "06 | Sozialpsychologie und Menschenkenntnis",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zu Social Cognition und Attribution über https://scholar.google.com/. KI-PROMPT: Erstelle eine ausführliche Lektion über Eindrucksbildung und soziale Attribution. Erkläre Halo-Effekt, fundamentalen Attributionsfehler, Akteur-Beobachter-Unterschiede und die Rolle situativer Informationen. Diskutiere die wissenschaftlichen Grenzen und Kontextabhängigkeit dieser Effekte. Verwende Beispiele aus Bewerbungsgesprächen, Freundschaften, sozialen Medien und beruflicher Zusammenarbeit. Entwickle mehrere Fallanalysen und einen überprüfbaren Leitfaden zur faireren Einschätzung anderer Menschen.",
+      "goal": "Ich kann erkennen, wie erste Eindrücke und vorschnelle Ursachenzuschreibungen meine Menschenkenntnis verzerren.",
+      "output": "Drei Fallanalysen und eine Checkliste zur differenzierten Personenbeurteilung.",
+      "minimum": "Einen eigenen ersten Eindruck analysieren und zwei alternative Interpretationen entwickeln.",
+      "order": 16,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_15",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Nonverbale Kommunikation richtig interpretieren",
+      "task": "1. Untersuche die Funktionen von Mimik, Gestik, Körperhaltung, Blickkontakt und Stimme in Gesprächen. 2. Beobachte einen kurzen Videoausschnitt zunächst ohne Ton und anschließend mit Ton. 3. Vergleiche deine ersten Interpretationen mit dem zusätzlichen sprachlichen Kontext. 4. Formuliere fünf Regeln für den vorsichtigen Umgang mit nonverbalen Signalen.",
+      "module": "06 | Sozialpsychologie und Menschenkenntnis",
+      "material": "Quellen: Forschung zu Nonverbal Communication über https://scholar.google.com/; APA Dictionary, https://dictionary.apa.org/. KI-PROMPT: Erstelle eine wissenschaftlich differenzierte Lektion über nonverbale Kommunikation. Erkläre kommunikative Funktionen von Gesichtsausdruck, Blickverhalten, Gestik, Körperhaltung, Distanz und Prosodie. Diskutiere kulturelle und situative Unterschiede sowie die Grenzen der Interpretation einzelner Signale. Widerlege vereinfachte Behauptungen, bestimmte Gesten würden zuverlässig Lügen, Unsicherheit oder Persönlichkeit offenbaren. Entwickle eine Videoanalyseübung und mehrere konkrete Kommunikationsbeispiele. Berücksichtige auch die begrenzte Aussagekraft populärer Prozentregeln zur Kommunikation.",
+      "goal": "Ich kann nonverbale Hinweise sinnvoll berücksichtigen, ohne aus einzelnen Gesten unbegründete psychologische Diagnosen abzuleiten.",
+      "output": "Eine dokumentierte Videoanalyse und fünf evidenzorientierte Interpretationsregeln.",
+      "minimum": "Drei nonverbale Beobachtungen beschreiben und jeweils mindestens zwei mögliche Bedeutungen nennen.",
+      "order": 17,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_16",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum wir andere Menschen sympathisch finden",
+      "task": "1. Untersuche Ähnlichkeit, Vertrautheit, Gegenseitigkeit und wahrgenommene Wärme als mögliche Faktoren zwischenmenschlicher Sympathie. 2. Analysiere zwei Beziehungen oder Bekanntschaften hinsichtlich dieser Faktoren. 3. Vergleiche kurzfristige Sympathie mit langfristigem Vertrauen. 4. Entwickle drei authentische Verhaltensweisen, die positive soziale Kontakte fördern können, ohne künstliche Manipulation einzusetzen.",
+      "module": "06 | Sozialpsychologie und Menschenkenntnis",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zu Interpersonal Attraction, Mere Exposure und Reciprocity über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion zur Psychologie zwischenmenschlicher Sympathie und Anziehung. Erkläre Ähnlichkeit, wiederholten Kontakt, Reziprozität, soziale Erwartungen und die Rolle wahrgenommener Wärme. Unterscheide freundschaftliche, romantische und berufliche Kontexte. Erläutere, warum statistische Zusammenhänge keine sicheren Regeln für einzelne Personen darstellen. Integriere realistische Fallstudien, Reflexionsfragen und eine Übung zum authentischen Aufbau sozialer Beziehungen.",
+      "goal": "Ich kann wichtige Faktoren zwischenmenschlicher Sympathie erklären und soziale Kontakte bewusster gestalten.",
+      "output": "Eine vergleichende Analyse zweier Beziehungen und drei konkrete soziale Verhaltensstrategien.",
+      "minimum": "Zwei Faktoren für Sympathie anhand einer persönlichen Erfahrung erklären.",
+      "order": 18,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_17",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Aktives Zuhören: Warum Menschen sich unverstanden fühlen",
+      "task": "1. Untersuche die Unterschiede zwischen Zuhören, Interpretieren, Bewerten und vorschnellem Problemlösen. 2. Analysiere einen Beispieldialog und markiere Stellen, an denen das Verständnis verloren geht. 3. Führe ein fünfminütiges Gespräch, in dem du ausschließlich durch offene Fragen, Paraphrasen und angemessene Rückmeldungen Verständnis förderst. 4. Reflektiere, welche Gesprächstechniken tatsächlich hilfreich waren.",
+      "module": "07 | Gesprächspsychologie",
+      "material": "Quellen: Carl Rogers, On Becoming a Person; Forschung zu Active Listening und Person-Centered Communication über https://scholar.google.com/. KI-PROMPT: Erstelle eine tiefgehende und praktisch orientierte Lektion über aktives Zuhören. Erkläre die psychologischen Grundlagen empathischen Verstehens, Paraphrasieren, emotionaler Validierung und offener Fragen. Unterscheide echtes Verstehen von mechanischem Wiederholen. Analysiere ausführliche Dialoge mit typischen Fehlern wie vorschnellen Ratschlägen, Bewertungen und Themenwechseln. Entwickle ein realistisches Gesprächstraining mit Beobachtungskriterien und Reflexionsbogen. Ordne die wissenschaftliche Evidenz der einzelnen Techniken differenziert ein.",
+      "goal": "Ich kann Gespräche so führen, dass sich andere Menschen besser verstanden fühlen und Missverständnisse reduziert werden.",
+      "output": "Ein analysierter Beispieldialog und ein Reflexionsprotokoll eines eigenen Gesprächstrainings.",
+      "minimum": "Ein dreiminütiges Gespräch führen und dabei bewusst zwei offene Fragen sowie eine Paraphrase einsetzen.",
+      "order": 19,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_18",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Gute Fragen stellen und Gespräche vertiefen",
+      "task": "1. Unterscheide offene, geschlossene, klärende, vertiefende und suggestive Fragen. 2. Analysiere zehn Fragen hinsichtlich ihrer möglichen Wirkung auf ein Gespräch. 3. Entwickle einen Gesprächsleitfaden mit acht aufeinander aufbauenden Fragen für ein persönliches oder berufliches Thema. 4. Teste mindestens vier Fragen und überarbeite den Leitfaden anhand der Antworten.",
+      "module": "07 | Gesprächspsychologie",
+      "material": "Quellen: Forschung zu Question Asking und Conversational Responsiveness über https://scholar.google.com/; Carl Rogers, On Becoming a Person. KI-PROMPT: Erstelle einen ausführlichen Kursblock über die Psychologie guter Fragen. Erkläre, wie Frageformen Aufmerksamkeit, Selbstoffenbarung, Vertrauen und Gesprächstiefe beeinflussen können. Untersuche den Unterschied zwischen echtem Interesse, strategischer Gesprächsführung und suggestiver Beeinflussung. Nutze ausführliche Beispiele aus Kennenlerngesprächen, Interviews, Teammeetings und Beziehungen. Entwickle ein Training zur Verbesserung schlechter Fragen und eine Übung zum Aufbau eines natürlichen Gesprächsverlaufs.",
+      "goal": "Ich kann durch bewusst gewählte Fragen tiefere, klarere und angenehmere Gespräche ermöglichen.",
+      "output": "Ein getesteter Gesprächsleitfaden mit acht Fragen und dokumentierten Verbesserungen.",
+      "minimum": "Vier offene Fragen für ein konkretes Gesprächsthema entwickeln.",
+      "order": 20,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_19",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Missverständnisse und Kommunikationskonflikte entschlüsseln",
+      "task": "1. Untersuche, wie Inhalt, Beziehungserwartungen, Tonfall und Interpretation zu Missverständnissen beitragen. 2. Analysiere einen konkreten Dialog mithilfe eines Kommunikationsmodells. 3. Kennzeichne Stellen, an denen die Beteiligten unterschiedliche Bedeutungen unterstellen. 4. Schreibe den Dialog so um, dass Rückfragen, klare Aussagen und Perspektivübernahme den Konflikt reduzieren.",
+      "module": "07 | Gesprächspsychologie",
+      "material": "Quellen: Friedemann Schulz von Thun, Miteinander reden 1; ergänzende Forschung zu Interpersonal Communication über https://scholar.google.com/. KI-PROMPT: Erstelle eine vertiefende Lektion über Missverständnisse in zwischenmenschlicher Kommunikation. Erkläre das Vier-Seiten-Modell von Schulz von Thun anhand eines vollständigen Konfliktdialogs und ordne es als praktisches Kommunikationsmodell ein, nicht als abschließend experimentell bestätigte Theorie. Verbinde es mit psychologischer Forschung zu Attribution, Erwartungen und Perspektivübernahme. Entwickle mehrere realistische Dialoganalysen und eine praktische Übung zur Deeskalation. Zeige auch Grenzen und mögliche Fehlanwendungen des Modells.",
+      "goal": "Ich kann Kommunikationskonflikte strukturiert analysieren und Aussagen verständlicher formulieren.",
+      "output": "Eine vollständige Dialoganalyse mit markierten Missverständnissen und verbesserter Gesprächsversion.",
+      "minimum": "Eine konflikthafte Aussage auf mehreren Bedeutungsebenen interpretieren und eine klärende Rückfrage formulieren.",
+      "order": 21,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_20",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Kritik äußern, ohne unnötige Abwehr auszulösen",
+      "task": "1. Untersuche, warum Kritik Selbstwert, Identität und soziale Zugehörigkeit berühren kann. 2. Vergleiche personenbezogene Bewertungen mit konkreten Verhaltensbeschreibungen. 3. Formuliere drei kritische Aussagen in konstruktive Rückmeldungen um. 4. Übe ein kurzes Feedbackgespräch mit Beobachtung, Wirkung, Perspektivfrage und konkreter Bitte.",
+      "module": "07 | Gesprächspsychologie",
+      "material": "Quellen: Forschung zu Feedback Interventions und Defensiveness über https://scholar.google.com/; Marshall Rosenberg, Gewaltfreie Kommunikation, als praktisches Kommunikationskonzept. KI-PROMPT: Entwickle eine wissenschaftlich fundierte Lektion über Kritik, Abwehrreaktionen und konstruktives Feedback. Erkläre Selbstwertbedrohung, soziale Bewertung, Attribution und die Bedeutung konkreter Verhaltensrückmeldungen. Stelle Feedbackmodelle als Werkzeuge vor und unterscheide ihre Plausibilität von empirisch gesicherten Wirkungen. Nutze realistische Konflikte aus Partnerschaft, Freundschaft und Beruf. Entwickle Übungen zur Umformulierung schwieriger Aussagen und ein Rollenspiel mit Bewertungskriterien.",
+      "goal": "Ich kann kritische Themen klar ansprechen und dabei unnötige persönliche Angriffe vermeiden.",
+      "output": "Drei überarbeitete Kritikformulierungen und ein vollständiger Gesprächsleitfaden.",
+      "minimum": "Eine persönliche Kritik in eine konkrete Beobachtung und eine respektvolle Bitte umformulieren.",
+      "order": 22,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_21",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Schwierige Gespräche führen und Konflikte deeskalieren",
+      "task": "1. Analysiere einen Konflikt hinsichtlich Auslöser, Interessen, Emotionen und gegenseitigen Zuschreibungen. 2. Identifiziere mindestens drei Aussagen, die den Konflikt verschärfen. 3. Entwickle einen Gesprächsablauf mit Einstieg, Perspektivklärung, gemeinsamer Problembeschreibung und Vereinbarung. 4. Simuliere das Gespräch schriftlich oder mit einer anderen Person und überarbeite problematische Stellen.",
+      "module": "07 | Gesprächspsychologie",
+      "material": "Quellen: Roger Fisher, William Ury und Bruce Patton, Getting to Yes; Forschung zu Conflict Resolution und Emotion Regulation über https://scholar.google.com/. KI-PROMPT: Erstelle einen vertiefenden Kursblock über die Psychologie zwischenmenschlicher Konflikte. Erkläre Eskalationsmechanismen, Attribution, Gesichtsverlust, emotionale Aktivierung und den Unterschied zwischen Positionen und Interessen. Nutze einen ausführlichen Beziehungskonflikt sowie einen beruflichen Konflikt. Entwickle ein praktisch anwendbares Deeskalationsverfahren mit Beispieldialogen. Berücksichtige Grenzen: Nicht jeder Konflikt lässt sich durch gute Kommunikation lösen, insbesondere bei Machtmissbrauch oder fehlender Gesprächsbereitschaft.",
+      "goal": "Ich kann schwierige Gespräche strukturiert vorbereiten und Konflikte sachlicher und respektvoller bearbeiten.",
+      "output": "Eine Konfliktanalyse und ein ausgearbeiteter Gesprächsplan mit Beispieldialog.",
+      "minimum": "Einen Konflikt in Positionen und dahinterliegende Interessen zerlegen.",
+      "order": 23,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_22",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Selbstoffenbarung, Vertrauen und persönliche Grenzen",
+      "task": "1. Untersuche, wie Selbstoffenbarung, Gegenseitigkeit und Verlässlichkeit zur Entwicklung von Vertrauen beitragen. 2. Vergleiche drei Gesprächssituationen mit unterschiedlicher persönlicher Offenheit. 3. Analysiere, wann Offenheit Nähe fördert und wann sie unpassend oder überfordernd wirken kann. 4. Entwickle persönliche Kriterien für angemessene Selbstoffenbarung und klare Grenzen.",
+      "module": "08 | Beziehungen und Bindung",
+      "material": "Quellen: Forschung zu Self-Disclosure, Intimacy und Interpersonal Trust über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über Vertrauen, Selbstoffenbarung, Gegenseitigkeit und persönliche Grenzen in Beziehungen. Erkläre, wie Nähe schrittweise entstehen kann und welche Rolle wahrgenommene Responsivität spielt. Unterscheide Offenheit, Intimität und Grenzüberschreitung. Nutze realistische Beispiele aus Freundschaften, Partnerschaften und neuen Bekanntschaften. Diskutiere kulturelle und individuelle Unterschiede. Entwickle Fallanalysen und eine Reflexionsübung, die persönliche Autonomie und Freiwilligkeit respektiert.",
+      "goal": "Ich kann besser einschätzen, wie Vertrauen entsteht und wie ich Nähe mit gesunden persönlichen Grenzen verbinde.",
+      "output": "Drei Situationsanalysen und ein persönlicher Leitfaden zu Offenheit und Grenzen.",
+      "minimum": "Eine Situation analysieren, in der persönliche Offenheit hilfreich oder unpassend wäre.",
+      "order": 24,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_23",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Bindungsmuster und Erwartungen in Beziehungen",
+      "task": "1. Erarbeite grundlegende Konzepte der Bindungstheorie und ihre Anwendung auf erwachsene Beziehungen. 2. Analysiere drei fiktive Beziehungssituationen mit unterschiedlichen Reaktionen auf Nähe, Distanz und Unsicherheit. 3. Unterscheide beobachtbares Verhalten von spekulativen Zuschreibungen eines Bindungsstils. 4. Entwickle konkrete Kommunikationsmöglichkeiten für den Umgang mit unterschiedlichen Nähebedürfnissen.",
+      "module": "08 | Beziehungen und Bindung",
+      "material": "Quellen: Forschung von John Bowlby sowie Cindy Hazan und Phillip Shaver; Überblick und Studien über https://scholar.google.com/. KI-PROMPT: Erstelle eine wissenschaftlich differenzierte Lektion über Bindungstheorie und erwachsene Beziehungen. Erkläre sichere und unsichere Bindungsmuster, innere Arbeitsmodelle, Nähebedürfnisse und die Bedeutung von Beziehungserfahrungen. Unterscheide kontinuierliche Bindungsdimensionen von vereinfachten populären Bindungstypen. Erkläre, warum Bindungsmuster keine unveränderlichen Persönlichkeitsschubladen und keine Ferndiagnosen sind. Nutze ausführliche Beziehungsszenarien und entwickle praktische Kommunikationsübungen.",
+      "goal": "Ich kann bindungsbezogene Beziehungsmuster verstehen, ohne Menschen vorschnell zu kategorisieren.",
+      "output": "Drei analysierte Beziehungsszenarien und passende Kommunikationsvorschläge.",
+      "minimum": "Ein Beziehungsszenario anhand von Nähebedürfnis, Unsicherheit und Kommunikation analysieren.",
+      "order": 25,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_24",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum Streit in Beziehungen immer wieder ähnlich abläuft",
+      "task": "1. Untersuche wiederkehrende Interaktionsmuster, gegenseitige Erwartungen und negative Eskalationsschleifen. 2. Analysiere einen fiktiven Konflikt, in dem Rückzug und verstärkte Kontaktforderung einander beeinflussen. 3. Stelle den Konflikt als Abfolge von Auslösern, Interpretationen, Gefühlen und Reaktionen dar. 4. Entwickle zwei konkrete Möglichkeiten, den Kreislauf zu unterbrechen.",
+      "module": "08 | Beziehungen und Bindung",
+      "material": "Quellen: Forschung von John Gottman zu Paarinteraktionen und Forschung zu Demand-Withdraw Patterns über https://scholar.google.com/. KI-PROMPT: Entwickle eine vertiefende Lektion über wiederkehrende Konfliktmuster in Paarbeziehungen. Erkläre wechselseitige Verstärkung, negative Interpretationsschleifen, Rückzug, Kontaktforderung und emotionale Eskalation. Stelle relevante Forschung differenziert dar und vermeide populäre, wissenschaftlich überzogene Vorhersagen über Beziehungserfolg. Entwickle zwei vollständige Fallstudien mit Dialogen, psychologischer Analyse und konkreten Unterbrechungsstrategien. Berücksichtige, dass Verantwortung bei missbräuchlichem Verhalten nicht gleichmäßig verteilt werden darf.",
+      "goal": "Ich kann wiederkehrende Beziehungskonflikte als dynamische Muster verstehen und konstruktive Veränderungen entwickeln.",
+      "output": "Ein visualisierbarer Konfliktkreislauf und zwei konkrete Unterbrechungsstrategien.",
+      "minimum": "Einen wiederkehrenden Konflikt in vier aufeinanderfolgende Reaktionen zerlegen.",
+      "order": 26,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_25",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Persönlichkeit verstehen: Was Menschen unterscheidet",
+      "task": "1. Erarbeite das Big-Five-Modell und unterscheide Persönlichkeitseigenschaften von momentanen Zuständen. 2. Analysiere zwei fiktive Personenprofile hinsichtlich möglicher Verhaltensunterschiede. 3. Vergleiche die wissenschaftliche Grundlage der Big Five mit populären Persönlichkeitstypologien. 4. Formuliere fünf Beispiele dafür, wie Persönlichkeit und Situation gemeinsam Verhalten beeinflussen können.",
+      "module": "09 | Persönlichkeit und individuelle Unterschiede",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zum Five-Factor Model über https://scholar.google.com/. KI-PROMPT: Erstelle eine fundierte Lektion über Persönlichkeitspsychologie und das Big-Five-Modell. Erkläre Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Neurotizismus anhand konkreter Verhaltensbeispiele. Diskutiere Messung, Stabilität, Veränderbarkeit und die Bedeutung situativer Einflüsse. Vergleiche wissenschaftlich fundierte Persönlichkeitsdimensionen mit populären Typentests, ohne Menschen in starre Kategorien einzuteilen. Integriere zwei Fallstudien und praktische Interpretationsübungen.",
+      "goal": "Ich kann individuelle Unterschiede differenziert beschreiben und Persönlichkeit von situativen Einflüssen unterscheiden.",
+      "output": "Zwei differenzierte Persönlichkeitsprofile und ein Vergleich wissenschaftlicher und populärer Modelle.",
+      "minimum": "Drei Big-Five-Dimensionen erklären und auf ein fiktives Beispiel anwenden.",
+      "order": 27,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_26",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Selbstbild, Fremdbild und soziale Identität",
+      "task": "1. Untersuche Selbstkonzept, Selbstwert und soziale Identität als unterschiedliche psychologische Konstrukte. 2. Beschreibe drei soziale Rollen, in denen du dich unterschiedlich verhältst. 3. Analysiere, welche Erwartungen und Gruppenzugehörigkeiten dein Verhalten beeinflussen könnten. 4. Vergleiche dein eigenes Selbstbild mit konkretem, freiwillig eingeholtem Feedback oder beobachtbaren Beispielen.",
+      "module": "09 | Persönlichkeit und individuelle Unterschiede",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zu Self-Concept und Social Identity Theory über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über Selbstkonzept, Selbstwert, soziale Rollen und soziale Identität. Erkläre, wie Menschen Vorstellungen über sich selbst entwickeln und wie soziale Rückmeldungen sowie Gruppenzugehörigkeiten diese beeinflussen. Nutze Beispiele aus Beruf, Freundeskreis, Familie und öffentlichen Auftritten. Unterscheide wissenschaftliche Modelle von vereinfachenden Selbsthilfekonzepten. Entwickle eine strukturierte Selbstbild-Fremdbild-Analyse mit Reflexionsfragen und überprüfbaren Beobachtungskriterien.",
+      "goal": "Ich kann mein eigenes Verhalten im Zusammenhang mit Selbstbild, Rollen und sozialen Erwartungen reflektieren.",
+      "output": "Eine Selbstbildanalyse mit drei Rollen und einem Vergleich zwischen Selbsteinschätzung und Beobachtungen.",
+      "minimum": "Zwei soziale Rollen beschreiben und einen Verhaltensunterschied psychologisch erklären.",
+      "order": 28,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_27",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Wie Gruppendruck unsere Entscheidungen verändert",
+      "task": "1. Untersuche normative und informationelle soziale Einflussnahme. 2. Analysiere klassische Konformitätsexperimente hinsichtlich Aufbau, Ergebnissen und Grenzen. 3. Beschreibe zwei Alltagssituationen, in denen Menschen sich einer Gruppenmeinung anpassen könnten. 4. Entwickle drei Strategien, um in Gruppen eigenständig und gleichzeitig respektvoll zu urteilen.",
+      "module": "10 | Gruppen und Gesellschaft",
+      "material": "Quellen: OpenStax Psychology 2e; Originalforschung von Solomon Asch über https://scholar.google.com/. KI-PROMPT: Erstelle eine vertiefende Lektion über Konformität und Gruppendruck. Erkläre normative und informationelle Einflussnahme sowie die Bedeutung von Mehrheiten, Unsicherheit und sozialer Zugehörigkeit. Stelle klassische Asch-Experimente mit ihren methodischen und historischen Grenzen dar. Nutze moderne Beispiele aus sozialen Medien, Freundeskreisen, Teams und gesellschaftlichen Debatten. Entwickle Fallanalysen und ein praktisches Training zum begründeten Widerspruch.",
+      "goal": "Ich kann erkennen, wann Gruppenmeinungen meine Urteile beeinflussen, und bewusster eigenständige Entscheidungen treffen.",
+      "output": "Zwei Gruppenanalysen und ein persönlicher Leitfaden zum Umgang mit Gruppendruck.",
+      "minimum": "Eine Situation beschreiben, in der Gruppendruck eine Entscheidung beeinflusst.",
+      "order": 29,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_28",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Gehorsam, Autorität und persönliche Verantwortung",
+      "task": "1. Untersuche, wie Autorität, institutionelle Rollen und situative Erwartungen Verhalten beeinflussen können. 2. Analysiere die Milgram-Experimente unter Berücksichtigung ihrer Ergebnisse, methodischen Kritik und ethischen Probleme. 3. Übertrage die Erkenntnisse vorsichtig auf zwei moderne Organisationssituationen. 4. Entwickle einen Entscheidungsleitfaden für Situationen, in denen Anweisungen mit eigenen moralischen Überzeugungen kollidieren.",
+      "module": "10 | Gruppen und Gesellschaft",
+      "material": "Quellen: Originalforschung von Stanley Milgram und spätere kritische Analysen über https://scholar.google.com/; OpenStax Psychology 2e. KI-PROMPT: Entwickle eine wissenschaftlich und ethisch reflektierte Lektion über Autoritätsgehorsam. Erkläre die Milgram-Experimente, ihre Durchführung, zentralen Befunde, Kritikpunkte und ethischen Kontroversen. Untersuche situative Faktoren, Verantwortungszuschreibung und institutionellen Einfluss. Vermeide pauschale Aussagen darüber, dass Menschen grundsätzlich blind gehorchen. Nutze Fallbeispiele aus Unternehmen, Bildung und gesellschaftlichen Institutionen. Entwickle eine praktische Übung zur moralischen Entscheidungsfindung unter Autoritätsdruck.",
+      "goal": "Ich kann Autoritätseinfluss kritisch analysieren und persönliche Verantwortung auch unter sozialem Druck reflektieren.",
+      "output": "Eine kritische Studienanalyse und ein Leitfaden für Entscheidungen unter Autoritätsdruck.",
+      "minimum": "Einen zentralen Mechanismus des Autoritätsgehorsams erklären und kritisch einordnen.",
+      "order": 30,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_29",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Wir gegen die anderen: Wie Vorurteile entstehen",
+      "task": "1. Unterscheide soziale Kategorisierung, Stereotype, Vorurteile und Diskriminierung. 2. Untersuche Eigengruppenbevorzugung und soziale Identitätsprozesse anhand wissenschaftlicher Experimente. 3. Analysiere zwei gesellschaftliche Beispiele, in denen Gruppenzugehörigkeit Wahrnehmung und Bewertung beeinflusst. 4. Entwickle konkrete Maßnahmen, die vorschnelle Gruppenzuschreibungen reduzieren können.",
+      "module": "10 | Gruppen und Gesellschaft",
+      "material": "Quellen: Forschung von Henri Tajfel und John Turner zur Social Identity Theory; Forschung zu Intergroup Contact über https://scholar.google.com/. KI-PROMPT: Erstelle eine fundierte Lektion über soziale Kategorisierung, Eigengruppenbevorzugung, Stereotype, Vorurteile und Diskriminierung. Erkläre die Social Identity Theory und klassische Minimalgruppenexperimente. Unterscheide individuelle Vorurteile von strukturellen gesellschaftlichen Bedingungen. Nutze differenzierte Beispiele aus Arbeitswelt, Medien und gesellschaftlichen Konflikten. Erläutere Forschung zu Vorurteilsreduktion und die Grenzen einzelner Maßnahmen. Integriere zwei Fallanalysen und eine Reflexionsübung.",
+      "goal": "Ich kann psychologische Mechanismen hinter Gruppendenken und Vorurteilen erklären und differenziert beurteilen.",
+      "output": "Zwei gesellschaftliche Fallanalysen und drei begründete Maßnahmen gegen vorschnelle Gruppenzuschreibungen.",
+      "minimum": "Den Unterschied zwischen Stereotyp, Vorurteil und Diskriminierung an einem Beispiel erklären.",
+      "order": 31,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_30",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum Menschen in Gruppen anders handeln",
+      "task": "1. Untersuche soziale Erleichterung, soziales Faulenzen und Verantwortungsdiffusion. 2. Analysiere drei Situationen aus Teamarbeit, Gruppenprojekten und öffentlichem Verhalten. 3. Erkläre, welche Bedingungen individuelles Engagement fördern oder reduzieren könnten. 4. Entwickle einen konkreten Maßnahmenplan für eine produktivere Zusammenarbeit in einer kleinen Gruppe.",
+      "module": "10 | Gruppen und Gesellschaft",
+      "material": "Quellen: OpenStax Psychology 2e; Forschung zu Social Facilitation, Social Loafing und Bystander Intervention über https://scholar.google.com/. KI-PROMPT: Entwickle eine vertiefende Lektion darüber, wie Gruppensituationen individuelles Verhalten verändern. Erkläre soziale Erleichterung, soziales Faulenzen, Verantwortungsdiffusion und relevante Einflussfaktoren. Diskutiere klassische Experimente und ihre Grenzen. Nutze realistische Beispiele aus Projektteams, Unterricht, öffentlichen Situationen und digitaler Zusammenarbeit. Entwickle eine Gruppenanalyse sowie konkrete Interventionen zur Verbesserung von Verantwortung und Zusammenarbeit.",
+      "goal": "Ich kann gruppenbedingte Verhaltensänderungen erkennen und Zusammenarbeit psychologisch fundierter gestalten.",
+      "output": "Drei Fallanalysen und ein Maßnahmenplan für effektive Gruppenarbeit.",
+      "minimum": "Ein Gruppenproblem analysieren und eine konkrete Verbesserungsmaßnahme entwickeln.",
+      "order": 32,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_31",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Polarisierung: Warum Diskussionen Menschen auseinanderbringen",
+      "task": "1. Untersuche Gruppenpolarisierung, motiviertes Denken und selektive Informationssuche. 2. Analysiere eine öffentliche Diskussion anhand ausgewählter Aussagen und Argumentationsmuster. 3. Unterscheide sachliche Meinungsverschiedenheiten von identitätsbezogener Abwehr. 4. Entwickle einen Gesprächsansatz, der unterschiedliche Positionen fair darstellt und gemeinsame Prüfkriterien ermöglicht.",
+      "module": "10 | Gruppen und Gesellschaft",
+      "material": "Quellen: Forschung zu Group Polarization, Motivated Reasoning und Political Psychology über https://scholar.google.com/. KI-PROMPT: Erstelle eine wissenschaftlich fundierte Lektion über gesellschaftliche Polarisierung und psychologische Mechanismen öffentlicher Meinungsbildung. Erkläre Gruppenpolarisierung, motiviertes Denken, Identitätsschutz und selektive Informationsverarbeitung. Diskutiere differenziert, welche Rolle soziale Medien spielen können und welche verbreiteten Behauptungen über Filterblasen umstritten sind. Verwende neutrale Beispiele gesellschaftlicher Debatten. Entwickle eine Analyseübung und ein Gesprächsverfahren für faire, erkenntnisorientierte Diskussionen.",
+      "goal": "Ich kann psychologische Ursachen polarisierter Diskussionen analysieren und sachlicher mit Meinungsunterschieden umgehen.",
+      "output": "Eine strukturierte Diskussionsanalyse und ein Leitfaden für konstruktive Meinungsverschiedenheiten.",
+      "minimum": "Zwei psychologische Mechanismen einer polarisierten Diskussion identifizieren.",
+      "order": 33,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_32",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Überzeugen ohne Manipulation: Die Psychologie der Einstellungsänderung",
+      "task": "1. Untersuche das Elaboration Likelihood Model und die Unterschiede zwischen intensiver und oberflächlicher Informationsverarbeitung. 2. Analysiere zwei Werbe- oder Präsentationsbeispiele hinsichtlich Argumentqualität, Glaubwürdigkeit und Verarbeitungsvoraussetzungen. 3. Entwickle zwei Versionen einer sachlichen Botschaft für Zielgruppen mit unterschiedlichem Vorwissen und Interesse. 4. Begründe deine Entscheidungen und prüfe beide Versionen auf Transparenz und Fairness.",
+      "module": "11 | Überzeugung und Einfluss",
+      "material": "Quellen: Richard Petty und John Cacioppo, Forschung zum Elaboration Likelihood Model über https://scholar.google.com/; Robert Cialdini, Influence. KI-PROMPT: Erstelle eine ausführliche Lektion über Einstellungsänderung und Persuasion. Erkläre das Elaboration Likelihood Model, Argumentqualität, Motivation, Fähigkeit zur Informationsverarbeitung und die Rolle peripherer Hinweise. Diskutiere, warum die Verarbeitungswege keine starren Persönlichkeitstypen darstellen. Nutze Beispiele aus Präsentationen, Marketing und gesellschaftlicher Kommunikation. Entwickle zwei vollständige Fallanalysen und eine praktische Aufgabe zur ethisch verantwortlichen Gestaltung überzeugender Botschaften.",
+      "goal": "Ich kann überzeugende Botschaften an die Verarbeitungssituation meines Publikums anpassen und ihre psychologischen Wirkmechanismen erklären.",
+      "output": "Zwei zielgruppengerechte Botschaften mit wissenschaftlich begründeter Gestaltung.",
+      "minimum": "Eine Botschaft mit einem starken Sachargument und einem passenden Glaubwürdigkeitshinweis formulieren.",
+      "order": 34,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_33",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Cialdinis Einflussprinzipien kritisch anwenden",
+      "task": "1. Erarbeite die Einflussprinzipien Reziprozität, Commitment und Konsistenz, soziale Bewährtheit, Sympathie, Autorität, Knappheit und Einheit. 2. Suche vier reale Beispiele aus Marketing oder Alltagskommunikation. 3. Analysiere jeweils den vermuteten Mechanismus und mögliche alternative Erklärungen. 4. Überarbeite zwei Beispiele so, dass sie transparent und ohne irreführende Einflussnahme funktionieren.",
+      "module": "11 | Überzeugung und Einfluss",
+      "material": "Quelle: Robert Cialdini, Influence: The Psychology of Persuasion; ergänzende empirische Forschung über https://scholar.google.com/. KI-PROMPT: Entwickle eine vertiefende Lektion über die sieben von Robert Cialdini beschriebenen Einflussprinzipien. Erkläre jedes Prinzip anhand eines konkreten Beispiels aus Marketing, Kommunikation oder Alltag. Unterscheide theoretische Plausibilität, experimentelle Befunde und kontextabhängige Wirksamkeit. Analysiere ethische Grenzen, insbesondere künstliche Knappheit, falsche Autorität und irreführende soziale Bewährtheit. Entwickle vier Fallstudien und eine Übung zur transparenten Anwendung der Prinzipien.",
+      "goal": "Ich kann verbreitete Einflussstrategien erkennen, kritisch bewerten und verantwortungsvoll einsetzen.",
+      "output": "Vier analysierte Einflussbeispiele und zwei ethisch überarbeitete Kommunikationsmaßnahmen.",
+      "minimum": "Zwei Einflussprinzipien anhand realer Beispiele erklären.",
+      "order": 35,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_34",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Widerstand gegen Überzeugungsversuche verstehen",
+      "task": "1. Untersuche psychologische Reaktanz und die Bedeutung wahrgenommener Entscheidungsfreiheit. 2. Analysiere drei Aussagen, die durch Druck oder Bevormundung Widerstand auslösen könnten. 3. Formuliere die Aussagen so um, dass Wahlfreiheit, sachliche Gründe und Respekt deutlicher werden. 4. Entwickle ein kurzes Gesprächsszenario, in dem du eine andere Person überzeugst, ohne ihre Autonomie einzuschränken.",
+      "module": "11 | Überzeugung und Einfluss",
+      "material": "Quellen: Forschung von Jack Brehm zu Psychological Reactance über https://scholar.google.com/; Self-Determination Theory, https://selfdeterminationtheory.org/. KI-PROMPT: Erstelle eine wissenschaftlich fundierte Lektion über psychologische Reaktanz. Erkläre, warum wahrgenommene Einschränkungen der Entscheidungsfreiheit Widerstand auslösen können und welche individuellen und situativen Faktoren eine Rolle spielen. Untersuche die Bedeutung von Sprache, Druck, Drohungen und Autonomieunterstützung. Nutze Beispiele aus Partnerschaft, Marketing, Erziehung und beruflicher Kommunikation. Entwickle konkrete Umformulierungsübungen und ein realistisches Gesprächstraining.",
+      "goal": "Ich kann erkennen, wann Überzeugungsversuche unnötigen Widerstand auslösen, und autonomiefördernder kommunizieren.",
+      "output": "Drei überarbeitete Aussagen und ein Gesprächsszenario mit psychologischer Begründung.",
+      "minimum": "Eine druckvolle Aufforderung in eine respektvolle, begründete Bitte umformulieren.",
+      "order": 36,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_35",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Verhandlungspsychologie: Interessen statt Positionen",
+      "task": "1. Unterscheide Positionen, Interessen, Alternativen und Verhandlungsspielräume. 2. Analysiere einen Konflikt über Zeit, Geld oder Aufgabenverteilung. 3. Entwickle mindestens drei mögliche Lösungen, die unterschiedliche Interessen berücksichtigen. 4. Simuliere eine Verhandlung und überprüfe das Ergebnis anhand von Fairness, Umsetzbarkeit und beiderseitigem Nutzen.",
+      "module": "11 | Überzeugung und Einfluss",
+      "material": "Quellen: Fisher, Ury und Patton, Getting to Yes; Forschung zu Negotiation Psychology über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über die psychologischen Grundlagen erfolgreicher Verhandlungen. Erkläre Interessen und Positionen, BATNA, Ankereffekte, Fairnesswahrnehmung, Reziprozität und emotionale Dynamiken. Unterscheide kooperative und kompetitive Verhandlungssituationen. Nutze ein vollständiges Fallbeispiel mit unterschiedlichen Interessen und begrenzten Ressourcen. Entwickle ein praktisches Verhandlungstraining mit Vorbereitung, Dialog und Bewertung. Berücksichtige Machtunterschiede und realistische Grenzen von Win-win-Lösungen.",
+      "goal": "Ich kann Verhandlungen psychologisch fundiert vorbereiten und Lösungen entwickeln, die tatsächliche Interessen berücksichtigen.",
+      "output": "Eine Verhandlungsanalyse mit Interessenübersicht, Alternativen und simuliertem Ergebnis.",
+      "minimum": "In einem Konflikt zwei Positionen und die dahinterliegenden Interessen unterscheiden.",
+      "order": 37,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_36",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum Geschichten stärker wirken als reine Fakten",
+      "task": "1. Untersuche Narrative Transportation, Identifikation und die Rolle konkreter Beispiele beim Verstehen von Informationen. 2. Vergleiche eine rein sachliche Erklärung mit einer erzählerischen Darstellung desselben Inhalts. 3. Entwickle eine kurze Geschichte, die ein psychologisches oder gesellschaftliches Thema verständlich macht. 4. Überprüfe, ob die Geschichte sachlich korrekt bleibt und die zentrale Aussage tatsächlich unterstützt.",
+      "module": "12 | Präsentationspsychologie",
+      "material": "Quellen: Forschung von Melanie Green und Timothy Brock zu Narrative Transportation über https://scholar.google.com/; Forschung zu Storytelling und Persuasion. KI-PROMPT: Erstelle eine tiefgehende Lektion über die Psychologie von Geschichten. Erkläre Narrative Transportation, Identifikation, mentale Simulation, emotionale Beteiligung und die Verarbeitung narrativer Informationen. Untersuche, wann Geschichten Verständnis und Erinnerung fördern können und wann sie durch Einzelfallverzerrungen irreführen. Nutze Beispiele aus Präsentationen, gesellschaftlichen Videos und Marketing. Entwickle eine vollständige Übung, bei der ein sachlicher Inhalt in eine glaubwürdige Geschichte übertragen wird.",
+      "goal": "Ich kann Geschichten gezielt einsetzen, um komplexe Inhalte verständlich und emotional zugänglich zu machen, ohne Fakten zu verzerren.",
+      "output": "Eine sachliche und eine erzählerische Version derselben Botschaft mit Wirkungsanalyse.",
+      "minimum": "Eine kurze Geschichte mit Ausgangssituation, Konflikt und Erkenntnis entwickeln.",
+      "order": 38,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_37",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Präsentationen auf das Denken des Publikums ausrichten",
+      "task": "1. Untersuche, wie Vorwissen, Erwartungen, Motivation und kognitive Belastung die Aufnahme einer Präsentation beeinflussen. 2. Wähle ein komplexes Thema aus Psychologie, Wirtschaft oder Technik. 3. Entwickle zwei unterschiedliche Erklärungsstrukturen für Anfänger und fachkundige Zuhörer. 4. Teste eine Erklärung oder prüfe beide anhand konkreter Kriterien für Verständlichkeit und Informationsdichte.",
+      "module": "12 | Präsentationspsychologie",
+      "material": "Quellen: Richard Mayer, Multimedia Learning; Forschung zu Cognitive Load Theory über https://scholar.google.com/. KI-PROMPT: Entwickle eine ausführliche Lektion über publikumsorientierte Informationsvermittlung. Erkläre Vorwissen, mentale Modelle, kognitive Belastung, Signaling, Segmentierung und die Verbindung von Sprache und Visualisierung. Stelle zentrale Prinzipien der Multimedia-Learning-Forschung mit wissenschaftlichen Einschränkungen vor. Nutze ein komplexes technisches oder wirtschaftliches Thema als durchgängiges Beispiel. Entwickle eine Übung zur Anpassung derselben Präsentation an zwei Zielgruppen und einen Bewertungsbogen für Verständlichkeit.",
+      "goal": "Ich kann Präsentationen an das Vorwissen und die Informationsverarbeitung meines Publikums anpassen.",
+      "output": "Zwei unterschiedlich strukturierte Erklärungen desselben Themas mit Begründung.",
+      "minimum": "Eine komplexe Erklärung für fachfremde Zuhörer verständlich umformulieren.",
+      "order": 39,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_38",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Glaubwürdigkeit und Präsenz beim Sprechen",
+      "task": "1. Untersuche die Bedeutung von wahrgenommener Kompetenz, Vertrauenswürdigkeit, Stimme und Sprechverhalten. 2. Analysiere zwei kurze Vorträge hinsichtlich konkreter, beobachtbarer Merkmale. 3. Nimm eine zweiminütige eigene Erklärung auf und bewerte Sprechtempo, Pausen, Verständlichkeit und Argumentation. 4. Wiederhole die Aufnahme mit zwei gezielten Veränderungen und vergleiche die Ergebnisse.",
+      "module": "12 | Präsentationspsychologie",
+      "material": "Quellen: Forschung zu Source Credibility, Public Speaking und Vocal Communication über https://scholar.google.com/. KI-PROMPT: Erstelle eine wissenschaftlich fundierte Lektion über Glaubwürdigkeit und kommunikative Präsenz. Erkläre wahrgenommene Kompetenz, Vertrauenswürdigkeit, Sprechtempo, Pausen, Prosodie und den Zusammenhang zwischen Vortrag und Publikumsurteil. Unterscheide beobachtbare Verhaltensweisen von unbelegten Körpersprache-Regeln. Nutze konkrete Video- und Audioanalysen. Entwickle ein strukturiertes Training mit zwei Aufnahmedurchgängen und einem nachvollziehbaren Bewertungsraster.",
+      "goal": "Ich kann meine Wirkung als Sprecher anhand konkreter Merkmale analysieren und gezielt verbessern.",
+      "output": "Zwei eigene Kurzaufnahmen und ein dokumentierter Vergleich mit Verbesserungskriterien.",
+      "minimum": "Eine einminütige Erklärung aufnehmen und eine konkrete Verbesserung umsetzen.",
+      "order": 40,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_39",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Eine psychologisch fundierte Kurzpräsentation entwickeln",
+      "task": "1. Wähle ein anspruchsvolles Thema und definiere eine konkrete Zielgruppe sowie eine zentrale Erkenntnis. 2. Entwickle eine fünfminütige Präsentation mit aufmerksamkeitsstarkem Einstieg, verständlicher Struktur, einem passenden Beispiel und einem klaren Abschluss. 3. Begründe mindestens fünf Gestaltungsentscheidungen mithilfe bisher gelernter psychologischer Konzepte. 4. Halte die Präsentation, dokumentiere Rückmeldungen und überarbeite mindestens zwei Stellen.",
+      "module": "12 | Präsentationspsychologie",
+      "material": "Quellen: Richard Mayer, Multimedia Learning; Forschung zu Attention, Memory, Narrative Transportation und Source Credibility über https://scholar.google.com/. KI-PROMPT: Erstelle eine anwendungsorientierte Vertiefungslektion zur psychologischen Gestaltung einer fünfminütigen Präsentation. Verbinde Aufmerksamkeit, kognitive Belastung, Gedächtnis, Storytelling und Glaubwürdigkeit zu einem nachvollziehbaren Gestaltungsprozess. Nutze ein anspruchsvolles Beispiel aus Wirtschaftsinformatik oder Gesellschaft. Erkläre jede Gestaltungsentscheidung anhand psychologischer Mechanismen. Entwickle eine Schritt-für-Schritt-Arbeitsvorlage, eine Checkliste für den Vortrag und einen Bewertungsbogen für Feedback. Bevorzuge kurze, aussagekräftige Folientitel und lasse die ausführliche Erklärung im gesprochenen Vortrag.",
+      "goal": "Ich kann eine vollständige Präsentation psychologisch begründet planen, halten und anhand von Feedback verbessern.",
+      "output": "Eine fertige fünfminütige Präsentation mit psychologischer Gestaltungsbegründung und Feedbackprotokoll.",
+      "minimum": "Einen zweiminütigen Vortrag mit bewusst gestaltetem Einstieg, Hauptgedanken und Abschluss halten.",
+      "order": 41,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_40",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Kaufentscheidungen: Warum wir Produkte wirklich wählen",
+      "task": "1. Untersuche die Rolle von Bedürfnissen, Gewohnheiten, Erwartungen, Emotionen und situativen Faktoren bei Kaufentscheidungen. 2. Analysiere zwei eigene oder fiktive Kaufentscheidungen mit unterschiedlichen finanziellen und emotionalen Bedeutungen. 3. Unterscheide tatsächliche Entscheidungsfaktoren von nachträglichen Rechtfertigungen. 4. Entwickle eine psychologische Entscheidungslandkarte für einen konkreten Produktkauf.",
+      "module": "13 | Konsumentenpsychologie und Marketing",
+      "material": "Quellen: Forschung zu Consumer Psychology und Consumer Decision Making über https://scholar.google.com/; OpenStax Psychology 2e. KI-PROMPT: Entwickle eine ausführliche Lektion über psychologische Mechanismen von Konsumentscheidungen. Erkläre Bedürfnisse, Präferenzen, Gewohnheiten, Emotionen, soziale Einflüsse und begrenzte Informationsverarbeitung. Unterscheide geplante, impulsive und routinisierte Kaufentscheidungen. Diskutiere die Grenzen vereinfachter Kauftrichtermodelle. Nutze realistische Beispiele aus Technikprodukten, Kleidung und digitalen Dienstleistungen. Entwickle zwei Fallanalysen und eine strukturierte Entscheidungslandkarte.",
+      "goal": "Ich kann Kaufentscheidungen als Zusammenspiel psychologischer und situativer Faktoren analysieren.",
+      "output": "Zwei Kaufentscheidungsanalysen und eine psychologische Entscheidungslandkarte.",
+      "minimum": "Eine Kaufentscheidung anhand von vier möglichen Einflussfaktoren erklären.",
+      "order": 42,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_41",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Preispsychologie: Warum 49 Euro anders wirken als 50 Euro",
+      "task": "1. Untersuche Referenzpreise, Ankereffekte, Preisendungen und den Einfluss von Vergleichsangeboten. 2. Analysiere drei reale Preispräsentationen aus Onlineshops oder Werbung. 3. Entwickle zwei alternative, sachlich korrekte Preispräsentationen für dasselbe fiktive Produkt. 4. Bewerte ihre möglichen Wirkungen und die Grenzen der zugrunde liegenden Forschung.",
+      "module": "13 | Konsumentenpsychologie und Marketing",
+      "material": "Quellen: Forschung zu Reference Prices, Price Endings und Anchoring über https://scholar.google.com/; Forschung zu Behavioral Pricing. KI-PROMPT: Erstelle eine vertiefende Lektion zur Preispsychologie. Erkläre Referenzpreise, Ankereffekte, Preisendungen, relative Preiswahrnehmung und Vergleichsangebote. Untersuche, unter welchen Bedingungen einzelne Effekte auftreten und weshalb sie nicht bei jedem Produkt oder jeder Zielgruppe gleich funktionieren. Nutze konkrete Beispiele aus E-Commerce und Abonnementmodellen. Entwickle eine kritische Analyse realer Preisgestaltungen und eine Übung zur transparenten Preispräsentation. Vermeide unbelegte Aussagen über garantierte Umsatzsteigerungen.",
+      "goal": "Ich kann psychologische Preisgestaltung erkennen, erklären und kritisch bewerten.",
+      "output": "Drei Preisanalysen und zwei alternative Preispräsentationen mit Begründung.",
+      "minimum": "Eine Preisgestaltung analysieren und den möglichen Referenz- oder Ankereffekt erklären.",
+      "order": 43,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_42",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Wie Marken Gefühle und Identität beeinflussen",
+      "task": "1. Untersuche assoziatives Lernen, Markenassoziationen und symbolischen Konsum. 2. Analysiere zwei Marken hinsichtlich Bildsprache, Tonalität, versprochener Identität und wiederkehrender Assoziationen. 3. Unterscheide tatsächliche Produkteigenschaften von emotionalen und sozialen Bedeutungen. 4. Entwickle ein kleines Markenprofil für ein fiktives Produkt mit klar begründeten psychologischen Entscheidungen.",
+      "module": "13 | Konsumentenpsychologie und Marketing",
+      "material": "Quellen: Forschung zu Brand Associations, Associative Learning und Consumer Identity über https://scholar.google.com/. KI-PROMPT: Entwickle eine wissenschaftlich fundierte Lektion über Markenwahrnehmung und Konsumentenidentität. Erkläre assoziatives Lernen, Gedächtnisnetzwerke, Markenassoziationen, soziale Identität und symbolischen Konsum. Zeige, wie Marken durch wiederholte Erfahrungen und Kommunikation Bedeutung erhalten können. Nutze zwei bekannte Marken als illustrative Beispiele, ohne unbelegte Aussagen über deren interne Strategien zu machen. Entwickle eine Markenanalyse und eine praktische Übung zur Gestaltung einer konsistenten, transparenten Markenidentität.",
+      "goal": "Ich kann erklären, wie Marken psychologische Bedeutung entwickeln und welche Rolle Identität bei Kaufentscheidungen spielt.",
+      "output": "Zwei Markenanalysen und ein psychologisch begründetes Markenprofil.",
+      "minimum": "Drei Assoziationen einer Marke identifizieren und ihre mögliche Entstehung erklären.",
+      "order": 44,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_43",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Dark Patterns: Wenn digitales Design Verhalten manipuliert",
+      "task": "1. Untersuche, wie Defaults, Reibung, Knappheitssignale und irreführende Gestaltung digitale Entscheidungen beeinflussen können. 2. Analysiere drei reale Benutzeroberflächen auf mögliche manipulative Muster. 3. Dokumentiere die betroffenen Entscheidungen und die vermuteten psychologischen Mechanismen. 4. Entwickle für eine Oberfläche eine transparentere Alternative, die Nutzerautonomie respektiert.",
+      "module": "13 | Konsumentenpsychologie und Marketing",
+      "material": "Quellen: Deceptive Patterns, https://www.deceptive.design/; Forschung zu Dark Patterns und Choice Architecture über https://scholar.google.com/. KI-PROMPT: Erstelle eine tiefgehende Lektion über manipulative digitale Benutzeroberflächen. Erkläre Defaults, Entscheidungsarchitektur, Reibung, Verlustaversion, künstliche Dringlichkeit und irreführende Informationsgestaltung. Unterscheide hilfreiches Nudging von Täuschung und unzulässiger Manipulation. Nutze Beispiele aus Cookie-Bannern, Abonnements und Onlineshops. Entwickle eine systematische UX-Analyse und eine praktische Redesign-Aufgabe mit Kriterien für Transparenz, Verständlichkeit und Entscheidungsfreiheit.",
+      "goal": "Ich kann manipulative Gestaltungsmuster in digitalen Produkten erkennen und nutzerfreundliche Alternativen entwickeln.",
+      "output": "Drei dokumentierte Interface-Analysen und ein ethisch begründeter Redesign-Vorschlag.",
+      "minimum": "Ein Dark Pattern identifizieren und eine transparentere Alternative beschreiben.",
+      "order": 45,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_44",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Social Media: Warum wir immer weiter scrollen",
+      "task": "1. Untersuche Belohnungslernen, Gewohnheiten, soziale Rückmeldungen und Aufmerksamkeitssteuerung im Kontext digitaler Plattformen. 2. Beobachte eine eigene Social-Media-Nutzungssituation und dokumentiere Auslöser, Nutzungsverlauf und Gründe für das Beenden. 3. Analysiere mindestens drei konkrete Designmerkmale einer Plattform. 4. Entwickle eine kleine Veränderung deiner Nutzungsumgebung und definiere, wie du ihre Wirkung überprüfen würdest.",
+      "module": "14 | Medienpsychologie",
+      "material": "Quellen: Forschung zu Social Media Use, Habit Formation und Reinforcement Learning über https://scholar.google.com/; APA, https://www.apa.org/. KI-PROMPT: Erstelle eine wissenschaftlich differenzierte Lektion über die Psychologie sozialer Medien. Erkläre Gewohnheitsbildung, soziale Belohnungen, variable Verstärkung, Aufmerksamkeitslenkung und Nutzungsmotive. Diskutiere kritisch, welche Aussagen über Dopamin, Sucht und algorithmische Manipulation wissenschaftlich gerechtfertigt sind. Vermeide vereinfachende Erklärungen, nach denen jede intensive Nutzung automatisch eine Abhängigkeit darstellt. Nutze konkrete Plattformfunktionen als Beispiele und entwickle eine persönliche Nutzungsanalyse sowie eine überprüfbare Verhaltensänderung.",
+      "goal": "Ich kann mein digitales Nutzungsverhalten psychologisch analysieren und bewusster gestalten.",
+      "output": "Ein Nutzungsprotokoll, eine Analyse von drei Designmerkmalen und ein Veränderungsexperiment.",
+      "minimum": "Eine Social-Media-Nutzungssituation beobachten und ihren wichtigsten Auslöser identifizieren.",
+      "order": 46,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_45",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Soziale Vergleiche und das eigene Selbstwertgefühl",
+      "task": "1. Untersuche die Theorie sozialer Vergleiche und unterscheide aufwärtsgerichtete und abwärtsgerichtete Vergleiche. 2. Analysiere drei typische Situationen aus sozialen Medien, Beruf oder Freundeskreis. 3. Beschreibe, unter welchen Bedingungen Vergleiche motivierend oder belastend wirken könnten. 4. Entwickle zwei Strategien für einen bewussteren Umgang mit sozialen Vergleichen.",
+      "module": "14 | Medienpsychologie",
+      "material": "Quellen: Forschung von Leon Festinger zur Social Comparison Theory und neuere Forschung zu Social Media und Wellbeing über https://scholar.google.com/. KI-PROMPT: Entwickle eine vertiefende Lektion über soziale Vergleiche und Selbstbewertung. Erkläre aufwärtsgerichtete und abwärtsgerichtete Vergleiche, Identifikation, Kontrast, Selbstwert und individuelle Unterschiede. Diskutiere differenziert die Forschung zum Zusammenhang zwischen sozialen Medien und psychischem Wohlbefinden. Unterscheide Korrelation von Kausalität und vermeide pauschale Aussagen über negative Medienwirkungen. Entwickle drei Fallanalysen und eine praktische Reflexionsübung.",
+      "goal": "Ich kann erkennen, wie soziale Vergleiche meine Selbstbewertung beeinflussen, und konstruktiver damit umgehen.",
+      "output": "Drei Vergleichsanalysen und zwei persönlich passende Umgangsstrategien.",
+      "minimum": "Einen sozialen Vergleich analysieren und seine mögliche emotionale Wirkung erklären.",
+      "order": 47,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_46",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Warum sich Falschinformationen so überzeugend anfühlen",
+      "task": "1. Untersuche Vertrautheitseffekte, Wiederholung, Quellenbewertung und motiviertes Denken. 2. Analysiere zwei öffentliche Behauptungen hinsichtlich Quelle, Belegen und sprachlicher Gestaltung. 3. Recherchiere unabhängige Informationen zur Überprüfung der Aussagen. 4. Entwickle eine fünfstufige Prüfroutine für fragwürdige Inhalte in sozialen Medien.",
+      "module": "14 | Medienpsychologie",
+      "material": "Quellen: Forschung zum Illusory Truth Effect und zu Misinformation über https://scholar.google.com/; Stanford History Education Group beziehungsweise Civic Online Reasoning, https://cor.stanford.edu/. KI-PROMPT: Erstelle eine wissenschaftlich fundierte Lektion über die Psychologie von Desinformation. Erkläre den Illusory Truth Effect, Wiederholung, Vertrautheit, Quellenheuristiken und motiviertes Denken. Diskutiere, warum Menschen auch ohne bewusste Leichtgläubigkeit auf irreführende Informationen reagieren können. Erkläre Lateral Reading und die Überprüfung unabhängiger Quellen. Entwickle zwei realistische Faktencheck-Fallstudien und eine praktische Prüfroutine. Verwende keine erfundenen Studien oder unbelegten aktuellen Behauptungen.",
+      "goal": "Ich kann psychologische Mechanismen hinter glaubwürdig wirkenden Falschinformationen erkennen und Informationen systematisch überprüfen.",
+      "output": "Zwei dokumentierte Faktenchecks und eine persönliche Prüfroutine.",
+      "minimum": "Eine fragwürdige Behauptung mithilfe zweier unabhängiger Quellen überprüfen.",
+      "order": 48,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_47",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Psychologie filmischer Wirkung: Emotionen durch Bilder erzeugen",
+      "task": "1. Untersuche, wie Bildausschnitt, Perspektive, Bewegung, Rhythmus und Ton die Wahrnehmung einer Filmszene beeinflussen können. 2. Analysiere eine kurze Filmszene hinsichtlich ihrer emotionalen und narrativen Wirkung. 3. Plane zwei unterschiedliche Inszenierungen derselben einfachen Handlung. 4. Erstelle ein Storyboard oder filme kurze Testaufnahmen und vergleiche die beabsichtigten Wirkungen.",
+      "module": "15 | Film und visuelle Kommunikation",
+      "material": "Quellen: David Bordwell und Kristin Thompson, Film Art: An Introduction; Forschung zu Film Cognition und Emotion über https://scholar.google.com/. KI-PROMPT: Entwickle eine anspruchsvolle Lektion über die psychologischen Grundlagen filmischer Wirkung. Erkläre visuelle Aufmerksamkeit, räumliche Orientierung, Perspektivübernahme, emotionale Bewertung und die Rolle audiovisueller Hinweise. Analysiere, wie Kameraabstand, Bildkomposition, Bewegung, Schnitt und Ton gemeinsam Bedeutung erzeugen können. Unterscheide empirische Wahrnehmungsforschung von filmästhetischen Gestaltungsregeln. Nutze ein konkretes Beispiel einer Person auf dem Weg durch eine Stadt. Entwickle eine praktische Übung mit zwei unterschiedlich inszenierten Versionen derselben Handlung, die auch mit einer Actionkamera umgesetzt werden kann.",
+      "goal": "Ich kann filmische Gestaltungsmittel anhand ihrer möglichen psychologischen Wirkung auswählen und bewusst einsetzen.",
+      "output": "Eine Szenenanalyse und zwei unterschiedliche Storyboards oder kurze Testsequenzen.",
+      "minimum": "Drei Einstellungen derselben Handlung planen und ihre beabsichtigte Wirkung begründen.",
+      "order": 49,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_48",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Montage und Erwartung: Wie Zuschauer Bedeutung konstruieren",
+      "task": "1. Untersuche, wie die Reihenfolge von Einstellungen Interpretation, Erwartungen und emotionale Reaktionen beeinflussen kann. 2. Analysiere den Kuleshov-Effekt und seine historische sowie wissenschaftliche Einordnung. 3. Entwickle zwei kurze Schnittfolgen mit demselben zentralen Bild, aber unterschiedlichem Kontext. 4. Vergleiche die entstehenden Bedeutungen anhand einer eigenen Analyse oder freiwilliger Rückmeldungen.",
+      "module": "15 | Film und visuelle Kommunikation",
+      "material": "Quellen: Bordwell und Thompson, Film Art: An Introduction; Forschung zum Kuleshov Effect und zu Film Editing über https://scholar.google.com/. KI-PROMPT: Erstelle eine vertiefende Lektion über die Psychologie filmischer Montage. Erkläre Kontextverarbeitung, Erwartungsbildung, kausale Interpretation und emotionale Zuschreibung zwischen Einstellungen. Stelle den Kuleshov-Effekt historisch korrekt dar und diskutiere die methodischen Grenzen entsprechender Experimente. Nutze konkrete Schnittbeispiele und erkläre, wie identische Bilder durch veränderte Reihenfolge unterschiedliche Bedeutungen erhalten können. Entwickle eine praktische Montageübung für DaVinci Resolve mit zwei kurzen Versionen derselben Szene und einem einfachen Bewertungsbogen.",
+      "goal": "Ich kann durch Schnitt und Bildreihenfolge bewusst unterschiedliche Interpretationen und emotionale Wirkungen erzeugen.",
+      "output": "Zwei Schnittkonzepte oder Videoversionen mit dokumentierter Wirkungsanalyse.",
+      "minimum": "Drei Bilder in zwei unterschiedlichen Reihenfolgen anordnen und die Bedeutungsänderung erklären.",
+      "order": 50,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_49",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Gesellschaftliche Themen emotional erzählen, ohne zu manipulieren",
+      "task": "1. Wähle ein gesellschaftliches Thema und definiere eine differenzierte zentrale Fragestellung. 2. Untersuche, wie Perspektivübernahme, Identifikation, emotionale Beispiele und Informationsauswahl die Wahrnehmung beeinflussen. 3. Entwickle ein Konzept für ein zwei- bis dreiminütiges Video mit konkreten Szenen, Sprechertext und sachlichen Belegen. 4. Überprüfe dein Konzept auf Einseitigkeit, unbelegte Schlussfolgerungen und manipulative Inszenierung.",
+      "module": "15 | Film und visuelle Kommunikation",
+      "material": "Quellen: Forschung zu Narrative Persuasion, Framing und Media Psychology über https://scholar.google.com/; Bordwell und Thompson, Film Art: An Introduction. KI-PROMPT: Entwickle eine anspruchsvolle Lektion zur psychologisch verantwortlichen Gestaltung gesellschaftlicher Kurzvideos. Erkläre Perspektivübernahme, Narrative Transportation, Framing, emotionale Beispiele und selektive Informationsdarstellung. Zeige, wie visuelle Geschichten Interesse und Verständnis fördern können, aber auch durch Einzelfallverzerrungen oder irreführende Montage manipulieren können. Nutze ein neutrales gesellschaftliches Beispiel. Entwickle eine vollständige Konzeptionsübung mit Dramaturgie, Szenenplanung, Sprechertext, Quellenprüfung und ethischem Bewertungsraster.",
+      "goal": "Ich kann gesellschaftliche Themen filmisch interessant und emotional zugänglich darstellen, ohne ihre Komplexität unzulässig zu verzerren.",
+      "output": "Ein vollständiges Kurzvideokonzept mit Szenenplan, Kernaussage, Quellen und ethischer Prüfung.",
+      "minimum": "Eine zentrale Frage, drei Szenen und eine sachlich überprüfbare Aussage für ein Kurzvideo entwickeln.",
+      "order": 51,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_50",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Psychologische Experimente selbst entwickeln",
+      "task": "1. Formuliere eine konkrete psychologische Forschungsfrage aus Kommunikation, Präsentation oder Marketing. 2. Entwickle eine überprüfbare Hypothese und definiere unabhängige sowie abhängige Variablen. 3. Plane einen kleinen, risikoarmen Versuch mit möglichst vergleichbaren Bedingungen und freiwilliger Teilnahme. 4. Erstelle ein Auswertungs- und Reflexionsschema, das mögliche Störfaktoren berücksichtigt.",
+      "module": "16 | Wissenschaftliche Anwendung",
+      "material": "Quellen: OpenStax Psychology 2e; APA, https://www.apa.org/; Grundlagen experimenteller Psychologie über https://scholar.google.com/. KI-PROMPT: Erstelle eine ausführliche Praxislektion zur Entwicklung kleiner psychologischer Experimente. Erkläre Forschungsfrage, Hypothese, Operationalisierung, unabhängige und abhängige Variablen, Kontrollbedingungen, Randomisierung und Störvariablen. Nutze als durchgängiges Beispiel den Vergleich zweier Präsentationseinstiege oder unterschiedlicher Informationsdarstellungen. Erkläre freiwillige Einwilligung, Datenschutz und die Grenzen kleiner Stichproben. Entwickle eine vollständige Versuchsvorlage mit Datenerfassung, Auswertung und kritischer Interpretation. Vermeide Experimente, die Menschen täuschen, unter Druck setzen oder psychisch belasten.",
+      "goal": "Ich kann eine psychologische Fragestellung in ein einfaches, überprüfbares und ethisch vertretbares Untersuchungsdesign übertragen.",
+      "output": "Ein vollständiger Versuchsplan mit Hypothese, Variablen, Ablauf, Messung und Störfaktoren.",
+      "minimum": "Eine überprüfbare Hypothese formulieren und eine passende Messmethode festlegen.",
+      "order": 52,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_51",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Ein eigenes Experiment auswerten und kritisch interpretieren",
+      "task": "1. Führe deinen geplanten risikoarmen Versuch durch oder verwende einen geeigneten öffentlich verfügbaren Datensatz. 2. Berechne einfache Kennwerte und stelle die Ergebnisse übersichtlich dar. 3. Prüfe, ob die Beobachtungen zur ursprünglichen Hypothese passen, ohne aus kleinen Unterschieden sichere Wirkungen abzuleiten. 4. Dokumentiere mindestens drei methodische Einschränkungen und formuliere eine verbesserte Folgeuntersuchung.",
+      "module": "16 | Wissenschaftliche Anwendung",
+      "material": "Quellen: OpenStax Psychology 2e; OpenIntro Statistics, https://www.openintro.org/book/os/; öffentlich zugängliche Forschungsdaten über https://osf.io/. KI-PROMPT: Entwickle eine praxisorientierte Lektion zur Auswertung einfacher psychologischer Experimente. Erkläre deskriptive Statistik, Mittelwert, Median, Streuung, grafische Darstellung und die Unterscheidung zwischen beobachtetem Unterschied und belastbarer Schlussfolgerung. Nutze einen kleinen vollständig nachvollziehbaren Beispieldatensatz und kennzeichne ihn ausdrücklich als Übungsdaten. Zeige die Auswertung schrittweise mit Excel oder einer vergleichbaren Tabellenkalkulation. Erkläre Stichprobengröße, Störfaktoren, Unsicherheit und die Grenzen von Kausalaussagen. Entwickle eine Vorlage für einen kurzen Forschungsbericht.",
+      "goal": "Ich kann einfache psychologische Untersuchungsdaten auswerten und Ergebnisse kritisch statt vorschnell interpretieren.",
+      "output": "Ein kurzer Forschungsbericht mit Datendarstellung, Interpretation, Einschränkungen und Verbesserungsvorschlag.",
+      "minimum": "Eine kleine Ergebnistabelle erstellen und zwei methodische Einschränkungen benennen.",
+      "order": 53,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_52",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Psychologie im Alltag: Eine vollständige Verhaltensanalyse",
+      "task": "1. Wähle ein konkretes, nicht sensibles Verhaltensphänomen aus deinem Alltag, beispielsweise Aufschieben, Kommunikationsmissverständnisse oder unbewusste Kaufentscheidungen. 2. Analysiere das Phänomen mithilfe von mindestens vier psychologischen Konzepten aus unterschiedlichen Kursmodulen. 3. Recherchiere mindestens drei geeignete wissenschaftliche Quellen und prüfe alternative Erklärungen. 4. Entwickle eine konkrete Veränderungsstrategie mit überprüfbaren Erfolgskriterien.",
+      "module": "16 | Wissenschaftliche Anwendung",
+      "material": "Quellen: OpenStax Psychology 2e; Google Scholar, https://scholar.google.com/; PubMed, https://pubmed.ncbi.nlm.nih.gov/; passende Originalforschung aus vorherigen Kurseinheiten. KI-PROMPT: Erstelle eine anspruchsvolle Abschlusslektion zur integrierten psychologischen Verhaltensanalyse. Zeige anhand eines ausführlichen Alltagsbeispiels, wie Wahrnehmung, Kognition, Emotion, Motivation und soziale Einflüsse zusammenwirken. Erkläre, wie man konkurrierende Hypothesen entwickelt und wissenschaftliche Quellen zur Bewertung nutzt. Führe durch eine vollständige Analyse von Problemdefinition über theoretische Erklärung bis zur praktischen Intervention. Entwickle eine ausfüllbare Arbeitsvorlage und ein transparentes Bewertungsraster. Betone die Grenzen psychologischer Ferndiagnosen und vorschneller Kausalinterpretationen.",
+      "goal": "Ich kann komplexes menschliches Verhalten mithilfe verschiedener psychologischer Perspektiven systematisch untersuchen.",
+      "output": "Eine wissenschaftlich begründete Fallanalyse mit mindestens vier Konzepten, drei Quellen und einem überprüfbaren Veränderungsplan.",
+      "minimum": "Ein Alltagsverhalten mithilfe zweier psychologischer Konzepte erklären und eine konkrete Veränderung vorschlagen.",
+      "order": 54,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_53",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "psy",
+      "title": "Abschlussprojekt: Eine psychologisch fundierte Kommunikationskampagne",
+      "task": "1. Wähle ein reales Kommunikationsziel aus Präsentation, Marketing oder gesellschaftlicher Aufklärung und definiere Zielgruppe, Informationsbedarf und gewünschtes Verständnis. 2. Entwickle eine zusammenhängende Kommunikationsmaßnahme, beispielsweise eine Präsentation, ein Kurzvideo oder eine kleine Informationskampagne, und begründe mindestens sechs Gestaltungsentscheidungen mit psychologischen Konzepten aus dem Kurs. 3. Erstelle einen verwendbaren Prototyp und hole freiwilliges Feedback anhand konkreter Kriterien ein. 4. Überarbeite den Prototyp und verfasse eine kritische Reflexion über Wirksamkeit, wissenschaftliche Begründung und ethische Grenzen.",
+      "module": "16 | Wissenschaftliche Anwendung",
+      "material": "Quellen: Alle geeigneten Grundlagen des Kurses; OpenStax Psychology 2e, https://openstax.org/details/books/psychology-2e; Google Scholar, https://scholar.google.com/; relevante Originalstudien. KI-PROMPT: Erstelle eine umfassende, anspruchsvolle Abschlussprojekteinheit für einen persönlichen Psychologiegrundkurs mit den Schwerpunkten Kommunikation, Präsentation, Marketing, Gesellschaft und Beziehungen. Die Aufgabe besteht darin, eine psychologisch fundierte Kommunikationsmaßnahme von der Zielgruppenanalyse bis zur Evaluation zu entwickeln. Verbinde Wahrnehmung, Aufmerksamkeit, Gedächtnis, Emotion, Motivation, soziale Einflussnahme, Persuasion und ethische Verantwortung. Erkläre einen vollständigen Projektprozess mit konkreten Beispielen, wissenschaftlichen Prüffragen und klaren Bewertungskriterien. Entwickle Vorlagen für Zielgruppenanalyse, psychologische Begründung, Prototyp, Feedback und Abschlussreflexion. Achte darauf, dass das Projekt auf Verständnis, Transparenz und freiwillige Entscheidungen ausgerichtet ist. Verlange keine künstlich positiven Ergebnisse und unterscheide plausible Wirkannahmen von tatsächlich überprüfter Wirksamkeit.",
+      "goal": "Ich kann psychologische Erkenntnisse aus verschiedenen Bereichen selbstständig verbinden und zur Entwicklung einer fundierten, wirksamen und verantwortungsvollen Kommunikationsmaßnahme einsetzen.",
+      "output": "Ein vollständiges Abschlussprojekt mit Zielgruppenanalyse, fertigem Kommunikationsprototyp, sechs psychologisch begründeten Gestaltungsentscheidungen, Feedbackauswertung und kritischer Reflexion.",
+      "minimum": "Ein konkretes Kommunikationskonzept mit Zielgruppe, Kernbotschaft, drei psychologischen Gestaltungsprinzipien und einem einfachen Prototyp entwickeln.",
+      "order": 55,
+      "courseId": "psychologie-grundkurs",
+      "materialPrompt": "",
+      "materialReady": false,
+      "id": "u1796376672088_54",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "id": "u1796376960403",
+      "subjectId": "edit",
+      "title": "Tagebau Video",
+      "module": "",
+      "task": "1. Schneide ein spannendes Intro und unterlege es mit passender Musik und Sounddessign",
+      "material": "Skript zum Video aus deinen Dateien",
+      "goal": "",
+      "output": "",
+      "minimum": "",
+      "duration": 90,
+      "courseId": "",
+      "order": null,
+      "status": "erledigt",
+      "materialPrompt": "",
+      "materialReady": false
+    }
+  ],
+  "days": {
+    "2026-12-03": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "times": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "durations": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-03_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-03_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-03_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-03_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-03_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-03_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-03_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-04": {
+      "start": "08:00",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        "u1796324251867",
+        "u1796329465407",
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "times": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "durations": [
+        90,
+        45,
+        45,
+        90
+      ],
+      "todos": [
+        {
+          "text": "Restmüll rausbringen",
+          "done": true
+        },
+        {
+          "text": "Handtücher aus trockner holen",
+          "done": true
+        }
+      ],
+      "entries": [
+        {
+          "id": "e2026-12-04_0",
+          "kind": "lesson",
+          "unitId": "u1796324251867",
+          "duration": 90,
+          "start": null,
+          "done": true
+        },
+        {
+          "id": "b2026-12-04_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-04_1",
+          "kind": "lesson",
+          "unitId": "u1796329465407",
+          "duration": 45,
+          "start": null,
+          "done": true
+        },
+        {
+          "id": "b2026-12-04_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-04_2",
+          "kind": "lesson",
+          "unitId": "u1796331562356",
+          "duration": 45,
+          "start": null,
+          "done": true
+        },
+        {
+          "id": "b2026-12-04_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-04_3",
+          "kind": "lesson",
+          "unitId": "u1796376600683",
+          "duration": 60,
+          "start": null,
+          "done": true
+        },
+        {
+          "id": "emx8seem6xjawyx",
+          "kind": "break",
+          "duration": 15,
+          "start": null
+        },
+        {
+          "id": "emx8sehdzgtbvna",
+          "kind": "lesson",
+          "unitId": "u1796376960403",
+          "duration": 60,
+          "start": null,
+          "done": true
+        }
+      ]
+    },
+    "2026-12-11": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-11_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-11_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-11_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-11_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-11_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-11_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-11_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-10": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-10_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-10_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-10_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-10_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-10_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-10_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-10_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-09": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-09_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-09_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-09_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-09_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-09_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-09_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-09_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-08": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-08_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-08_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-08_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-08_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-08_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-08_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-08_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-07": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-07_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-07_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-07_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-07_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-07_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-07_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-07_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-06": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-06_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-06_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-06_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-06_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-06_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-06_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-06_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-05": {
+      "start": "08:30",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [],
+      "entries": [
+        {
+          "id": "e2026-12-05_0",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-05_0",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-05_1",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-05_1",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-05_2",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-05_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "e2026-12-05_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    }
+  },
+  "starterCleanupVersion": 1
+}

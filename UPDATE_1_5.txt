@@ -1,0 +1,2 @@
+LERNATELIER 1.5
+Vorher ein aktuelles Backup herunterladen. Alle Projektdateien ersetzen, Live Server neu laden (Strg+Umschalt+R). Test: erledigte Stunden bleiben am Tag, verschwinden aus offenem Pool und Schnellauswahl; unter Erledigt sichtbar; Undo am alten Tag. Reflexion und Fortschritt pruefen. Leere Tage zaehlen nicht. Danach Git commit und push.
