@@ -1,1 +1,0 @@
-Lernatelier 1.3: Backup exportieren, Dateien im Projekt ersetzen, Live Server neu laden. Ansehen & Lernen oder Plan bearbeiten. Materialvorbereitung repariert, Drag & Drop im Bearbeiten-Modus.
