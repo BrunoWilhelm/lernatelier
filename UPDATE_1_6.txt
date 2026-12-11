@@ -1,0 +1,1 @@
+Backup herunterladen, Dateien ersetzen, Live Server neu laden. Neuer Block: Dauer 30/45/60/90/120 oder eigene Minuten. Mehr Optionen ist einklappbar. + Neu erstellt direkt im Tagesblock. KI-Import unterstuetzt duration.

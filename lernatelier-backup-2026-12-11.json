@@ -1117,6 +1117,822 @@
       "status": "erledigt",
       "materialPrompt": "",
       "materialReady": false
+    },
+    {
+      "subjectId": "script",
+      "title": "Warum ein Video eine Geschichte braucht, selbst wenn es nichts erzählt",
+      "task": "1. Wähle drei YouTube-Videos unterschiedlicher Formate: ein Videoessay, ein persönliches Video und ein erklärendes Video. 2. Schaue jeweils die ersten drei bis fünf Minuten und notiere, welche Frage das Video aufwirft, welche Erwartung entsteht und weshalb du weiterschauen möchtest. 3. Unterscheide Thema, zentrale Aussage und erzählerische Entwicklung. 4. Formuliere für jedes Video einen Satz nach dem Muster: Dieses Video handelt oberflächlich von X, aber eigentlich geht es um Y. 5. Vergleiche, welche dramaturgischen Gemeinsamkeiten trotz unterschiedlicher Formate bestehen.",
+      "module": "01 | Fundament des YouTube-Scriptings",
+      "material": "Eigene Auswahl von drei YouTube-Videos. Ein Video darf von SNEAKO stammen, vorzugsweise ein älteres essayistisches oder persönliches Format. Quelle gezielt recherchieren: YouTube-Suche nach 'video essay storytelling structure', 'YouTube documentary script breakdown' und 'personal storytelling YouTube'. Auswahlkriterien: erkennbarer gedanklicher Aufbau, nachvollziehbare Argumentation, keine reine Aneinanderreihung von Fakten.",
+      "goal": "Ich kann erkennen, welche erzählerischen Mechanismen unterschiedliche YouTube-Formate zusammenhalten und weshalb eine klare Aussage wichtiger ist als eine bloße Sammlung interessanter Informationen.",
+      "output": "Drei kurze Videoanalysen mit Thema, zentraler Aussage, Zuschauerfrage und dramaturgischem Verlauf.",
+      "minimum": "Ein Video analysieren und Thema, eigentliche Aussage und zentrale Zuschauerfrage unterscheiden.",
+      "order": 1,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine fundierte Einführung in modernes YouTube-Scripting für einen angehenden Videoessay- und YouTube-Creator. Erkläre anhand konkreter Beispiele die Unterschiede zwischen Thema, Prämisse, These, Story, Argumentation und dramaturgischer Entwicklung. Zeige, warum auch Tutorials, Kommentare, persönliche Videos und Videoessays eine erzählerische Struktur benötigen können, ohne zwangsläufig klassische Geschichten zu erzählen. Vergleiche drei unterschiedliche Videoformate. Erkläre den Unterschied zwischen einem Video, das lediglich Informationen präsentiert, und einem Video, das eine gedankliche oder emotionale Entwicklung erzeugt. Integriere eine detaillierte Analysevorlage und Verständnisfragen. Ziel ist analytisches Verständnis als Grundlage für spätere eigene Textproduktion.",
+      "materialReady": false,
+      "id": "u1796400377103_0",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Von einer vagen Videoidee zur erzählbaren Kernthese",
+      "task": "1. Sammle fünf eigene Videoideen, darunter mindestens eine gesellschaftliche oder persönliche Fragestellung. 2. Formuliere zu jeder Idee das Thema, die eigentliche Aussage und den möglichen Erkenntnisgewinn für Zuschauer. 3. Prüfe, welche Ideen einen echten gedanklichen Konflikt oder eine interessante offene Frage enthalten. 4. Wähle zwei Ideen aus und formuliere jeweils eine konkrete Kernthese sowie eine mögliche Gegenposition. 5. Schreibe für die stärkere Idee einen Pitch von 80 bis 120 Wörtern.",
+      "module": "01 | Fundament des YouTube-Scriptings",
+      "material": "Eigener Ideenpool. Quelle gezielt recherchieren: 'video essay thesis statement', 'story premise vs theme' und 'YouTube video concept development'. Ergänzend: John Yorke, Into the Woods, als theoretische Grundlage für erzählerische Entwicklung.",
+      "goal": "Ich kann aus einer allgemeinen Videoidee eine konkrete, diskutierbare Aussage mit erzählerischem Potenzial entwickeln.",
+      "output": "Fünf strukturierte Videoideen, zwei ausgearbeitete Kernthesen und ein fertiger Videopitch.",
+      "minimum": "Eine Videoidee mit klarer Kernthese, Gegenposition und Zuschauermehrwert formulieren.",
+      "order": 2,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine praxisorientierte Lektion darüber, wie aus einer allgemeinen YouTube-Idee ein tragfähiges Skriptkonzept entsteht. Erkläre Thema, Kernthese, Prämisse, Erkenntnisversprechen, Konflikt und Zuschauerinteresse. Nutze Beispiele aus Gesellschaft, Psychologie, Alltag, Technik und persönlichen Erfahrungen. Zeige anhand von mindestens drei schwachen Videoideen, wie man durch präzisere Fragen zu interessanteren Konzepten gelangt. Erkläre, wie eine gute Kernthese überprüfbar und differenziert bleibt, statt nur provokant zu wirken. Entwickle einen Ideenfilter und eine Pitch-Vorlage. Der Schwerpunkt liegt auf konkreter Textproduktion.",
+      "materialReady": false,
+      "id": "u1796400377103_1",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Das Zuschauer-Versprechen: Was ein Video wirklich liefern muss",
+      "task": "1. Wähle drei Videos mit unterschiedlichen Titeln und Einstiegen. 2. Formuliere für jedes Video, welche Erkenntnis, Erfahrung oder Veränderung dem Zuschauer implizit versprochen wird. 3. Untersuche, ob der tatsächliche Inhalt dieses Versprechen einlöst. 4. Entwickle für deine eigene Videoidee drei unterschiedliche Zuschauer-Versprechen. 5. Entscheide dich für eines und formuliere die konkrete Erkenntnis, die am Ende des Videos erreicht sein soll.",
+      "module": "01 | Fundament des YouTube-Scriptings",
+      "material": "Drei selbst gewählte YouTube-Videos und die eigene Videoidee aus Einheit 2. Quelle gezielt recherchieren: 'YouTube audience promise storytelling', 'video essay audience expectations' und 'narrative payoff'.",
+      "goal": "Ich kann das zentrale Zuschauer-Versprechen eines Videos formulieren und daraus Anforderungen an den späteren Skriptaufbau ableiten.",
+      "output": "Eine Analyse dreier Zuschauer-Versprechen und ein verbindliches Erkenntnisziel für das eigene Video.",
+      "minimum": "Ein Zuschauer-Versprechen und einen dazu passenden Abschlussgedanken formulieren.",
+      "order": 3,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vertiefende Lektion über Zuschauererwartungen und narrative Versprechen im YouTube-Scripting. Erkläre, wie Titel, Thumbnail, Einstieg und erste Argumente Erwartungen erzeugen und wie ein Skript diese Erwartungen einlösen sollte. Unterscheide Informationsversprechen, emotionales Versprechen und erzählerisches Versprechen. Nutze konkrete Beispiele für Tutorials, Videoessays, Kommentare und persönliche Geschichten. Zeige, weshalb ein spannender Einstieg ohne späteren Payoff enttäuschend wirkt. Entwickle praktische Übungen zur Formulierung eines Zuschauer-Versprechens und zur Prüfung der Übereinstimmung zwischen Anfang und Ende.",
+      "materialReady": false,
+      "id": "u1796400377103_2",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Die ersten 20 Sekunden: Neugier erzeugen, ohne Clickbait",
+      "task": "1. Analysiere die ersten 20 bis 30 Sekunden von vier unterschiedlichen YouTube-Videos. 2. Markiere den ersten konkreten Neugierauslöser und unterscheide Frage, Widerspruch, überraschende Beobachtung und unmittelbaren Konflikt. 3. Schreibe für dieselbe eigene Videoidee vier Hooks mit unterschiedlichen Mechanismen. 4. Lies alle vier laut vor und streiche überflüssige Einleitungen. 5. Wähle die stärkste Version anhand von Verständlichkeit, Neugier und Glaubwürdigkeit.",
+      "module": "02 | Hooks und Zuschauerbindung",
+      "material": "Vier reale YouTube-Einstiege. Quelle gezielt recherchieren: 'YouTube hook breakdown', 'curiosity gap storytelling' und 'video essay opening analysis'. Ergänzend: George Loewenstein, Forschung zur Information-Gap-Theorie der Neugier, über Google Scholar recherchieren.",
+      "goal": "Ich kann verschiedene Hook-Mechanismen unterscheiden und einen Einstieg schreiben, der unmittelbar Interesse erzeugt, ohne falsche Erwartungen zu wecken.",
+      "output": "Vier vollständig ausformulierte Hooks und eine begründete Endfassung.",
+      "minimum": "Zwei unterschiedliche Hooks für dieselbe Videoidee schreiben.",
+      "order": 4,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine intensive Schreibwerkstatt über die ersten 20 Sekunden eines YouTube-Videos. Erkläre die psychologischen Grundlagen von Neugier, Erwartungsverletzung, Informationslücken und relevanten Konflikten. Unterscheide konkrete Hook-Typen: überraschende Behauptung, unbeantwortete Frage, Widerspruch, persönliche Beobachtung, unmittelbarer Szeneneinstieg und ungewöhnliche Perspektive. Analysiere mehrere selbst formulierte Beispiel-Hooks Satz für Satz. Zeige schlechte und verbesserte Versionen. Erkläre, warum generische Einleitungen und übertriebene Versprechen häufig schwächer sind. Entwickle einen praktischen Schreibprozess für vier alternative Hooks und einen Bewertungsbogen.",
+      "materialReady": false,
+      "id": "u1796400377103_3",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Hook, Kontext, Richtung: Einen Einstieg dramaturgisch vollständig machen",
+      "task": "1. Wähle deinen besten Hook aus Einheit 4. 2. Schreibe unmittelbar anschließend einen kurzen Kontextabschnitt, der die Ausgangssituation verständlich macht. 3. Ergänze eine klare Richtung, die zeigt, welche Frage oder Entwicklung das Video verfolgen wird. 4. Erstelle zwei Versionen des vollständigen Einstiegs: eine direkte und eine erzählerische. 5. Lies beide Versionen laut vor und prüfe, ob der Übergang vom Hook zum eigentlichen Video natürlich funktioniert.",
+      "module": "02 | Hooks und Zuschauerbindung",
+      "material": "Eigene Hooks aus Einheit 4. Quelle gezielt recherchieren: 'YouTube intro hook context payoff', 'video essay introduction structure' und 'story setup writing'.",
+      "goal": "Ich kann einen aufmerksamkeitsstarken Hook in einen verständlichen und dramaturgisch funktionierenden Videoeinstieg überführen.",
+      "output": "Zwei vollständige Videoeinstiege von jeweils ungefähr 100 bis 160 Wörtern.",
+      "minimum": "Einen Hook durch drei bis fünf Sätze Kontext und eine klare Leitfrage ergänzen.",
+      "order": 5,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine praxisorientierte Lektion über den Aufbau vollständiger YouTube-Intros. Erkläre die Funktionen von Hook, Kontext, Relevanz, Zuschauer-Versprechen und dramaturgischer Richtung. Zeige, weshalb ein Hook allein noch keinen funktionierenden Einstieg ergibt. Vergleiche direkte Einstiege mit szenischen und essayistischen Einstiegen. Analysiere mehrere vollständige Beispiel-Intros hinsichtlich Informationsreihenfolge, Tempo und Verständlichkeit. Entwickle Übungen zum Schreiben von Übergängen zwischen Hook und Hauptteil. Der Schwerpunkt liegt auf konkreten Texten und deren Überarbeitung.",
+      "materialReady": false,
+      "id": "u1796400377103_4",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Open Loops: Fragen eröffnen und später befriedigend beantworten",
+      "task": "1. Untersuche zwei Videos darauf, welche Fragen früh eröffnet und später beantwortet werden. 2. Erstelle für eines der Videos eine Liste der wichtigsten offenen Fragen und ihrer Auflösungen. 3. Entwickle für deine eigene Videoidee drei Open Loops unterschiedlicher Bedeutung. 4. Lege für jeden Loop einen konkreten Payoff fest. 5. Schreibe einen Einstieg und einen späteren Abschnitt, in dem mindestens ein Loop nachvollziehbar geschlossen wird.",
+      "module": "02 | Hooks und Zuschauerbindung",
+      "material": "Zwei YouTube-Videos mit erkennbarer dramaturgischer Entwicklung. Quelle gezielt recherchieren: 'open loops storytelling', 'setup and payoff screenwriting' und 'narrative curiosity gap'.",
+      "goal": "Ich kann offene Fragen gezielt als dramaturgisches Werkzeug einsetzen und sie mit nachvollziehbaren Antworten auflösen.",
+      "output": "Eine Open-Loop-Übersicht mit drei Setups und Payoffs sowie zwei ausformulierte Skriptabschnitte.",
+      "minimum": "Einen Open Loop mit konkretem Setup und späterem Payoff schreiben.",
+      "order": 6,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine ausführliche Lektion über Open Loops, Setup und Payoff im YouTube-Scripting. Erkläre, wie offene Fragen Erwartungen erzeugen und weshalb ihre spätere Auflösung wichtig ist. Unterscheide zentrale narrative Fragen, kleinere Informationslücken und künstlich hinausgezögerte Antworten. Zeige, wie mehrere Loops ineinandergreifen können, ohne Zuschauer zu verwirren. Nutze Beispiele aus Videoessays, Dokumentationen und persönlichen Videos. Entwickle eine konkrete Loop-Mapping-Methode sowie Schreibübungen für Setups und befriedigende Payoffs. Vermeide unbelegte Aussagen über garantierte Zuschauerbindung.",
+      "materialReady": false,
+      "id": "u1796400377103_5",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Re-Hooks: Aufmerksamkeit nach dem Einstieg neu gewinnen",
+      "task": "1. Analysiere ein längeres YouTube-Video und markiere drei Stellen, an denen eine neue Frage, ein Widerspruch oder eine überraschende Information auftaucht. 2. Untersuche, welche Funktion diese Stellen im Gesamtverlauf erfüllen. 3. Schreibe einen eigenen Hauptteilabschnitt von 250 bis 350 Wörtern. 4. Integriere zwei unterschiedliche Re-Hooks, die sich logisch aus dem Inhalt ergeben. 5. Überarbeite den Text so, dass die Re-Hooks nicht wie künstliche Unterbrechungen wirken.",
+      "module": "02 | Hooks und Zuschauerbindung",
+      "material": "Ein längeres YouTube-Video mit klaren Themenwechseln. Quelle gezielt recherchieren: 'YouTube rehook storytelling', 'narrative escalation video essay' und 'maintaining audience interest script'.",
+      "goal": "Ich kann innerhalb eines längeren Skripts neue Spannung erzeugen, ohne die inhaltliche Entwicklung zu unterbrechen.",
+      "output": "Ein ausformulierter Hauptteilabschnitt mit zwei funktionierenden Re-Hooks.",
+      "minimum": "Einen bestehenden Textabschnitt durch einen sinnvollen Re-Hook verbessern.",
+      "order": 7,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine Schreibwerkstatt über Re-Hooks und erneute Aufmerksamkeitsgewinnung innerhalb längerer YouTube-Videos. Erkläre den Unterschied zwischen sinnvoller dramaturgischer Erneuerung und künstlicher Spannung. Stelle Mechanismen wie neue Fragen, Perspektivwechsel, Gegenargumente, überraschende Konsequenzen und zunehmende Bedeutung vor. Analysiere Beispielabschnitte, die nach einem guten Einstieg an Energie verlieren. Überarbeite diese schrittweise. Entwickle eine Übung, bei der zwei Re-Hooks in einen argumentativen Hauptteil eingebaut werden, ohne den roten Faden zu verlieren.",
+      "materialReady": false,
+      "id": "u1796400377103_6",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Der rote Faden: Jede Passage muss die zentrale Frage voranbringen",
+      "task": "1. Wähle eine deiner Videoideen und formuliere die zentrale Zuschauerfrage. 2. Sammle zehn mögliche Inhalte, Beispiele oder Gedanken für das Video. 3. Sortiere sie nach ihrer Funktion: Ausgangslage, Erklärung, Beleg, Widerspruch, Konsequenz oder Auflösung. 4. Streiche mindestens zwei Inhalte, die interessant sind, aber die zentrale Frage nicht voranbringen. 5. Erstelle eine logisch aufeinander aufbauende Gliederung mit fünf bis sieben Abschnitten.",
+      "module": "03 | Dramaturgie und Story-Blueprints",
+      "material": "Eigener Ideenpool und bisherige Skriptentwürfe. Quelle gezielt recherchieren: 'video essay outline structure', 'argumentative storytelling structure' und 'narrative throughline'.",
+      "goal": "Ich kann Inhalte nach ihrer dramaturgischen Funktion auswählen und ein Video auf eine zusammenhängende Entwicklung ausrichten.",
+      "output": "Eine gegliederte Videostruktur mit fünf bis sieben Abschnitten und begründeten Kürzungen.",
+      "minimum": "Fünf Abschnitte formulieren, die eine zentrale Zuschauerfrage schrittweise beantworten.",
+      "order": 8,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine anspruchsvolle Lektion über den roten Faden im YouTube-Scripting. Erkläre den Unterschied zwischen thematischer Sammlung, logischer Argumentation und dramaturgischer Entwicklung. Zeige, wie jeder Abschnitt eine bestimmte Funktion erfüllen sollte und weshalb interessante Nebeninformationen ein Skript trotzdem schwächen können. Nutze ein vollständiges Beispiel eines gesellschaftlichen Videoessays. Demonstriere den Weg von einer ungeordneten Ideensammlung zu einer strukturierten Outline. Entwickle eine Methode zur Bewertung und Kürzung einzelner Abschnitte.",
+      "materialReady": false,
+      "id": "u1796400377103_7",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Drei-Akt-Struktur für YouTube: Ausgangslage, Entwicklung, Erkenntnis",
+      "task": "1. Erarbeite die Funktionen von Setup, Konfrontation und Auflösung. 2. Analysiere ein Videoessay oder eine persönliche Videogeschichte anhand dieser drei Phasen. 3. Übertrage eine eigene Videoidee in eine Drei-Akt-Struktur. 4. Formuliere für jeden Akt eine konkrete Veränderung im Wissen oder in der Perspektive des Zuschauers. 5. Schreibe drei kurze Absätze, die jeweils den Kern eines Aktes wiedergeben.",
+      "module": "03 | Dramaturgie und Story-Blueprints",
+      "material": "John Yorke, Into the Woods; Syd Field, Screenplay, als klassische Drehbuchperspektive. Quelle gezielt recherchieren: 'three act structure documentary', 'three act structure video essay' und 'YouTube storytelling three acts'.",
+      "goal": "Ich kann eine klassische dramaturgische Struktur flexibel auf unterschiedliche YouTube-Formate übertragen.",
+      "output": "Eine vollständige Drei-Akt-Outline mit drei ausformulierten Kernabsätzen.",
+      "minimum": "Eine Videoidee in Ausgangslage, Entwicklung und Erkenntnis aufteilen.",
+      "order": 9,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine fundierte Lektion über die Drei-Akt-Struktur und ihre flexible Anwendung auf YouTube-Videos. Erkläre Setup, Konfrontation und Auflösung sowie die Rolle von Erwartungen, Konflikten und Veränderungen. Unterscheide fiktionale Geschichten von argumentativen Videoessays und erklärenden Videos. Zeige, warum die Drei-Akt-Struktur ein Werkzeug und kein universelles Gesetz ist. Entwickle drei unterschiedliche Beispiel-Outlines und führe anschließend durch eine praktische Schreibübung für eine eigene Videoidee.",
+      "materialReady": false,
+      "id": "u1796400377103_8",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Story-Blueprints: Drei Strukturen für drei verschiedene Videoarten",
+      "task": "1. Vergleiche eine Problem-Lösung-Struktur, eine Frage-Untersuchung-Erkenntnis-Struktur und eine persönliche Veränderungsgeschichte. 2. Wähle eine eigene Videoidee. 3. Entwickle für dieselbe Idee drei unterschiedliche Outlines nach diesen Blueprints. 4. Bewerte, welche Struktur am besten zur eigentlichen Aussage und zur erwarteten Zuschauererfahrung passt. 5. Arbeite die stärkste Outline auf sechs bis acht konkrete Abschnitte aus.",
+      "module": "03 | Dramaturgie und Story-Blueprints",
+      "material": "Eigene Videoidee. Quelle gezielt recherchieren: 'documentary storytelling structures', 'explainer video narrative structure', 'personal essay structure' und 'video essay writing process'.",
+      "goal": "Ich kann unterschiedliche dramaturgische Blueprints bewusst auswählen, statt jedes Video nach demselben Schema aufzubauen.",
+      "output": "Drei alternative Story-Blueprints und eine detaillierte ausgewählte Outline.",
+      "minimum": "Zwei unterschiedliche Strukturen für dieselbe Videoidee entwickeln.",
+      "order": 10,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vergleichende Schreibwerkstatt über Story-Blueprints für YouTube. Erkläre ausführlich drei Strukturen: Problem-Lösung, Frage-Untersuchung-Erkenntnis und persönliche Veränderung. Zeige ihre Stärken, Grenzen und typischen Einsatzgebiete. Entwickle ein durchgängiges Beispiel, das in allen drei Strukturen unterschiedlich erzählt wird. Erkläre, wie sich dadurch Hook, Reihenfolge, Spannungsentwicklung und Abschluss verändern. Führe durch eine praktische Auswahlentscheidung und die Ausarbeitung einer vollständigen Outline.",
+      "materialReady": false,
+      "id": "u1796400377103_9",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Beat Sheets: Aus einer Outline wird ein konkreter Erzählablauf",
+      "task": "1. Unterscheide Kapitel, Szene und Beat anhand eines kurzen Beispielskripts. 2. Zerlege ein fünfminütiges YouTube-Video in acht bis zwölf dramaturgische Beats. 3. Erstelle für deine eigene Videoidee ein Beat Sheet mit mindestens zehn Beats. 4. Notiere zu jedem Beat seine Funktion, den neuen Informationswert und die ausgelöste Zuschauerfrage. 5. Überprüfe, ob mehrere Beats dieselbe Funktion erfüllen, und verdichte den Ablauf.",
+      "module": "03 | Dramaturgie und Story-Blueprints",
+      "material": "Blake Snyder, Save the Cat!, als Beispiel einer Beat-Sheet-Methode für fiktionales Erzählen. Quelle gezielt recherchieren: 'beat sheet documentary', 'video essay beat sheet' und 'story beats vs scenes'.",
+      "goal": "Ich kann eine grobe Videostruktur in kleine, funktionale Erzählschritte übersetzen.",
+      "output": "Ein vollständiges Beat Sheet mit mindestens zehn dramaturgischen Beats.",
+      "minimum": "Sechs Beats mit jeweils klarer Funktion und neuem Informationswert formulieren.",
+      "order": 11,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine detaillierte Lektion über Beat Sheets im YouTube-Scripting. Erkläre die Unterschiede zwischen Akt, Kapitel, Szene und Beat. Zeige, wie Beats Informationen, Erwartungen, Emotionen und Argumente verändern können. Ordne klassische Beat-Sheet-Modelle kritisch ein und erkläre, weshalb ihre festen Positionen nicht unverändert auf jedes YouTube-Video übertragen werden sollten. Entwickle ein vollständiges Beat Sheet für ein beispielhaftes Videoessay. Führe durch eine Übung zur Erstellung und Verdichtung eines eigenen Beat Sheets.",
+      "materialReady": false,
+      "id": "u1796400377103_10",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Wendepunkte: Wenn eine neue Erkenntnis die Richtung verändert",
+      "task": "1. Analysiere zwei Videos auf Momente, in denen eine neue Information die bisherige Perspektive verändert. 2. Unterscheide bloße Themenwechsel von echten dramaturgischen Wendepunkten. 3. Entwickle für deine eigene Videoidee drei mögliche Wendepunkte. 4. Wähle den stärksten und schreibe die Passage unmittelbar davor und danach mit insgesamt 200 bis 300 Wörtern. 5. Prüfe, ob der Wendepunkt vorbereitet ist und eine nachvollziehbare Konsequenz besitzt.",
+      "module": "03 | Dramaturgie und Story-Blueprints",
+      "material": "Zwei Videoessays oder dokumentarische Videos. Quelle gezielt recherchieren: 'story turning points', 'documentary narrative reversal' und 'video essay perspective shift'.",
+      "goal": "Ich kann Wendepunkte entwickeln, die den Erkenntnisprozess des Zuschauers tatsächlich verändern.",
+      "output": "Drei Wendepunktkonzepte und eine ausformulierte Wendepunktsequenz.",
+      "minimum": "Einen Wendepunkt mit vorheriger Erwartung und neuer Erkenntnis formulieren.",
+      "order": 12,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine anspruchsvolle Lektion über dramaturgische Wendepunkte in argumentativen und persönlichen YouTube-Videos. Erkläre den Unterschied zwischen Themenwechsel, überraschender Information, Reversal und echter Veränderung der zentralen Fragestellung. Nutze Beispiele aus gesellschaftlichen Videoessays, persönlichen Geschichten und investigativen Formaten. Zeige, wie Wendepunkte vorbereitet werden und weshalb unmotivierte Überraschungen künstlich wirken. Entwickle eine Schreibübung für die Passage vor und nach einem Wendepunkt.",
+      "materialReady": false,
+      "id": "u1796400377103_11",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Szenen schreiben, in denen sich tatsächlich etwas verändert",
+      "task": "1. Untersuche anhand zweier kurzer Filmszenen oder dokumentarischer Sequenzen die Elemente Ausgangslage, Absicht, Hindernis und Veränderung. 2. Wähle eine alltägliche Handlung, beispielsweise eine Busfahrt, einen Spaziergang oder ein Gespräch. 3. Schreibe eine kurze Szene mit konkreter Situation, innerem oder äußerem Konflikt und verändertem Endzustand. 4. Ergänze Hinweise zu Bild und Ton, ohne die Szene vollständig durch Voice-over zu erklären. 5. Streiche Details, die weder Atmosphäre noch Entwicklung unterstützen.",
+      "module": "04 | Szenen und erzählerische Entwicklung",
+      "material": "Robert McKee, Story; John Yorke, Into the Woods. Eigene Filmideen und vorhandenes Videomaterial können verwendet werden. Quelle gezielt recherchieren: 'scene construction goal conflict change' und 'visual storytelling scene writing'.",
+      "goal": "Ich kann kurze Szenen entwickeln, die durch Handlung und Veränderung Bedeutung erzeugen.",
+      "output": "Eine vollständig ausgearbeitete Szene mit Handlung, Konflikt, Veränderung und visuellen Hinweisen.",
+      "minimum": "Eine Szene von 150 Wörtern mit klarer Ausgangslage und verändertem Endzustand schreiben.",
+      "order": 13,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine praktische Lektion über Szenenkonstruktion für YouTube-Videos und persönliche Videoessays. Erkläre Ausgangslage, Ziel, Hindernis, Konflikt, Handlung und Veränderung. Zeige, weshalb eine Szene mehr sein sollte als die Beschreibung eines Ortes oder einer Tätigkeit. Nutze eine alltägliche Situation wie eine Busfahrt als durchgängiges Beispiel und entwickle daraus eine bedeutungsvolle Szene. Erkläre das Zusammenspiel von Bild, Ton und gesprochenem Text. Entwickle eine Schreibübung und ein Bewertungsraster für funktionierende Szenen.",
+      "materialReady": false,
+      "id": "u1796400377103_12",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Show, Don't Tell: Bedeutung durch Handlung statt Erklärung",
+      "task": "1. Untersuche fünf Aussagen über Gefühle, Charaktereigenschaften oder gesellschaftliche Beobachtungen. 2. Entwickle für jede Aussage eine konkrete beobachtbare Handlung oder Situation. 3. Wähle eine Aussage und schreibe zwei Versionen einer Szene: eine erklärende und eine überwiegend visuelle. 4. Vergleiche die Wirkung und prüfe, welche Informationen tatsächlich ausgesprochen werden müssen. 5. Entwickle eine kombinierte Fassung, in der Bild und Text unterschiedliche Aufgaben übernehmen.",
+      "module": "04 | Szenen und erzählerische Entwicklung",
+      "material": "Robert McKee, Story; David Bordwell und Kristin Thompson, Film Art: An Introduction. Quelle gezielt recherchieren: 'show don't tell visual storytelling' und 'visual storytelling voice over'.",
+      "goal": "Ich kann abstrakte Aussagen in konkrete Szenen übersetzen und bewusst entscheiden, wann Erklärung und wann visuelles Erzählen sinnvoller sind.",
+      "output": "Fünf visuelle Übersetzungen und eine Szene in drei unterschiedlichen Fassungen.",
+      "minimum": "Drei abstrakte Aussagen durch beobachtbare Handlungen ausdrücken.",
+      "order": 14,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vertiefende Schreibwerkstatt über Show, Don't Tell im audiovisuellen Erzählen. Erkläre, warum der Grundsatz keine absolute Regel ist und weshalb Videoessays durchaus direkte Erklärungen benötigen. Zeige den Unterschied zwischen abstrakter Behauptung, konkreter Beobachtung, Handlung und visueller Metapher. Nutze Beispiele aus persönlichen YouTube-Videos und essayistischen Formaten. Entwickle mehrere Vorher-nachher-Überarbeitungen und eine Übung, bei der Bild und Voice-over bewusst unterschiedliche Informationen vermitteln.",
+      "materialReady": false,
+      "id": "u1796400377103_13",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Subtext: Was eine Szene bedeutet, ohne es auszusprechen",
+      "task": "1. Analysiere zwei kurze Szenen oder Dialoge hinsichtlich ausdrücklich gesagter Informationen und unausgesprochener Bedeutung. 2. Formuliere für eine eigene Szene eine sichtbare Handlung und eine davon unterschiedliche innere Bedeutung. 3. Schreibe eine Szene von 200 bis 300 Wörtern, in der ein emotionales oder gesellschaftliches Thema nicht direkt benannt wird. 4. Markiere die konkreten Hinweise, durch die Zuschauer den Subtext erschließen können. 5. Prüfe, ob die Szene auch ohne nachträgliche Erklärung verständlich bleibt.",
+      "module": "04 | Szenen und erzählerische Entwicklung",
+      "material": "Robert McKee, Story; John Yorke, Into the Woods. Quelle gezielt recherchieren: 'subtext screenwriting examples', 'visual subtext filmmaking' und 'subtext in video essays'.",
+      "goal": "Ich kann Szenen mit einer zweiten Bedeutungsebene schreiben, die über den wörtlichen Inhalt hinausgeht.",
+      "output": "Eine ausformulierte Szene mit dokumentierter sichtbarer Handlung und beabsichtigtem Subtext.",
+      "minimum": "Eine kurze Szene schreiben, deren eigentliche emotionale Bedeutung nicht direkt ausgesprochen wird.",
+      "order": 15,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Lektion über Subtext in Drehbüchern, Videoessays und persönlichen YouTube-Videos. Erkläre den Unterschied zwischen Text, Kontext, Subtext, Symbolik und absichtlicher Mehrdeutigkeit. Analysiere mehrere Dialog- und Handlungsszenen, in denen Menschen etwas anderes meinen, als sie ausdrücklich sagen. Zeige, wie Körpersprache, Gegenstände, Entscheidungen, Schweigen und Bildkontraste Subtext erzeugen können. Erkläre auch die Gefahr übermäßig kryptischer Szenen. Entwickle eine konkrete Schreibübung mit mehreren Überarbeitungsschritten.",
+      "materialReady": false,
+      "id": "u1796400377103_14",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Visuelle Metaphern: Abstrakte Gedanken filmisch ausdrücken",
+      "task": "1. Wähle drei abstrakte Themen wie Entfremdung, sozialer Druck oder persönliche Orientierungslosigkeit. 2. Entwickle für jedes Thema zwei mögliche visuelle Metaphern. 3. Prüfe, welche Metaphern verständlich, originell und praktisch filmbar sind. 4. Schreibe für eine ausgewählte Metapher eine Sequenz aus fünf Einstellungen mit optionalem Voice-over. 5. Erkläre, welche Bedeutung die Bilder vermitteln sollen und welche Interpretation offenbleiben darf.",
+      "module": "04 | Szenen und erzählerische Entwicklung",
+      "material": "Eigene Filmideen und vorhandene Kameraausrüstung. Quelle gezielt recherchieren: 'visual metaphor filmmaking', 'symbolism in cinematography' und 'visual essay storytelling'.",
+      "goal": "Ich kann abstrakte Gedanken in konkrete, filmisch umsetzbare Bildideen übersetzen.",
+      "output": "Sechs Metaphernideen und eine ausgearbeitete Sequenz aus fünf Einstellungen.",
+      "minimum": "Eine abstrakte Aussage in drei aufeinanderfolgende Bilder übersetzen.",
+      "order": 16,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine kreative, aber analytisch fundierte Lektion über visuelle Metaphern und Symbolik in YouTube-Videoessays. Erkläre, wie konkrete Bilder abstrakte Ideen repräsentieren können und wie Kontext ihre Interpretation verändert. Unterscheide Symbol, Metapher, Motiv und rein dekorative Bildsprache. Nutze Beispiele zu gesellschaftlichem Druck, Einsamkeit, Selbstbild und Orientierung. Entwickle visuelle Konzepte, die mit einer Actionkamera in einer Stadt oder in der Natur realisierbar sind. Führe durch eine praktische Übung zur Entwicklung einer fünfteiligen Bildsequenz.",
+      "materialReady": false,
+      "id": "u1796400377103_15",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Schreiben fürs Ohr: Warum gute Texte gesprochen anders funktionieren",
+      "task": "1. Vergleiche einen sachlichen geschriebenen Absatz mit einer natürlich gesprochenen Erklärung desselben Inhalts. 2. Markiere Unterschiede bei Satzlänge, Wortwahl, Informationsdichte und Rhythmus. 3. Schreibe einen eigenen erklärenden Text von 250 Wörtern. 4. Lies ihn laut vor und markiere Stellen, an denen du stolperst oder den Gedanken verlierst. 5. Überarbeite den Text zu einer natürlich sprechbaren Voice-over-Fassung.",
+      "module": "05 | Voice-over und gesprochene Sprache",
+      "material": "Eigene Texte. Quelle gezielt recherchieren: 'writing for the ear', 'voice over script writing' und 'spoken language vs written language'.",
+      "goal": "Ich kann Texte so formulieren, dass sie gesprochen natürlich, verständlich und präzise wirken.",
+      "output": "Ein Voice-over-Text in ursprünglicher und überarbeiteter Fassung mit markierten Änderungen.",
+      "minimum": "Einen Absatz von 100 Wörtern schreiben, laut lesen und gezielt verbessern.",
+      "order": 17,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine intensive Schreibwerkstatt über gesprochene Sprache im YouTube-Scripting. Erkläre Unterschiede zwischen schriftlicher und mündlicher Informationsverarbeitung. Behandle Satzlänge, Satzbau, Betonung, natürliche Übergänge, konkrete Wörter und gedankliche Pausen. Zeige mehrere Beispiele überladener schriftlicher Formulierungen und verbessere sie schrittweise für Voice-over. Erkläre, wie man verständlich schreibt, ohne künstlich umgangssprachlich zu werden. Entwickle einen systematischen Lautlese- und Überarbeitungsprozess.",
+      "materialReady": false,
+      "id": "u1796400377103_16",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Rhythmus und Satzvariation: Wie Sprache Spannung erzeugt",
+      "task": "1. Höre zwei Voice-over-Passagen und untersuche Satzlängen, Pausen und Betonungsmuster. 2. Schreibe einen erklärenden Abschnitt von 180 bis 250 Wörtern. 3. Erstelle eine zweite Version mit bewusster Variation zwischen kurzen, mittleren und längeren Sätzen. 4. Markiere Stellen, an denen eine Pause oder ein besonders kurzer Satz Bedeutung verstärkt. 5. Nimm beide Versionen auf und vergleiche Verständlichkeit und Wirkung.",
+      "module": "05 | Voice-over und gesprochene Sprache",
+      "material": "Zwei selbst ausgewählte Voice-over-Passagen. Quelle gezielt recherchieren: 'sentence rhythm voice over', 'prose rhythm writing' und 'narration pacing'.",
+      "goal": "Ich kann Satzrhythmus und Pausen gezielt einsetzen, um Aufmerksamkeit und Bedeutung zu steuern.",
+      "output": "Zwei Textversionen, eine markierte Sprechfassung und ein kurzer Wirkungsvergleich.",
+      "minimum": "Einen Absatz durch Satzvariation und zwei bewusst gesetzte Pausen verbessern.",
+      "order": 18,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine praxisorientierte Lektion über sprachlichen Rhythmus in YouTube-Skripten. Erkläre Satzvariation, Informationsgewicht, Betonung, Pausen und den Zusammenhang zwischen sprachlichem Tempo und inhaltlicher Bedeutung. Zeige, wie monotone Satzstrukturen entstehen und wie man sie überarbeitet. Analysiere mehrere Beispielpassagen mit unterschiedlichen emotionalen Wirkungen. Entwickle eine Schreibübung mit zwei Fassungen desselben Inhalts und einem konkreten Lautlesetest.",
+      "materialReady": false,
+      "id": "u1796400377103_17",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Eine eigene Erzählerstimme entwickeln statt Creator zu imitieren",
+      "task": "1. Analysiere drei Creator mit unterschiedlichen Erzählstimmen, darunter optional SNEAKO. 2. Untersuche Wortwahl, Direktheit, Humor, Selbstoffenbarung, Tempo und Haltung gegenüber dem Publikum. 3. Schreibe denselben Gedanken in drei unterschiedlichen Tonlagen: analytisch, persönlich und provokativ. 4. Kombiniere die stärksten Eigenschaften zu einer eigenen Fassung. 5. Formuliere fünf konkrete Stilregeln für zukünftige Skripte.",
+      "module": "05 | Voice-over und gesprochene Sprache",
+      "material": "Drei selbst gewählte Creator-Videos. Quelle gezielt recherchieren: 'authorial voice video essay', 'narrative voice nonfiction writing' und 'YouTube creator writing style'.",
+      "goal": "Ich kann unterschiedliche Erzählstimmen analysieren und eine eigene sprachliche Identität entwickeln.",
+      "output": "Drei Stilvarianten, eine persönliche Endfassung und fünf individuelle Stilregeln.",
+      "minimum": "Einen Gedanken in zwei unterschiedlichen Tonlagen schreiben und die bevorzugte begründen.",
+      "order": 19,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Lektion über die persönliche Erzählerstimme in YouTube-Skripten. Erkläre Tonfall, Haltung, Perspektive, sprachliche Direktheit, Humor, Selbstoffenbarung und wiedererkennbare Ausdrucksweisen. Analysiere unterschiedliche Stilrichtungen, darunter essayistisch, dokumentarisch, persönlich und provokativ. Verwende SNEAKO nur als optionalen stilistischen Vergleich für persönliche, direkte und gesellschaftlich kommentierende Videoformen, nicht als normatives Vorbild. Zeige, wie man Techniken untersucht, ohne Formulierungen oder Persönlichkeiten zu kopieren. Entwickle eine Schreibübung mit drei Tonlagen und einen persönlichen Styleguide.",
+      "materialReady": false,
+      "id": "u1796400377103_18",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Voice-over und Bild: Nicht erzählen, was ohnehin zu sehen ist",
+      "task": "1. Wähle eine kurze eigene oder fremde Videosequenz. 2. Beschreibe zunächst ausschließlich die sichtbaren Informationen. 3. Schreibe ein Voice-over, das zusätzliche Gedanken, Kontext oder emotionale Bedeutung vermittelt. 4. Erstelle eine alternative Version mit bewusstem Kontrast zwischen Bild und gesprochenem Text. 5. Vergleiche beide Versionen hinsichtlich Verständlichkeit, Subtext und Wirkung.",
+      "module": "05 | Voice-over und gesprochene Sprache",
+      "material": "Eigenes Videomaterial oder eine kurze frei nutzbare Sequenz. Quelle gezielt recherchieren: 'voice over visual counterpoint', 'image sound relationship film' und 'video essay voice over writing'.",
+      "goal": "Ich kann Voice-over so schreiben, dass Sprache und Bild sich sinnvoll ergänzen, statt dieselben Informationen zu wiederholen.",
+      "output": "Zwei Voice-over-Versionen für dieselbe Bildsequenz mit begründetem Vergleich.",
+      "minimum": "Ein Voice-over von 100 Wörtern schreiben, das über die sichtbare Handlung hinausgeht.",
+      "order": 20,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vertiefende Lektion über das Zusammenspiel von Voice-over und Bild. Erkläre Redundanz, Ergänzung, Kontrast, Ironie und Subtext in audiovisuellen Erzählungen. Zeige anhand konkreter Szenen, weshalb die Beschreibung sichtbarer Handlungen häufig wenig Mehrwert bietet. Entwickle Beispiele, in denen dieselbe Bildsequenz durch unterschiedliche Voice-over-Texte verschiedene Bedeutungen erhält. Beziehe persönliche Videoessays, dokumentarische Videos und gesellschaftliche Kommentare ein. Entwickle eine praktische Schreibwerkstatt mit zwei alternativen Voice-over-Fassungen.",
+      "materialReady": false,
+      "id": "u1796400377103_19",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Vom Kommentar zum Videoessay: Eine These wirklich untersuchen",
+      "task": "1. Vergleiche ein meinungsbetontes Kommentarvideo mit einem argumentativ aufgebauten Videoessay. 2. Unterscheide Behauptung, Begründung, Beleg, Gegenargument und Schlussfolgerung. 3. Wähle eine eigene gesellschaftliche oder psychologische Fragestellung. 4. Entwickle eine These mit drei begründeten Argumenten und einer ernstzunehmenden Gegenposition. 5. Schreibe einen argumentativen Abschnitt von 250 bis 350 Wörtern.",
+      "module": "06 | Argumentation und Videoessays",
+      "material": "Zwei selbst gewählte Videos. Stephen Toulmin, The Uses of Argument, als theoretische Grundlage. Quelle gezielt recherchieren: 'video essay argument structure', 'Toulmin argument model' und 'critical video essay analysis'.",
+      "goal": "Ich kann einen Videoessay als nachvollziehbare Untersuchung einer These aufbauen, statt lediglich Meinungen aneinanderzureihen.",
+      "output": "Eine Argumentationsstruktur und ein ausformulierter essayistischer Abschnitt.",
+      "minimum": "Eine These mit Begründung, Belegbedarf und Gegenargument formulieren.",
+      "order": 21,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Lektion über argumentative Videoessays. Erkläre die Unterschiede zwischen Kommentar, persönlicher Reflexion, Analyse und argumentativem Essay. Stelle das Toulmin-Modell verständlich vor und übertrage es auf YouTube-Skripte. Zeige, wie These, Begründung, Evidenz, Gegenargument und Schlussfolgerung miteinander verbunden werden. Nutze ein gesellschaftliches Beispiel mit mehreren vertretbaren Perspektiven. Entwickle eine praktische Schreibübung und Kriterien zur Unterscheidung überzeugender Argumentation von bloßer rhetorischer Wirkung.",
+      "materialReady": false,
+      "id": "u1796400377103_20",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Recherche in erzählbare Argumente verwandeln",
+      "task": "1. Wähle eine überprüfbare Behauptung aus deiner Videoessay-Idee. 2. Recherchiere mindestens drei geeignete Quellen mit unterschiedlichen Perspektiven oder Funktionen. 3. Halte für jede Quelle die relevante Aussage, ihren Kontext und mögliche Einschränkungen fest. 4. Schreibe einen Skriptabschnitt, der die Recherche verständlich in eine Argumentation integriert. 5. Prüfe, ob der Text zwischen belegten Fakten, Interpretation und persönlicher Meinung unterscheidet.",
+      "module": "06 | Argumentation und Videoessays",
+      "material": "Google Scholar, https://scholar.google.com/; PubMed, https://pubmed.ncbi.nlm.nih.gov/, bei psychologischen Themen; geeignete Primärquellen und Fachpublikationen. Quelle gezielt recherchieren: 'research workflow video essay', 'source evaluation documentary writing' und 'evidence based essay writing'.",
+      "goal": "Ich kann recherchierte Informationen in einen verständlichen, spannenden und sachlich verantwortungsvollen Skriptabschnitt übertragen.",
+      "output": "Eine kleine Quellenübersicht und ein belegter Skriptabschnitt von 250 bis 350 Wörtern.",
+      "minimum": "Eine überprüfte Information aus einer geeigneten Quelle in einen verständlichen Absatz integrieren.",
+      "order": 22,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine praxisorientierte Lektion über Recherche und Quellenverarbeitung für YouTube-Videoessays. Erkläre Primärquellen, Sekundärquellen, Quellenkritik, Kontext, Unsicherheit und die Trennung von Fakten und Interpretation. Zeige, wie wissenschaftliche oder journalistische Informationen in verständliche gesprochene Sprache übertragen werden, ohne sie zu verfälschen. Entwickle einen vollständigen Beispielprozess von der Recherchefrage über die Quellenbewertung bis zum fertigen Voice-over-Abschnitt. Integriere eine Quellenverwaltungsvorlage und Übungen zur Überarbeitung unbelegter Behauptungen.",
+      "materialReady": false,
+      "id": "u1796400377103_21",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Gegenargumente als dramaturgische Wendepunkte einsetzen",
+      "task": "1. Wähle eine These aus deinem Videoessay-Projekt. 2. Formuliere das stärkste faire Gegenargument und recherchiere, welche Belege dafür sprechen. 3. Entwickle einen Abschnitt, der zunächst die eigene These plausibel erscheinen lässt und anschließend ihre Grenzen offenlegt. 4. Schreibe eine differenzierte Schlussfolgerung, die durch das Gegenargument tatsächlich verändert wird. 5. Prüfe, ob der Wendepunkt inhaltlich ehrlich und dramaturgisch nachvollziehbar ist.",
+      "module": "06 | Argumentation und Videoessays",
+      "material": "Eigene Argumentationsstruktur aus Einheit 21. Quelle gezielt recherchieren: 'steelman argumentation', 'counterargument essay structure' und 'dialectical storytelling'.",
+      "goal": "Ich kann Gegenargumente nutzen, um einen Videoessay gleichzeitig differenzierter und dramaturgisch interessanter zu machen.",
+      "output": "Eine ausformulierte Argumentationssequenz mit These, Gegenargument und veränderter Schlussfolgerung.",
+      "minimum": "Ein ernstzunehmendes Gegenargument formulieren und die eigene These entsprechend präzisieren.",
+      "order": 23,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Schreibwerkstatt über Gegenargumente als dramaturgisches Werkzeug. Erkläre Steelmanning, intellektuelle Fairness, argumentative Wendepunkte und differenzierte Schlussfolgerungen. Zeige anhand eines vollständigen Beispiels, wie ein Videoessay zunächst eine plausible These entwickelt, anschließend ein starkes Gegenargument untersucht und dadurch zu einer präziseren Erkenntnis gelangt. Unterscheide echte Auseinandersetzung von künstlich konstruierten Scheinwidersprüchen. Entwickle eine konkrete Schreibübung mit mehreren Überarbeitungsschritten.",
+      "materialReady": false,
+      "id": "u1796400377103_22",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Persönliche Erfahrung mit gesellschaftlicher Analyse verbinden",
+      "task": "1. Wähle eine persönliche Beobachtung, die mit einem größeren gesellschaftlichen oder psychologischen Thema zusammenhängt. 2. Schreibe eine konkrete Einstiegsszene von 150 bis 200 Wörtern. 3. Formuliere die übergeordnete Fragestellung, die aus dieser Erfahrung entsteht. 4. Entwickle einen Übergang von der persönlichen Szene zur sachlichen Analyse. 5. Ergänze eine Rückkehr zur persönlichen Perspektive, die nach der Analyse eine neue Bedeutung erhält.",
+      "module": "06 | Argumentation und Videoessays",
+      "material": "Eigene Erlebnisse und Videoideen. Joan Didion, The White Album, als Beispiel persönlicher essayistischer Prosa. Quelle gezielt recherchieren: 'personal video essay structure', 'personal narrative social commentary' und 'first person documentary storytelling'.",
+      "goal": "Ich kann persönliche Erfahrungen als erzählerischen Zugang zu größeren Themen nutzen, ohne Einzelfälle als allgemeingültige Beweise darzustellen.",
+      "output": "Ein zusammenhängender Skriptentwurf mit persönlichem Einstieg, analytischem Übergang und reflektiertem Rückbezug.",
+      "minimum": "Eine persönliche Beobachtung mit einer größeren Fragestellung verbinden und einen passenden Übergang schreiben.",
+      "order": 24,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vertiefende Lektion über persönliche Videoessays und die Verbindung von autobiografischer Erfahrung mit gesellschaftlicher Analyse. Erkläre die dramaturgische Funktion persönlicher Szenen, die Rolle der Erzählerperspektive und den Unterschied zwischen Erfahrung und allgemeingültigem Beleg. Zeige, wie aus einer alltäglichen Beobachtung eine interessante Frage über Gesellschaft, Beziehungen oder Identität entstehen kann. Entwickle einen vollständigen Beispielaufbau mit persönlicher Szene, analytischer Erweiterung und veränderter Rückkehr zur Ausgangssituation. Integriere konkrete Schreibübungen.",
+      "materialReady": false,
+      "id": "u1796400377103_23",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein essayistisches Skript mit persönlicher Haltung schreiben",
+      "task": "1. Wähle eine gesellschaftliche Fragestellung, zu der du eine begründete persönliche Perspektive besitzt. 2. Entwickle eine Outline mit Einstieg, Ausgangsthese, Untersuchung, Gegenargument und Erkenntnis. 3. Schreibe einen zusammenhängenden Rohentwurf von 600 bis 800 Wörtern. 4. Markiere Stellen, an denen deine persönliche Haltung sichtbar wird, und unterscheide sie von überprüfbaren Aussagen. 5. Überarbeite mindestens zwei Passagen, die zu pauschal, unklar oder unnötig provokativ formuliert sind.",
+      "module": "06 | Argumentation und Videoessays",
+      "material": "Eigene Videoideen und bisherige Arbeitsergebnisse. Optional: ein selbst gewähltes essayistisches SNEAKO-Video als Gegenstand einer kritischen Strukturanalyse. Quelle gezielt recherchieren: 'personal video essay script', 'first person essay narration' und 'social commentary storytelling'.",
+      "goal": "Ich kann einen längeren persönlichen Videoessay schreiben, der eine erkennbare Haltung mit nachvollziehbarer Argumentation verbindet.",
+      "output": "Ein vollständiger essayistischer Rohentwurf von 600 bis 800 Wörtern mit dokumentierter Überarbeitung.",
+      "minimum": "Einen zusammenhängenden Essayabschnitt von 300 Wörtern mit persönlicher Beobachtung und begründeter These schreiben.",
+      "order": 25,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine intensive Schreibwerkstatt für persönliche und gesellschaftliche YouTube-Videoessays. Erkläre, wie eine erkennbare Erzählerhaltung entsteht, ohne Argumente durch bloße Überzeugung oder Provokation zu ersetzen. Analysiere die Kombination aus persönlicher Erfahrung, direkter Ansprache, gesellschaftlicher Beobachtung und reflektierter Schlussfolgerung. Verwende SNEAKO optional als stilistischen Bezugspunkt für direkte, persönliche Videoessay-Formate, ohne konkrete Aussagen oder Videos zu erfinden. Entwickle eine vollständige Schreibanleitung für einen Rohentwurf von 600 bis 800 Wörtern einschließlich Outline, Textproduktion und erster Überarbeitung.",
+      "materialReady": false,
+      "id": "u1796400377103_24",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Spannung ohne Action: Unsicherheit, Konsequenzen und Erwartungen",
+      "task": "1. Untersuche drei ruhige Videoabschnitte, die dennoch interessant bleiben. 2. Identifiziere die jeweils offene Frage, die Unsicherheit und die Bedeutung einer möglichen Antwort. 3. Wähle einen eigenen erklärenden Skriptabschnitt ohne erkennbare Spannung. 4. Überarbeite ihn so, dass eine konkrete Frage und ihre Konsequenzen sichtbar werden. 5. Vergleiche beide Fassungen und prüfe, ob die neue Spannung aus dem Thema selbst entsteht.",
+      "module": "07 | Spannung und emotionale Entwicklung",
+      "material": "Drei Videoabschnitte aus Essays, Dokumentationen oder persönlichen Videos. Quelle gezielt recherchieren: 'narrative tension nonfiction', 'dramatic question storytelling' und 'stakes in documentary storytelling'.",
+      "goal": "Ich kann Spannung durch bedeutungsvolle Fragen und Unsicherheit erzeugen, ohne künstliche Dramatik einzubauen.",
+      "output": "Eine Analyse dreier Spannungsmechanismen und ein überarbeiteter Skriptabschnitt.",
+      "minimum": "Einen sachlichen Absatz durch eine relevante offene Frage spannender gestalten.",
+      "order": 26,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine fundierte Lektion über narrative Spannung in nichtfiktionalen YouTube-Videos. Erkläre die Rolle von Unsicherheit, Erwartungen, Konsequenzen, offenen Fragen und emotionaler Beteiligung. Zeige, warum Spannung nicht zwingend Konflikte, schnelle Schnitte oder dramatische Musik benötigt. Analysiere ruhige, gedankenorientierte Videoessay-Passagen. Entwickle eine praktische Übung, bei der ein sachlicher Abschnitt in eine spannende, aber weiterhin ehrliche Untersuchung umgeschrieben wird.",
+      "materialReady": false,
+      "id": "u1796400377103_25",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Eskalation: Warum jeder Abschnitt mehr Bedeutung bekommen sollte",
+      "task": "1. Analysiere eine Videostruktur darauf, wie sich Bedeutung, Schwierigkeit oder Konsequenzen im Verlauf verändern. 2. Entwickle für eine eigene Videoidee eine Abfolge aus fünf Erkenntnisstufen. 3. Ordne die Stufen so, dass sich die zentrale Frage zunehmend vertieft. 4. Schreibe zwei aufeinanderfolgende Abschnitte, wobei der zweite die Bedeutung des ersten erweitert. 5. Prüfe, ob die Entwicklung logisch statt lediglich dramatischer formuliert ist.",
+      "module": "07 | Spannung und emotionale Entwicklung",
+      "material": "Eigene Beat Sheets und Video-Outlines. Quelle gezielt recherchieren: 'narrative escalation nonfiction', 'rising stakes storytelling' und 'progressive complications story structure'.",
+      "goal": "Ich kann einen Skriptverlauf so gestalten, dass Erkenntnisse und Konsequenzen schrittweise an Bedeutung gewinnen.",
+      "output": "Eine fünfstufige Eskalationsstruktur und zwei ausformulierte aufeinander aufbauende Abschnitte.",
+      "minimum": "Drei Erkenntnisstufen formulieren, bei denen jede die vorherige erweitert.",
+      "order": 27,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Lektion über dramaturgische Eskalation in YouTube-Skripten. Erkläre den Unterschied zwischen zunehmender Lautstärke, künstlicher Dramatisierung und echter Steigerung von Bedeutung oder Konsequenzen. Zeige, wie neue Informationen bestehende Annahmen verändern und größere Fragen eröffnen können. Nutze Beispiele aus gesellschaftlichen Videoessays, Dokumentationen und persönlichen Geschichten. Entwickle eine fünfstufige Eskalationsvorlage und eine konkrete Schreibübung.",
+      "materialReady": false,
+      "id": "u1796400377103_26",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Emotionale Dramaturgie: Neugier, Zweifel, Erkenntnis und Nachwirkung",
+      "task": "1. Wähle ein Video mit deutlich wechselnder emotionaler Wirkung. 2. Zeichne den Verlauf anhand von fünf bis sieben Abschnitten nach und benenne die jeweils beabsichtigte Emotion. 3. Entwickle für eine eigene Videoidee einen emotionalen Verlauf, der zur inhaltlichen Entwicklung passt. 4. Schreibe zwei kurze Passagen mit bewusst unterschiedlicher emotionaler Funktion. 5. Prüfe, ob die Emotion aus Inhalt und Perspektive entsteht statt aus bloßer Wortwahl.",
+      "module": "07 | Spannung und emotionale Entwicklung",
+      "material": "Ein selbst gewähltes Videoessay oder persönliches Video. Quelle gezielt recherchieren: 'emotional arc storytelling', 'emotional pacing documentary' und 'narrative emotion video essay'.",
+      "goal": "Ich kann die emotionale Entwicklung eines Videos bewusst planen und mit seiner inhaltlichen Struktur verbinden.",
+      "output": "Ein emotionaler Verlaufsplan und zwei ausformulierte Passagen mit unterschiedlicher Wirkung.",
+      "minimum": "Drei emotionale Phasen eines Videos festlegen und jeweils ihre dramaturgische Funktion erklären.",
+      "order": 28,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vertiefende Lektion über emotionale Dramaturgie in YouTube-Videos. Erkläre, wie Neugier, Unsicherheit, Überraschung, Empathie, Zweifel und Erkenntnis im Verlauf eines Skripts entstehen können. Unterscheide emotionale Wirkung von manipulativer Dramatisierung. Zeige, wie emotionale Veränderungen mit neuen Informationen, Perspektiven und Wendepunkten verbunden werden. Entwickle ein Beispiel eines gesellschaftlichen Videoessays mit mehreren emotionalen Phasen und eine praktische Schreibübung.",
+      "materialReady": false,
+      "id": "u1796400377103_27",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Foreshadowing und wiederkehrende Motive",
+      "task": "1. Analysiere ein Video oder eine kurze Filmsequenz mit einem wiederkehrenden Bild, Satz oder Gegenstand. 2. Untersuche, ob sich dessen Bedeutung im Verlauf verändert. 3. Entwickle für eine eigene Videoidee ein wiederkehrendes Motiv. 4. Schreibe drei kurze Skriptpassagen, in denen das Motiv jeweils eine andere Funktion besitzt. 5. Prüfe, ob die letzte Verwendung eine neue Bedeutung erzeugt und nicht nur eine Wiederholung darstellt.",
+      "module": "07 | Spannung und emotionale Entwicklung",
+      "material": "Eigene Videoideen. Quelle gezielt recherchieren: 'foreshadowing storytelling', 'recurring motifs film' und 'thematic callbacks video essay'.",
+      "goal": "Ich kann wiederkehrende Motive einsetzen, um ein Video zusammenzuhalten und spätere Erkenntnisse vorzubereiten.",
+      "output": "Ein Motivkonzept und drei miteinander verbundene Skriptpassagen.",
+      "minimum": "Ein Motiv im Einstieg und im Abschluss mit veränderter Bedeutung verwenden.",
+      "order": 29,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine kreative Schreibwerkstatt über Foreshadowing, Motive und Callbacks. Erkläre die Unterschiede zwischen Vorbereitung, Wiederholung, Symbolik und späterer Bedeutungsveränderung. Zeige, wie ein Gegenstand, ein Bild oder ein Satz am Anfang eines Videos eine Bedeutung besitzt und am Ende anders verstanden wird. Nutze Beispiele aus persönlichen Videoessays und gesellschaftlichen Geschichten. Entwickle eine praktische Übung mit drei Motivauftritten und einem abschließenden Payoff.",
+      "materialReady": false,
+      "id": "u1796400377103_28",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Übergänge schreiben, die Gedanken logisch verbinden",
+      "task": "1. Analysiere fünf Übergänge zwischen Abschnitten eines Videoessays. 2. Unterscheide kausale, kontrastierende, fragende und erzählerische Übergänge. 3. Schreibe vier kurze Abschnitte zu einer eigenen Videoidee. 4. Verbinde sie mit mindestens drei unterschiedlichen Übergangsmechanismen. 5. Entferne überflüssige Ankündigungen und prüfe den Text beim lauten Vorlesen auf gedanklichen Fluss.",
+      "module": "08 | Übergänge und Videofluss",
+      "material": "Ein selbst gewähltes Videoessay und eigene Skriptabschnitte. Quelle gezielt recherchieren: 'video essay transitions writing', 'narrative transitions nonfiction' und 'argumentative essay transitions'.",
+      "goal": "Ich kann Abschnitte so verbinden, dass ein Video wie eine zusammenhängende Gedankenentwicklung wirkt.",
+      "output": "Vier verbundene Skriptabschnitte mit drei bewusst gestalteten Übergängen.",
+      "minimum": "Zwei Abschnitte durch einen logisch motivierten Übergang verbinden.",
+      "order": 30,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine praktische Lektion über Übergänge in YouTube-Skripten. Erkläre kausale Übergänge, Kontraste, neue Fragen, Rückbezüge und Perspektivwechsel. Zeige, weshalb Formulierungen wie 'Kommen wir nun zum nächsten Punkt' häufig schwächer sind als inhaltlich motivierte Verbindungen. Analysiere mehrere schlechte und verbesserte Übergänge. Entwickle eine Schreibübung, in der vier zunächst getrennte Abschnitte zu einer fließenden Argumentation verbunden werden.",
+      "materialReady": false,
+      "id": "u1796400377103_29",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Pacing: Informationsdichte, Atempausen und Tempowechsel",
+      "task": "1. Wähle einen längeren Skriptabschnitt und markiere neue Informationen, Beispiele, Wiederholungen und emotionale Momente. 2. Identifiziere Stellen mit zu hoher oder zu geringer Informationsdichte. 3. Überarbeite den Text durch Kürzungen, konkrete Beispiele und bewusst gesetzte Pausen. 4. Lies beide Versionen laut vor und vergleiche Dauer sowie Verständlichkeit. 5. Dokumentiere drei Regeln für dein zukünftiges Skripttempo.",
+      "module": "08 | Übergänge und Videofluss",
+      "material": "Eigener Skriptentwurf. Quelle gezielt recherchieren: 'narrative pacing nonfiction', 'information density video essay' und 'voice over pacing writing'.",
+      "goal": "Ich kann das Tempo eines Skripts durch Informationsverteilung und sprachliche Gestaltung kontrollieren.",
+      "output": "Ein überarbeiteter Skriptabschnitt mit dokumentierten Tempowechseln und drei persönlichen Pacing-Regeln.",
+      "minimum": "Einen überladenen Absatz kürzen und durch eine bewusste Pause oder ein Beispiel verständlicher machen.",
+      "order": 31,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine fundierte Schreibwerkstatt über Pacing im YouTube-Scripting. Erkläre Informationsdichte, kognitive Belastung, sprachlichen Rhythmus, emotionale Pausen und den Unterschied zwischen schnellem und effizientem Erzählen. Zeige anhand mehrerer Beispieltexte, wie zu viele Informationen, unnötige Wiederholungen oder fehlende Beispiele das Tempo beeinträchtigen. Entwickle einen konkreten Überarbeitungsprozess mit Lautlesetest und Kriterien für angemessene Informationsverteilung.",
+      "materialReady": false,
+      "id": "u1796400377103_30",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Skript und Schnitt gemeinsam denken",
+      "task": "1. Wähle einen eigenen Skriptabschnitt von ungefähr 250 Wörtern. 2. Markiere Stellen, an denen Bildwechsel, B-Roll, Musik, Stille oder Originalton eine dramaturgische Funktion erfüllen könnten. 3. Übertrage den Text in eine zweispaltige Vorlage mit Audio und visueller Umsetzung. 4. Prüfe, welche Aussagen besser durch Bilder vermittelt werden können. 5. Überarbeite den gesprochenen Text entsprechend und dokumentiere die wichtigsten Änderungen.",
+      "module": "08 | Übergänge und Videofluss",
+      "material": "Eigener Skriptabschnitt und vorhandene Schnittkenntnisse in DaVinci Resolve. Quelle gezielt recherchieren: 'two column documentary script', 'AV script template' und 'writing for editing documentary'.",
+      "goal": "Ich kann Skripte so vorbereiten, dass Voice-over, Bildgestaltung und Schnitt eine gemeinsame dramaturgische Funktion erfüllen.",
+      "output": "Ein zweispaltiges AV-Skript mit Audio, Bildideen und überarbeitetem Voice-over.",
+      "minimum": "Einen kurzen Absatz mit drei konkreten visuellen Entscheidungen ergänzen.",
+      "order": 32,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine praxisorientierte Lektion über die Verbindung von Skripting und Videoschnitt. Erkläre zweispaltige AV-Skripte, Bild-Ton-Beziehungen, B-Roll, Originalton, Stille und dramaturgische Schnittpunkte. Zeige, wie man bereits beim Schreiben erkennt, welche Informationen visuell vermittelt werden können. Nutze ein Beispiel eines persönlichen YouTube-Videoessays mit Stadtaufnahmen und Voice-over. Entwickle eine vollständige Umwandlung eines normalen Textskripts in ein AV-Skript und eine praktische Überarbeitungsübung.",
+      "materialReady": false,
+      "id": "u1796400377103_31",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein Ende schreiben, das die zentrale Frage wirklich beantwortet",
+      "task": "1. Analysiere die letzten 60 bis 90 Sekunden von drei YouTube-Videos. 2. Unterscheide Zusammenfassung, Erkenntnis, Handlungsaufforderung und emotionale Auflösung. 3. Prüfe, ob die Enden auf die ursprüngliche Zuschauerfrage zurückkommen. 4. Schreibe für deine eigene Videoidee drei unterschiedliche Enden. 5. Wähle die stärkste Fassung und entferne Wiederholungen ohne zusätzlichen Erkenntniswert.",
+      "module": "09 | Endings und Payoffs",
+      "material": "Drei YouTube-Videos mit unterschiedlichen Schlussformen. Quelle gezielt recherchieren: 'video essay ending writing', 'narrative resolution nonfiction' und 'story payoff ending'.",
+      "goal": "Ich kann ein Video mit einer klaren Erkenntnis abschließen, statt lediglich bereits Gesagtes zu wiederholen.",
+      "output": "Drei ausformulierte Enden und eine begründete Endfassung.",
+      "minimum": "Einen Abschluss von 100 Wörtern schreiben, der die zentrale Zuschauerfrage beantwortet.",
+      "order": 33,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine intensive Lektion über wirkungsvolle Enden in YouTube-Skripten. Erkläre narrative Auflösung, argumentative Schlussfolgerung, emotionale Nachwirkung und den Zusammenhang zwischen Einstieg und Ende. Unterscheide Zusammenfassung, Erkenntnis und Handlungsaufforderung. Zeige mehrere schwache und verbesserte Schlussfassungen. Erkläre, weshalb ein gutes Ende nicht zwingend eine eindeutige Antwort auf jede Frage liefern muss. Entwickle eine Schreibübung mit drei unterschiedlichen Endstrategien.",
+      "materialReady": false,
+      "id": "u1796400377103_32",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Circular Storytelling: Zum Anfang zurückkehren, aber verändert",
+      "task": "1. Analysiere ein Video oder eine Geschichte, deren Ende auf den Anfang zurückverweist. 2. Untersuche, welche neue Bedeutung die ursprüngliche Szene oder Aussage erhält. 3. Wähle einen eigenen Videoeinstieg. 4. Schreibe einen Abschluss, der ein Bild, einen Satz oder eine Frage aus dem Einstieg wieder aufgreift. 5. Überarbeite beide Passagen so, dass der Rückbezug vorbereitet und nicht künstlich wirkt.",
+      "module": "09 | Endings und Payoffs",
+      "material": "Eigene Hooks und Einstiege. Quelle gezielt recherchieren: 'circular narrative structure', 'bookend storytelling' und 'thematic callback ending'.",
+      "goal": "Ich kann durch einen veränderten Rückbezug auf den Anfang einen geschlossenen und bedeutungsvollen Spannungsbogen erzeugen.",
+      "output": "Ein zusammengehöriges Einstieg-Ende-Paar mit dokumentierter Bedeutungsentwicklung.",
+      "minimum": "Einen Anfangssatz am Ende mit veränderter Bedeutung wieder aufgreifen.",
+      "order": 34,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine kreative Schreibwerkstatt über Circular Storytelling und Bookend-Strukturen. Erkläre, wie ein Video am Ende zu einem Bild, Gedanken oder Satz des Anfangs zurückkehren kann, während sich dessen Bedeutung verändert hat. Unterscheide sinnvolle thematische Rückbezüge von bloßen Wiederholungen. Nutze Beispiele aus persönlichen Geschichten, Videoessays und dokumentarischen Formaten. Entwickle eine vollständige Übung zur gemeinsamen Überarbeitung von Einstieg und Abschluss.",
+      "materialReady": false,
+      "id": "u1796400377103_33",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Der erste Rewrite: Strukturprobleme vor Formulierungen lösen",
+      "task": "1. Wähle einen eigenen Rohentwurf mit mindestens 500 Wörtern. 2. Fasse jeden Absatz in einem Satz zusammen und notiere seine dramaturgische Funktion. 3. Identifiziere Wiederholungen, fehlende Begründungen und Abschnitte ohne klaren Beitrag zur Kernthese. 4. Ordne mindestens drei Passagen neu, kürze sie oder ergänze fehlende Verbindungen. 5. Erstelle eine überarbeitete Struktur und dokumentiere die wichtigsten Entscheidungen.",
+      "module": "10 | Rewriting und Skriptqualität",
+      "material": "Eigener Skriptentwurf aus bisherigen Einheiten. Quelle gezielt recherchieren: 'developmental editing nonfiction', 'structural rewrite screenplay' und 'reverse outline editing'.",
+      "goal": "Ich kann einen Rohentwurf auf struktureller Ebene überarbeiten, bevor ich mich mit einzelnen Formulierungen beschäftige.",
+      "output": "Eine Reverse Outline, eine überarbeitete Skriptstruktur und eine Liste konkreter Änderungen.",
+      "minimum": "Einen Textabschnitt strukturell analysieren und zwei funktionale Änderungen durchführen.",
+      "order": 35,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Lektion über strukturelles Rewriting von YouTube-Skripten. Erkläre den Unterschied zwischen struktureller Überarbeitung, inhaltlicher Präzisierung und sprachlichem Feinschliff. Stelle die Reverse-Outline-Methode vor. Zeige anhand eines absichtlich schwachen Beispielskripts, wie Wiederholungen, fehlende Übergänge, unklare Thesen und falsche Informationsreihenfolgen erkannt werden. Führe eine vollständige strukturelle Überarbeitung vor und entwickle eine praktische Checkliste.",
+      "materialReady": false,
+      "id": "u1796400377103_34",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Line Editing: Jeden Satz auf Klarheit und Wirkung prüfen",
+      "task": "1. Wähle 300 bis 400 Wörter aus einem eigenen Skript. 2. Markiere unnötige Füllwörter, abstrakte Formulierungen, doppelte Aussagen und schwer verständliche Sätze. 3. Überarbeite den Abschnitt Satz für Satz, ohne seine eigentliche Bedeutung zu verändern. 4. Lies beide Versionen laut vor und vergleiche Klarheit, Rhythmus und Natürlichkeit. 5. Dokumentiere fünf wiederkehrende Schwächen deines Schreibstils.",
+      "module": "10 | Rewriting und Skriptqualität",
+      "material": "Eigener Skriptentwurf. William Zinsser, On Writing Well, als Grundlage für Klarheit und präzise Sachprosa. Quelle gezielt recherchieren: 'line editing nonfiction', 'editing for clarity' und 'writing concise narration'.",
+      "goal": "Ich kann Skripttexte sprachlich verdichten und ihre Verständlichkeit verbessern, ohne den persönlichen Stil zu verlieren.",
+      "output": "Ein vollständig überarbeiteter Textabschnitt und fünf individuelle Editing-Regeln.",
+      "minimum": "Einen Absatz von 150 Wörtern gezielt kürzen und sprachlich verbessern.",
+      "order": 36,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine intensive Schreibwerkstatt über Line Editing für gesprochene YouTube-Skripte. Erkläre Klarheit, Präzision, konkrete Sprache, Satzrhythmus und den Umgang mit Wiederholungen. Zeige ausführliche Vorher-nachher-Beispiele und erläutere jede Änderung. Unterscheide sinnvolle sprachliche Eigenheiten von unnötiger Komplexität. Entwickle eine systematische Methode zur Überarbeitung einzelner Sätze und eine Übung zur Identifikation persönlicher Schreibschwächen.",
+      "materialReady": false,
+      "id": "u1796400377103_35",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Der Lautlesetest: Ein Skript auf echte Sprechbarkeit prüfen",
+      "task": "1. Wähle einen zusammenhängenden Skriptabschnitt von 400 bis 600 Wörtern. 2. Lies ihn laut vor und zeichne die Aufnahme auf. 3. Markiere Stolperstellen, unnatürliche Formulierungen, fehlende Pausen und unklare Gedankensprünge. 4. Überarbeite den Text und nimm ihn erneut auf. 5. Vergleiche beide Aufnahmen anhand von Verständlichkeit, Natürlichkeit und Sprechfluss.",
+      "module": "10 | Rewriting und Skriptqualität",
+      "material": "Eigener Skriptentwurf und einfache Audioaufnahme. Quelle gezielt recherchieren: 'table read script revision', 'read aloud editing technique' und 'voice over script rehearsal'.",
+      "goal": "Ich kann die tatsächliche Sprechbarkeit eines Skripts testen und anhand konkreter Beobachtungen verbessern.",
+      "output": "Zwei Audioaufnahmen, ein überarbeiteter Skriptabschnitt und ein kurzes Testprotokoll.",
+      "minimum": "Einen Text von 150 Wörtern aufnehmen und mindestens drei Stellen verbessern.",
+      "order": 37,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine praxisorientierte Lektion über Lautlesetests und Skriptrevision. Erkläre, warum ein Text auf dem Bildschirm gut wirken kann, gesprochen aber unnatürlich klingt. Behandle Atemgruppen, Satzrhythmus, Betonung, Informationsdichte und Übergänge. Entwickle einen vollständigen Testprozess mit Aufnahme, Markierung problematischer Stellen, Überarbeitung und zweiter Aufnahme. Stelle einen konkreten Bewertungsbogen bereit und zeige mehrere typische Fehler anhand von Beispieltexten.",
+      "materialReady": false,
+      "id": "u1796400377103_36",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Kill Your Darlings: Gute Sätze streichen, wenn sie dem Video schaden",
+      "task": "1. Wähle einen Skriptabschnitt mit mindestens 400 Wörtern. 2. Markiere fünf Formulierungen oder Informationen, die du besonders gelungen findest. 3. Prüfe bei jeder Stelle, ob sie die zentrale Aussage, den Spannungsbogen oder die Verständlichkeit tatsächlich unterstützt. 4. Erstelle eine um ungefähr 20 Prozent gekürzte Version des Abschnitts. 5. Vergleiche beide Fassungen und stelle bei Bedarf einzelne unverzichtbare Informationen wieder her.",
+      "module": "10 | Rewriting und Skriptqualität",
+      "material": "Eigener Skriptentwurf. William Zinsser, On Writing Well. Quelle gezielt recherchieren: 'kill your darlings editing', 'cutting unnecessary scenes' und 'concise nonfiction writing'.",
+      "goal": "Ich kann zwischen sprachlich interessanten und dramaturgisch notwendigen Inhalten unterscheiden und Texte konsequent verdichten.",
+      "output": "Eine gekürzte Skriptfassung mit dokumentierten Streichungen und Begründungen.",
+      "minimum": "Einen Absatz um ungefähr 15 Prozent kürzen, ohne seine Kernaussage zu verlieren.",
+      "order": 38,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine Schreibwerkstatt über konsequentes Kürzen und dramaturgische Priorisierung. Erkläre, warum gelungene Formulierungen, interessante Fakten oder schöne Szenen einem Skript trotzdem schaden können. Entwickle Kriterien zur Bewertung jedes Absatzes nach Funktion, Informationswert und erzählerischem Beitrag. Zeige ein ausführliches Vorher-nachher-Beispiel mit begründeten Kürzungen. Führe durch eine praktische Reduktionsübung, bei der die Qualität und nicht bloß die Kürze im Mittelpunkt steht.",
+      "materialReady": false,
+      "id": "u1796400377103_37",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein Tutorial schreiben, das ein Problem wirklich löst",
+      "task": "1. Wähle ein konkretes Thema, das du bereits beherrschst, beispielsweise eine Funktion in DaVinci Resolve oder einen einfachen Programmierprozess. 2. Definiere das Ausgangsproblem und den überprüfbaren Endzustand des Zuschauers. 3. Entwickle eine Schrittfolge mit notwendigen Voraussetzungen, Demonstrationen und typischen Fehlerquellen. 4. Schreibe ein Tutorialskript von 400 bis 600 Wörtern mit Hook, Erklärung und klaren Handlungsanweisungen. 5. Prüfe, ob eine andere Person die Schritte ohne zusätzliche Informationen nachvollziehen könnte.",
+      "module": "11 | Formatübergreifende Anwendung",
+      "material": "Eigene Kenntnisse aus Videoschnitt oder Programmierung. Quelle gezielt recherchieren: 'tutorial video script structure', 'instructional video design' und 'worked examples learning'.",
+      "goal": "Ich kann ein praxisorientiertes Tutorialskript schreiben, das Aufmerksamkeit, Verständlichkeit und konkrete Anwendbarkeit verbindet.",
+      "output": "Ein vollständiges Tutorialskript mit überprüfbarem Lernziel und klarer Schrittfolge.",
+      "minimum": "Ein dreistufiges Mini-Tutorial mit Einstieg und eindeutiger Erfolgskontrolle schreiben.",
+      "order": 39,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine praxisorientierte Lektion über Skripting für YouTube-Tutorials. Erkläre Problemdefinition, Lernziel, Voraussetzungen, Schrittfolge, Demonstration, typische Fehler und Erfolgskontrolle. Zeige, wie dramaturgische Prinzipien wie Hook und Zuschauer-Versprechen in einem Tutorial sinnvoll eingesetzt werden, ohne die Anleitung künstlich zu verzögern. Nutze ein Beispiel aus DaVinci Resolve oder Webentwicklung. Entwickle ein vollständiges Beispielskript und eine praktische Schreibaufgabe.",
+      "materialReady": false,
+      "id": "u1796400377103_38",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein persönliches YouTube-Video mit erzählerischem Bogen schreiben",
+      "task": "1. Wähle eine persönliche Erfahrung oder einen konkreten Tag mit einer erkennbaren Veränderung. 2. Formuliere den inneren Konflikt oder die zentrale Frage hinter der äußeren Handlung. 3. Entwickle ein Beat Sheet mit Einstieg, drei wichtigen Situationen, Wendepunkt und Abschluss. 4. Schreibe einen Skriptentwurf von 500 bis 700 Wörtern mit Szenenbeschreibungen und optionalem Voice-over. 5. Prüfe, welche Gedanken besser durch Bilder als durch direkte Erklärungen vermittelt werden.",
+      "module": "11 | Formatübergreifende Anwendung",
+      "material": "Eigene Erlebnisse und Filmideen. Quelle gezielt recherchieren: 'personal storytelling YouTube', 'cinematic vlog narrative structure' und 'personal documentary script'.",
+      "goal": "Ich kann alltägliche persönliche Erlebnisse in eine zusammenhängende und bedeutungsvolle Videogeschichte verwandeln.",
+      "output": "Ein vollständiger Entwurf für ein persönliches Video mit Beat Sheet, Szenen und Voice-over.",
+      "minimum": "Eine persönliche Geschichte mit drei Szenen und einem veränderten Endzustand entwickeln.",
+      "order": 40,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine anspruchsvolle Schreibwerkstatt über persönliche YouTube-Videos und cinematic Vlogs. Erkläre, wie alltägliche Handlungen durch innere Fragen, Erwartungen, Konflikte und Veränderungen erzählerische Bedeutung erhalten. Zeige, wie ein persönliches Video ohne künstlich inszeniertes Drama funktionieren kann. Nutze eine Geschichte über einen gewöhnlichen Tag, eine Busfahrt oder einen Stadtspaziergang als Beispiel. Entwickle ein vollständiges Beat Sheet und eine Anleitung zum Schreiben von Szenen, Voice-over und Abschluss.",
+      "materialReady": false,
+      "id": "u1796400377103_39",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein erklärendes Video mit argumentativer Spannung schreiben",
+      "task": "1. Wähle ein komplexes Thema aus Psychologie, Gesellschaft oder Technik. 2. Definiere eine konkrete Frage, die Zuschauer am Ende beantworten können sollen. 3. Entwickle eine Struktur aus Ausgangsproblem, Erklärung, Beispiel, häufigem Missverständnis und Erkenntnis. 4. Schreibe ein Skript von 500 bis 700 Wörtern mit mindestens einem Re-Hook und einem konkreten Beispiel. 5. Überarbeite den Text hinsichtlich Verständlichkeit und unnötiger Fachbegriffe.",
+      "module": "11 | Formatübergreifende Anwendung",
+      "material": "Eigene Lerninhalte aus Psychologie oder Wirtschaftsinformatik. Quelle gezielt recherchieren: 'explainer video script writing', 'educational storytelling YouTube' und 'science communication narrative'.",
+      "goal": "Ich kann komplexe Inhalte verständlich erklären und gleichzeitig einen interessanten gedanklichen Verlauf gestalten.",
+      "output": "Ein vollständiges Erklärvideoskript mit klarer Zuschauerfrage, Beispiel und Re-Hook.",
+      "minimum": "Einen erklärenden Abschnitt von 250 Wörtern mit konkretem Beispiel und verständlicher Schlussfolgerung schreiben.",
+      "order": 41,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine praxisorientierte Lektion über Skripting für anspruchsvolle Erklärvideos. Erkläre, wie komplexe Informationen in eine verständliche gedankliche Entwicklung übersetzt werden. Behandle Zuschauerfrage, Vorwissen, Informationsreihenfolge, konkrete Beispiele, Analogien, Missverständnisse und Erkenntnis. Zeige, wie Re-Hooks und kleine Wendepunkte eingesetzt werden können, ohne wissenschaftliche Inhalte zu dramatisieren. Nutze ein psychologisches oder technisches Beispiel und entwickle eine vollständige Schreibübung.",
+      "materialReady": false,
+      "id": "u1796400377103_40",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein Thema, drei Formate: Die Struktur bewusst verändern",
+      "task": "1. Wähle ein einziges Thema, beispielsweise soziale Vergleiche, Einsamkeit oder digitale Gewohnheiten. 2. Entwickle dafür drei Konzepte: ein erklärendes Video, ein persönliches Video und einen argumentativen Videoessay. 3. Formuliere für jedes Format Hook, Kernthese beziehungsweise Leitfrage, drei zentrale Beats und Abschluss. 4. Vergleiche die unterschiedlichen Zuschauererfahrungen. 5. Schreibe den Einstieg des Formats, das am besten zu deiner eigenen kreativen Absicht passt.",
+      "module": "11 | Formatübergreifende Anwendung",
+      "material": "Eigene Videoideen und die Skripte aus Einheiten 39 bis 41. Quelle gezielt recherchieren: 'video format storytelling comparison' und 'narrative approach nonfiction video'.",
+      "goal": "Ich kann ein Thema bewusst für unterschiedliche YouTube-Formate aufbereiten und die passende Struktur auswählen.",
+      "output": "Drei vollständige Formatkonzepte und ein ausformulierter Videoeinstieg.",
+      "minimum": "Zwei unterschiedliche Formatkonzepte für dasselbe Thema entwickeln.",
+      "order": 42,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine vergleichende Schreibwerkstatt über unterschiedliche YouTube-Formate. Zeige anhand eines einzigen gesellschaftlichen oder psychologischen Themas, wie sich ein Tutorial beziehungsweise Erklärvideo, ein persönliches Video und ein argumentativer Videoessay unterscheiden. Vergleiche Zuschauer-Versprechen, Erzählerrolle, Struktur, Hooks, Beats, Voice-over und Abschlüsse. Entwickle drei vollständige Beispiel-Outlines und eine praktische Übung zur Auswahl des passenden Formats.",
+      "materialReady": false,
+      "id": "u1796400377103_41",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein eigenes YouTube-Projekt dramaturgisch vorbereiten",
+      "task": "1. Wähle eine eigene Videoidee, die du tatsächlich umsetzen möchtest. 2. Definiere Zielgruppe, zentrale Frage, Kernthese, Zuschauer-Versprechen und gewünschte Nachwirkung. 3. Recherchiere bei Bedarf die wichtigsten sachlichen Grundlagen und dokumentiere offene Fragen. 4. Wähle einen geeigneten Story-Blueprint und entwickle ein Beat Sheet mit zehn bis fünfzehn Beats. 5. Lege zentrale Wendepunkte, Open Loops und den geplanten Abschluss fest.",
+      "module": "12 | Eigenes Abschlussprojekt",
+      "material": "Eigener Ideenpool, bisherige Arbeitsergebnisse und bei Bedarf geeignete Primärquellen. Quelle gezielt recherchieren: 'video essay pre production script', 'documentary story outline' und 'YouTube script planning workflow'.",
+      "goal": "Ich kann ein eigenes YouTube-Video vor dem eigentlichen Schreiben dramaturgisch und inhaltlich fundiert vorbereiten.",
+      "output": "Ein vollständiges Skriptkonzept mit Kernthese, Zuschauer-Versprechen, Story-Blueprint, Beat Sheet und Rechercheübersicht.",
+      "minimum": "Eine konkrete Videoidee mit Kernthese, sechs Beats und geplantem Abschluss strukturieren.",
+      "order": 43,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine umfassende Projektlektion zur Vorbereitung eines eigenständigen YouTube-Skripts. Verbinde Ideenentwicklung, Zuschauer-Versprechen, Kernthese, Recherche, Story-Blueprints, Beat Sheets, Open Loops und Wendepunkte zu einem praktischen Workflow. Nutze ein persönliches oder gesellschaftliches Videoessay als Beispiel, erkläre aber die Übertragbarkeit auf andere YouTube-Formate. Entwickle ausfüllbare Vorlagen und klare Qualitätskriterien. Der Schwerpunkt liegt auf einem realistisch umsetzbaren eigenen Videoprojekt.",
+      "materialReady": false,
+      "id": "u1796400377103_42",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Den ersten vollständigen Skriptentwurf schreiben",
+      "task": "1. Übernimm das Beat Sheet aus Einheit 43 und lege eine realistische Zielwortzahl fest. 2. Schreibe den Einstieg und die ersten drei Beats vollständig aus. 3. Arbeite die restlichen Beats in einem zusammenhängenden Rohentwurf aus, ohne einzelne Sätze bereits perfektionieren zu wollen. 4. Ergänze bei Bedarf Platzhalter für noch fehlende Quellen, Szenen oder Bildideen und kennzeichne sie eindeutig. 5. Prüfe abschließend, ob jeder Abschnitt eine erkennbare Funktion besitzt und das Ende die zentrale Zuschauerfrage aufgreift.",
+      "module": "12 | Eigenes Abschlussprojekt",
+      "material": "Eigenes Projektkonzept aus Einheit 43. Eigene Recherche und vorhandenes Videomaterial. Keine zusätzlichen Pflichtquellen.",
+      "goal": "Ich kann aus einer detaillierten Planung einen vollständigen ersten YouTube-Skriptentwurf entwickeln.",
+      "output": "Ein vollständiger Rohentwurf des eigenen YouTube-Videos mit allen vorgesehenen Abschnitten und eindeutig markierten offenen Punkten.",
+      "minimum": "Den Einstieg und mindestens drei zusammenhängende Beats vollständig ausformulieren.",
+      "order": 44,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine intensive Schreibwerkstatt für den ersten vollständigen Rohentwurf eines YouTube-Skripts. Erkläre, wie ein Beat Sheet in zusammenhängende gesprochene Texte, Szenen und Übergänge übersetzt wird. Zeige, wie man während des ersten Entwurfs mit unvollständiger Recherche, fehlenden Bildideen und noch schwachen Formulierungen umgeht, ohne den Schreibfluss ständig zu unterbrechen. Entwickle einen schrittweisen Schreibprozess mit konkreten Beispielen und einer abschließenden Vollständigkeitsprüfung. Ziel ist ein tatsächlich vorhandener Rohentwurf, nicht ein perfekter Text.",
+      "materialReady": false,
+      "id": "u1796400377103_43",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Das eigene Skript strukturell und sprachlich überarbeiten",
+      "task": "1. Erstelle eine Reverse Outline deines vollständigen Rohentwurfs. 2. Prüfe Kernthese, Zuschauer-Versprechen, Argumentationslogik, Wendepunkte und Payoffs. 3. Überarbeite die drei größten strukturellen Schwächen. 4. Führe anschließend einen sprachlichen Rewrite durch und verbessere unklare, redundante oder unnatürliche Formulierungen. 5. Vergleiche ursprüngliche und überarbeitete Fassung anhand konkreter Qualitätskriterien.",
+      "module": "12 | Eigenes Abschlussprojekt",
+      "material": "Eigener vollständiger Rohentwurf aus Einheit 44. Vorlagen und Methoden aus den Einheiten 35 bis 38.",
+      "goal": "Ich kann ein vollständiges YouTube-Skript systematisch überarbeiten und strukturelle von sprachlichen Problemen unterscheiden.",
+      "output": "Eine zweite vollständige Skriptfassung mit dokumentierten strukturellen und sprachlichen Verbesserungen.",
+      "minimum": "Einen zusammenhängenden Skriptabschnitt strukturell und sprachlich überarbeiten.",
+      "order": 45,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine anspruchsvolle Projektlektion zur vollständigen Überarbeitung eines YouTube-Skripts. Erkläre einen zweistufigen Prozess aus strukturellem Rewrite und sprachlichem Line Editing. Behandle Kernthese, Zuschauer-Versprechen, Open Loops, Wendepunkte, Argumentationslogik, Szenenfunktion, Übergänge, Informationsdichte und Sprechbarkeit. Zeige anhand eines längeren Beispieltexts, wie konkrete Probleme erkannt und behoben werden. Entwickle eine Priorisierungsmethode für Änderungen und einen nachvollziehbaren Vergleich zwischen Rohentwurf und zweiter Fassung.",
+      "materialReady": false,
+      "id": "u1796400377103_44",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Der finale Read-through: Das Skript als fertiges Video erleben",
+      "task": "1. Lies dein vollständiges überarbeitetes Skript laut vor und nimm die Lesung auf. 2. Höre die Aufnahme mit Blick auf Verständlichkeit, Tempo, Spannung und Natürlichkeit an. 3. Markiere mindestens fünf konkrete Stellen, an denen du stolperst, gedanklich aussteigst oder die Spannung nachlässt. 4. Überarbeite diese Stellen und prüfe zusätzlich, ob Bildideen und Voice-over sinnvoll zusammenarbeiten. 5. Erstelle eine finale Skriptfassung mit Sprechhinweisen und klar markierten visuellen Anforderungen.",
+      "module": "12 | Eigenes Abschlussprojekt",
+      "material": "Eigene zweite Skriptfassung aus Einheit 45, Audioaufnahme und vorhandene AV-Skript-Vorlage. Optional DaVinci Resolve für einen einfachen Audio- oder Bildtest.",
+      "goal": "Ich kann ein Skript unter realistischen Sprechbedingungen prüfen und in eine produktionsfähige Fassung überführen.",
+      "output": "Eine vollständige Audio-Testaufnahme, ein dokumentiertes Feedbackprotokoll und eine finale produktionsfähige Skriptfassung.",
+      "minimum": "Drei zusammenhängende Minuten des Skripts aufnehmen, auswerten und gezielt verbessern.",
+      "order": 46,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Erstelle eine umfassende Abschlusswerkstatt zum finalen Read-through eines YouTube-Skripts. Erkläre, wie ein vollständiger Lautlesetest durchgeführt und ausgewertet wird. Behandle Verständlichkeit, Sprachrhythmus, Betonung, Informationsdichte, dramaturgische Spannung und die Verbindung von Voice-over und Bild. Entwickle einen konkreten Bewertungsbogen und eine Methode zur Priorisierung letzter Änderungen. Zeige, wie aus einem überarbeiteten Text ein produktionsfähiges Skript mit Sprechhinweisen, Szenenbeschreibungen und visuellen Anforderungen entsteht.",
+      "materialReady": false,
+      "id": "u1796400377103_45",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "subjectId": "script",
+      "title": "Ein persönliches Skripting-System für zukünftige Videos entwickeln",
+      "task": "1. Vergleiche deine ersten Schreibübungen mit dem finalen Skript und identifiziere mindestens fünf konkrete Fortschritte. 2. Dokumentiere deine drei häufigsten strukturellen und drei häufigsten sprachlichen Schwächen. 3. Entwickle einen wiederverwendbaren Workflow von der Videoidee über Recherche, Blueprint, Beat Sheet und Rohentwurf bis zum finalen Rewrite. 4. Erstelle eine persönliche Skript-Checkliste mit maximal 15 tatsächlich hilfreichen Prüffragen. 5. Formuliere drei konkrete Entwicklungsziele für deine nächsten YouTube-Projekte.",
+      "module": "12 | Eigenes Abschlussprojekt",
+      "material": "Alle eigenen Arbeitsergebnisse des Kurses, insbesondere die Einheiten 2, 11, 19, 35 bis 38 und 43 bis 46. Keine zusätzlichen Pflichtquellen.",
+      "goal": "Ich kann meine eigenen Skripte künftig selbstständig planen, schreiben, analysieren und verbessern, ohne jedes Mal bei null anzufangen.",
+      "output": "Ein persönlicher Skripting-Workflow, eine kompakte Qualitätscheckliste, eine Fehleranalyse und drei konkrete Entwicklungsziele.",
+      "minimum": "Einen fünfstufigen persönlichen Schreibprozess und fünf zentrale Qualitätsfragen festhalten.",
+      "order": 47,
+      "courseId": "script-lernplan-1",
+      "materialPrompt": "Entwickle eine abschließende Reflexions- und Systematisierungslektion für einen anspruchsvollen YouTube-Skripting-Kurs. Ziel ist nicht die Wiederholung aller theoretischen Inhalte, sondern die Entwicklung eines persönlichen, praktisch nutzbaren Schreibsystems. Führe durch einen Vergleich früher und später Texte, die Identifikation individueller Stärken und Schwächen und die Ableitung konkreter Verbesserungsregeln. Erstelle einen flexiblen Workflow für unterschiedliche YouTube-Formate mit Ideenentwicklung, Kernthese, Zuschauer-Versprechen, Story-Blueprint, Beat Sheet, Rohentwurf, Rewriting und Lautlesetest. Entwickle eine kurze, hochwertige Qualitätscheckliste, die sich unmittelbar vor jeder neuen Videoproduktion verwenden lässt. Berücksichtige das langfristige Ziel, eigenständige YouTube-Skripte mit klarer Aussage, Subtext und Spannungsbogen zu schreiben.",
+      "materialReady": false,
+      "id": "u1796400377103_46",
+      "duration": 90,
+      "status": "offen"
+    },
+    {
+      "id": "u1796981801966",
+      "subjectId": "wi",
+      "title": "Planspiel Übersicht",
+      "module": "",
+      "task": "Vervollständige die Übersicht",
+      "material": "",
+      "goal": "",
+      "output": "",
+      "minimum": "",
+      "duration": 90,
+      "courseId": "",
+      "order": null,
+      "status": "offen",
+      "materialPrompt": "",
+      "materialReady": false
     }
   ],
   "days": {
@@ -1301,415 +2117,17 @@
           "start": null,
           "done": true
         }
-      ]
-    },
-    "2026-12-11": {
-      "start": "08:30",
-      "lunchStart": "12:00",
-      "lunchEnd": "13:30",
-      "slots": [
-        null,
-        null,
-        null,
-        null
       ],
-      "done": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "shortBreak": 15,
-      "todos": [],
-      "entries": [
-        {
-          "id": "e2026-12-11_0",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-11_0",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-11_1",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-11_1",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-11_2",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-11_2",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-11_3",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        }
-      ]
-    },
-    "2026-12-10": {
-      "start": "08:30",
-      "lunchStart": "12:00",
-      "lunchEnd": "13:30",
-      "slots": [
-        null,
-        null,
-        null,
-        null
-      ],
-      "done": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "shortBreak": 15,
-      "todos": [],
-      "entries": [
-        {
-          "id": "e2026-12-10_0",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-10_0",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-10_1",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-10_1",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-10_2",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-10_2",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-10_3",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        }
-      ]
-    },
-    "2026-12-09": {
-      "start": "08:30",
-      "lunchStart": "12:00",
-      "lunchEnd": "13:30",
-      "slots": [
-        null,
-        null,
-        null,
-        null
-      ],
-      "done": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "shortBreak": 15,
-      "todos": [],
-      "entries": [
-        {
-          "id": "e2026-12-09_0",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-09_0",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-09_1",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-09_1",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-09_2",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-09_2",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-09_3",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        }
-      ]
-    },
-    "2026-12-08": {
-      "start": "08:30",
-      "lunchStart": "12:00",
-      "lunchEnd": "13:30",
-      "slots": [
-        null,
-        null,
-        null,
-        null
-      ],
-      "done": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "shortBreak": 15,
-      "todos": [],
-      "entries": [
-        {
-          "id": "e2026-12-08_0",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-08_0",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-08_1",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-08_1",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-08_2",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-08_2",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-08_3",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        }
-      ]
-    },
-    "2026-12-07": {
-      "start": "08:30",
-      "lunchStart": "12:00",
-      "lunchEnd": "13:30",
-      "slots": [
-        null,
-        null,
-        null,
-        null
-      ],
-      "done": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "shortBreak": 15,
-      "todos": [],
-      "entries": [
-        {
-          "id": "e2026-12-07_0",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-07_0",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-07_1",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-07_1",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-07_2",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-07_2",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-07_3",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        }
-      ]
-    },
-    "2026-12-06": {
-      "start": "08:30",
-      "lunchStart": "12:00",
-      "lunchEnd": "13:30",
-      "slots": [
-        null,
-        null,
-        null,
-        null
-      ],
-      "done": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "shortBreak": 15,
-      "todos": [],
-      "entries": [
-        {
-          "id": "e2026-12-06_0",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-06_0",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-06_1",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-06_1",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-06_2",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        },
-        {
-          "id": "b2026-12-06_2",
-          "kind": "break",
-          "duration": 15
-        },
-        {
-          "id": "e2026-12-06_3",
-          "kind": "lesson",
-          "unitId": null,
-          "duration": 90,
-          "start": null,
-          "done": false
-        }
-      ]
+      "reflection": {
+        "focus": 4,
+        "energy": 5,
+        "learning": "Ich habe ein Intro für das neue Video geschnitten. Ich habe erfolgreich 2 Aufgaben in Mathe gelöst, wo ich vorher Probleme mit hatte. Ich habe meine Prompting skills verbessert durch den Agentic thinking Course. Und ich habe eine Seite als Übersicht für MDWI geschrieben.",
+        "obstacle": "Nicht rechtzeitig angefangen und manchmal habe ich mich ablenken lassen aber zum glück nicht durch schlechte Sachen sondern durch Kopfkino und Gitarre spielen in der Pause",
+        "worked": "Die gesamte Stundenplanung vom Zeitlichen her. Ich wusste genau was ich zu tun hatte.",
+        "next": "Einen KI generierten Kurs versuchen um was neues zu lernen.",
+        "open": "",
+        "savedAt": "2026-12-04T15:49:01.611Z"
+      }
     },
     "2026-12-05": {
       "start": "08:30",
@@ -1771,6 +2189,81 @@
         },
         {
           "id": "e2026-12-05_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 90,
+          "start": null,
+          "done": false
+        }
+      ]
+    },
+    "2026-12-11": {
+      "start": "11:00",
+      "lunchStart": "12:00",
+      "lunchEnd": "13:30",
+      "slots": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "done": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "shortBreak": 15,
+      "todos": [
+        {
+          "text": "Zimmer aufräumen",
+          "done": false
+        },
+        {
+          "text": "Staubwischen",
+          "done": false
+        },
+        {
+          "text": "Karten Mandala kaufen",
+          "done": false
+        },
+        {
+          "text": "Sachen packen",
+          "done": false
+        }
+      ],
+      "entries": [
+        {
+          "id": "e2026-12-11_2",
+          "kind": "lesson",
+          "unitId": "u1796981801966",
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "e2026-12-11_3",
+          "kind": "lesson",
+          "unitId": null,
+          "duration": 60,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "e2026-12-11_1",
+          "kind": "lesson",
+          "unitId": "u1796376672088_0",
+          "duration": 90,
+          "start": null,
+          "done": false
+        },
+        {
+          "id": "b2026-12-11_2",
+          "kind": "break",
+          "duration": 15
+        },
+        {
+          "id": "emxislxvpird8an",
           "kind": "lesson",
           "unitId": null,
           "duration": 90,
